@@ -4,29 +4,29 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 
 ## YYC MeshCore
 
-- [Calgary YYC MeshMapper](https://yyc.meshmapper.net/?lat=51.01674&lon=-114.00149&zoom=11.00)
-- [Calgary MeshCore Discord](https://discord.com/invite/CznDhsRWnJ)
-- [Calgary MeshCore Corescope LIVE Activity](https://live.meshcore.ca/#/live)
-- [Calgary MeshCore Observers](https://live.meshcore.ca/#/observers)
-- [Calgary MeshCore Channels](https://live.meshcore.ca/#/channels)
-- [Calgary MeshCore CartoLite](https://carto.canadaverse.org/)
-- [Calgary MeshCore Beacon](https://beacon.canadaverse.org/?tab=Live&iata=YYC)
-- [YYC MeshCore Beacon](https://dev.meshcore.ca/?tab=Map&iata=YYC)
-- [Calgary MeshCore Krabs Lagoon](https://canadaverse.org/krab/lagoon/)
-- [MeshMonitoring.com Crescope Calgary YYC](https://corescopeyyc.meshmonitoring.com/#/live)
-- [Calgary MeshCore CoreComms.net](https://corecomms.net/?region=na)
-- [Calgary MeshCore WAEV.app](https://waev.app/#/live-map/@51.08251,-114.08311,9.27z)
-- [Calgary MeshCore MeshRank.net Chat](https://www.meshrank.net/messages?channel=chat&region=ca)
-- [MeshMonitoring.com - Monitoring the Canadian & USA Mesh Networks](https://meshmonitoring.com/)
-- [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/)
-- [Canadaverse MeshCore Launch Directory](https://canadaverse.org/)
-- [MeshCore Canada](https://meshcore.ca/)
+- [Calgary YYC MeshMapper](https://yyc.meshmapper.net/?lat=51.01674&lon=-114.00149&zoom=11.00){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Discord](https://discord.com/invite/CznDhsRWnJ){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Corescope LIVE Activity](https://live.meshcore.ca/#/live){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Observers](https://live.meshcore.ca/#/observers){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Channels](https://live.meshcore.ca/#/channels){ target="_blank" rel="noopener" }
+- [Calgary MeshCore CartoLite](https://carto.canadaverse.org/){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Beacon](https://beacon.canadaverse.org/?tab=Live&iata=YYC){ target="_blank" rel="noopener" }
+- [YYC MeshCore Beacon](https://dev.meshcore.ca/?tab=Map&iata=YYC){ target="_blank" rel="noopener" }
+- [Calgary MeshCore Krabs Lagoon](https://canadaverse.org/krab/lagoon/){ target="_blank" rel="noopener" }
+- [MeshMonitoring.com Crescope Calgary YYC](https://corescopeyyc.meshmonitoring.com/#/live){ target="_blank" rel="noopener" }
+- [Calgary MeshCore CoreComms.net](https://corecomms.net/?region=na){ target="_blank" rel="noopener" }
+- [Calgary MeshCore WAEV.app](https://waev.app/#/live-map/@51.08251,-114.08311,9.27z){ target="_blank" rel="noopener" }
+- [Calgary MeshCore MeshRank.net Chat](https://www.meshrank.net/messages?channel=chat&region=ca){ target="_blank" rel="noopener" }
+- [MeshMonitoring.com - Monitoring the Canadian & USA Mesh Networks](https://meshmonitoring.com/){ target="_blank" rel="noopener" }
+- [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
+- [Canadaverse MeshCore Launch Directory](https://canadaverse.org/){ target="_blank" rel="noopener" }
+- [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 
-- [YYCmesh.com - Custom YYC Meshtastic Network](https://yycmesh.com/about)
-- [MeshView - MeshMonitoring.com (USA)](https://meshview2.meshmonitoring.com/chat)
-- [MeshView - Canadaverse (Canada)](https://ca.meshmonitoring.com/chat)
-- [MeshView - Calgary](https://yycmesh.meshmonitoring.com/chat) ([YYC Mesh - Observer Zapp Mobile](https://yycmesh.meshmonitoring.com/))
-- [MeshView YYC - Calgary](https://yyc.meshmonitoring.com/chat) ([YYC Mesh - Observer WYK0 bot](https://yyc.meshmonitoring.com/))
-- [MeshView World](https://meshview.world/static/instances.html)
+- [YYCmesh.com - Custom YYC Meshtastic Network](https://yycmesh.com/about){ target="_blank" rel="noopener" }
+- [MeshView - MeshMonitoring.com (USA)](https://meshview2.meshmonitoring.com/chat){ target="_blank" rel="noopener" }
+- [MeshView - Canadaverse (Canada)](https://ca.meshmonitoring.com/chat){ target="_blank" rel="noopener" }
+- [MeshView - Calgary](https://yycmesh.meshmonitoring.com/chat){ target="_blank" rel="noopener" } ([YYC Mesh - Observer Zapp Mobile](https://yycmesh.meshmonitoring.com/){ target="_blank" rel="noopener" })
+- [MeshView YYC - Calgary](https://yyc.meshmonitoring.com/chat){ target="_blank" rel="noopener" } ([YYC Mesh - Observer WYK0 bot](https://yyc.meshmonitoring.com/){ target="_blank" rel="noopener" })
+- [MeshView World](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
