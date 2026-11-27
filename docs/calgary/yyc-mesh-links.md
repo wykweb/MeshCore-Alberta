@@ -24,4 +24,9 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 
 ## YYC Meshtastic
 
-Links coming soon.
+- [YYCmesh.com - Custom YYC Meshtastic Network](https://yycmesh.com/about)
+- [MeshView - MeshMonitoring.com (USA)](https://meshview2.meshmonitoring.com/chat)
+- [MeshView - Canadaverse (Canada)](https://ca.meshmonitoring.com/chat)
+- [MeshView - Calgary](https://yycmesh.meshmonitoring.com/chat) ([YYC Mesh - Observer Zapp Mobile](https://yycmesh.meshmonitoring.com/))
+- [MeshView YYC - Calgary](https://yyc.meshmonitoring.com/chat) ([YYC Mesh - Observer WYK0 bot](https://yyc.meshmonitoring.com/))
+- [MeshView World](https://meshview.world/static/instances.html)
