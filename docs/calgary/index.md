@@ -104,6 +104,7 @@ These are the recommended public receive (RX) channels commonly used throughout 
 - `#sports`
 - `#joke`
 - `#jokes`
+- `#flames`
 
 ### Development & Testing
 
