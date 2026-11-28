@@ -21,6 +21,7 @@ Newest changes are listed first.
   warning that YYC Custom, LongFast and LongTurbo are on three different
   frequencies and cannot talk to each other.
 - Added a link to Meshtastic's "Let's talk about 2.8" post, which mentions YYCMesh.
+- Added YYCMesh's "500 kHz Didn't Break Our Mesh" field report to the sources.
 - Added a violet **Mesh Channels banner** (satellite antenna, mesh network and
   radio tower icons) as the last item in the top area of every page.
   Stylesheet `v=11`, script `v=7`.

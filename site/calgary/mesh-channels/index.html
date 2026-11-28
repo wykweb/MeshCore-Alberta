@@ -669,10 +669,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#yyc-custom-mesh-vs-default-meshtastic" class="md-nav__link">
+  <a href="#yyc-custom-mesh-vs-meshtastic-longfast-vs-longturbo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        YYC Custom Mesh vs. default Meshtastic
+        YYC Custom Mesh vs. Meshtastic LongFast vs. LongTurbo
       
     </span>
   </a>
@@ -3110,10 +3110,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#yyc-custom-mesh-vs-default-meshtastic" class="md-nav__link">
+  <a href="#yyc-custom-mesh-vs-meshtastic-longfast-vs-longturbo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        YYC Custom Mesh vs. default Meshtastic
+        YYC Custom Mesh vs. Meshtastic LongFast vs. LongTurbo
       
     </span>
   </a>
@@ -3336,15 +3336,16 @@ the YYC Mesh radio settings) when Meshtastic v2.8.x firmware is released. That
 preset will replace LongFast as the default in North America. Until then, keep
 using the custom settings above.</p>
 </div>
-<h3 id="yyc-custom-mesh-vs-default-meshtastic">YYC Custom Mesh vs. default Meshtastic<a class="headerlink" href="#yyc-custom-mesh-vs-default-meshtastic" title="Permanent link">&para;</a></h3>
-<p>The default (main) Meshtastic network uses different settings. In North America
-(US region), a freshly flashed radio uses:</p>
+<h3 id="yyc-custom-mesh-vs-meshtastic-longfast-vs-longturbo">YYC Custom Mesh vs. Meshtastic LongFast vs. LongTurbo<a class="headerlink" href="#yyc-custom-mesh-vs-meshtastic-longfast-vs-longturbo" title="Permanent link">&para;</a></h3>
+<p>There are three Meshtastic setups you may run into around Calgary. In North
+America (US region) the defaults are:</p>
 <table>
 <thead>
 <tr>
 <th>Setting</th>
 <th>YYC Custom Mesh</th>
-<th>Default Meshtastic (LongFast)</th>
+<th>Meshtastic LongFast</th>
+<th>Meshtastic LongTurbo</th>
 </tr>
 </thead>
 <tbody>
@@ -3352,14 +3353,17 @@ using the custom settings above.</p>
 <td>Preset</td>
 <td>Off (custom)</td>
 <td>LongFast</td>
+<td>LongTurbo</td>
 </tr>
 <tr>
 <td>Bandwidth</td>
 <td>500 kHz</td>
 <td>250 kHz</td>
+<td>500 kHz</td>
 </tr>
 <tr>
 <td>Spread Factor</td>
+<td>11</td>
 <td>11</td>
 <td>11</td>
 </tr>
@@ -3367,23 +3371,47 @@ using the custom settings above.</p>
 <td>Coding Rate</td>
 <td>4/8</td>
 <td>4/5</td>
+<td>4/8</td>
 </tr>
 <tr>
 <td>Frequency</td>
 <td>902.6875 MHz</td>
 <td>906.875 MHz (slot 20)</td>
+<td>908.750 MHz (slot 14)</td>
 </tr>
 <tr>
 <td>Main channel</td>
 <td>Custom</td>
 <td>LongFast</td>
+<td>LongTurbo</td>
+</tr>
+<tr>
+<td>Who uses it</td>
+<td>YYC Mesh community</td>
+<td>Long-time default; still used when the region is set from an app or CLI</td>
+<td>New US default in Meshtastic 2.8 (region set on the device)</td>
 </tr>
 </tbody>
 </table>
-<p>Source: <a href="https://meshtastic.org/docs/overview/radio-settings/" rel="noopener" target="_blank">Meshtastic radio settings</a>.
-The LongFast frequency is the US default after a factory reset (frequency slot 0,
-which works out to slot 20). Radios on different settings cannot hear each other,
-so switch your LoRa settings to match the network you want to join.</p>
+<div class="admonition warning">
+<p class="admonition-title">These three networks cannot talk to each other</p>
+<p>Each setup runs on its own frequency, so a radio on one of them cannot hear
+radios on the other two. YYC and Calgary mesh users need to choose which
+network they want to join and set their LoRa settings to match.</p>
+</div>
+<p>Sources: <a href="https://meshtastic.org/docs/overview/radio-settings/" rel="noopener" target="_blank">Meshtastic radio settings</a>
+and <a href="https://meshtastic.org/blog/finding-your-local-mesh/" rel="noopener" target="_blank">Finding your local mesh</a>.
+The frequencies are the US defaults when the primary channel keeps its default
+name. In Meshtastic 2.8, a new node set to the US region on the device screen
+for the first time starts on LongTurbo; setting the region from an app or the
+CLI leaves it on LongFast.</p>
+<div class="admonition success">
+<p class="admonition-title">YYCMesh in the Meshtastic 2.8 announcement</p>
+<p>Meshtastic's own 2.8 release post points to YYCMesh in Calgary as an example
+of a large 500 kHz mesh running settings close to LongTurbo, with more than
+300 nodes on its public channel.
+<a href="https://meshtastic.org/blog/lets-talk-about-2-8/" rel="noopener" target="_blank">Read "Let's talk about 2.8" on meshtastic.org</a></p>
+</div>
 <h3 id="channels">Channels<a class="headerlink" href="#channels" title="Permanent link">&para;</a></h3>
 <p>Channels used on the YYC Meshtastic network, with the key (PSK) to enter for each.</p>
 <table>

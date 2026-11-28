@@ -76,8 +76,9 @@ America (US region) the defaults are:
     radios on the other two. YYC and Calgary mesh users need to choose which
     network they want to join and set their LoRa settings to match.
 
-Sources: [Meshtastic radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" }
-and [Finding your local mesh](https://meshtastic.org/blog/finding-your-local-mesh/){ target="_blank" rel="noopener" }.
+Sources: [Meshtastic radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" },
+[Finding your local mesh](https://meshtastic.org/blog/finding-your-local-mesh/){ target="_blank" rel="noopener" }
+and YYCMesh's field report [500 kHz Didn't Break Our Mesh](https://yycmesh.com/blog/500khz-field-report){ target="_blank" rel="noopener" }.
 The frequencies are the US defaults when the primary channel keeps its default
 name. In Meshtastic 2.8, a new node set to the US region on the device screen
 for the first time starts on LongTurbo; setting the region from an app or the
