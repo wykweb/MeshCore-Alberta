@@ -509,3 +509,40 @@
     justify-self: start;
   }
 }
+
+/* Community buttons row: Mesh Calgary on Telegram and YYCMesh */
+.md-typeset .md-button--telegram,
+.md-typeset .md-button--yycmesh {
+  padding: 0.625em 1.1em;
+  margin-bottom: 0.3em;
+  color: #fff;
+  font-weight: 700;
+}
+
+.md-typeset .md-button--telegram {
+  background-color: #229ed9;
+  border-color: #229ed9;
+  box-shadow: 0 0 0.6rem rgb(34 158 217 / 45%);
+}
+
+.md-typeset .md-button--telegram:hover,
+.md-typeset .md-button--telegram:focus {
+  background-color: #3bb1e8;
+  border-color: #3bb1e8;
+  color: #fff;
+  box-shadow: 0 0 1rem rgb(34 158 217 / 70%);
+}
+
+.md-typeset .md-button--yycmesh {
+  background-color: #0f9f8f;
+  border-color: #0f9f8f;
+  box-shadow: 0 0 0.6rem rgb(15 159 143 / 45%);
+}
+
+.md-typeset .md-button--yycmesh:hover,
+.md-typeset .md-button--yycmesh:focus {
+  background-color: #17b8a6;
+  border-color: #17b8a6;
+  color: #fff;
+  box-shadow: 0 0 1rem rgb(15 159 143 / 70%);
+}

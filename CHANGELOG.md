@@ -6,6 +6,9 @@ Newest changes are listed first.
 ## 2026-11-28
 
 ### Feature buttons on every page
+- Added a third row on every page, below the Mesh Links and Mesh Bots buttons:
+  **Mesh Calgary on Telegram** (blue) and **YYC Meshtastic Custom Network -
+  YYCMesh** (teal). Both open in a new tab. Stylesheet `v=8`, script `v=3`.
 - Added a **LIVE bar** at the top of every page (homepage included) with a
   pulsing LIVE badge and two buttons: Telegram (YYC Meshtastic, blue) and
   Discord (YYC MeshCore, purple). Both open in a new tab. Stylesheet `v=7`,

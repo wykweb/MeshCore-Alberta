@@ -1,14 +1,38 @@
-// Show the two feature buttons (Mesh Links and Mesh Bots) under the page
-// title on every page. The homepage already has them, so it is skipped.
+// Adds the buttons shown at the top of every page, under the page title:
+//  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
+//  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
+//     already has them in docs/index.md).
 (function () {
-  function addFeatureButtons() {
-    var article = document.querySelector(".md-content__inner");
-    var logo = document.querySelector("a.md-header__button.md-logo");
-    if (!article || !logo) return;
-    if (article.querySelector(".md-button--neon, .feature-buttons")) return;
+  var LIVE_LINKS = [
+    {
+      cls: "live-button--telegram",
+      href: "https://t.me/+2YpADURQ7Pc3MWNh",
+      icon: "📡", // satellite antenna
+      text: "Monitor LIVE the YYC Meshtastic Network on Telegram"
+    },
+    {
+      cls: "live-button--discord",
+      href: "https://discord.gg/CznDhsRWnJ",
+      icon: "💬", // speech balloon
+      text: "Monitor the YYC MeshCore Network LIVE on Discord"
+    }
+  ];
 
-    var home = logo.getAttribute("href").replace(/\/?$/, "/");
+  function liveBar() {
+    var bar = document.createElement("div");
+    bar.className = "live-bar";
+    var html = '<span class="live-bar__badge"><span class="live-bar__dot"></span>LIVE</span>';
+    LIVE_LINKS.forEach(function (l) {
+      html +=
+        '<a class="live-button ' + l.cls + '" href="' + l.href +
+        '" target="_blank" rel="noopener"><span class="live-button__icon">' +
+        l.icon + "</span>" + l.text + "</a>";
+    });
+    bar.innerHTML = html;
+    return bar;
+  }
 
+  function featureButtons(home) {
     var wrap = document.createElement("p");
     wrap.className = "feature-buttons";
     wrap.innerHTML =
@@ -16,20 +40,34 @@
       'calgary/yyc-mesh-links/">Mesh Links Dashboards and Mesh Monitors</a> ' +
       '<a class="md-button md-button--orange" href="' + home +
       'calgary/yyc-mesh-bots/">🤖 MeshCore &amp; Meshtastic Mesh Bots</a>';
+    return wrap;
+  }
 
+  function addTopButtons() {
+    var article = document.querySelector(".md-content__inner");
+    var logo = document.querySelector("a.md-header__button.md-logo");
+    if (!article || !logo || article.querySelector(".live-bar")) return;
+
+    var home = logo.getAttribute("href").replace(/\/?$/, "/");
     var title = article.querySelector("h1");
+    var bar = liveBar();
+
     if (title) {
-      title.insertAdjacentElement("afterend", wrap);
+      title.insertAdjacentElement("afterend", bar);
     } else {
-      article.insertBefore(wrap, article.firstChild);
+      article.insertBefore(bar, article.firstChild);
+    }
+
+    if (!article.querySelector(".md-button--neon")) {
+      bar.insertAdjacentElement("afterend", featureButtons(home));
     }
   }
 
   if (typeof document$ !== "undefined") {
-    document$.subscribe(addFeatureButtons);
+    document$.subscribe(addTopButtons);
   } else if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", addFeatureButtons);
+    document.addEventListener("DOMContentLoaded", addTopButtons);
   } else {
-    addFeatureButtons();
+    addTopButtons();
   }
 })();

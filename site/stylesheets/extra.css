@@ -403,3 +403,109 @@
 .md-header__title .md-header__topic + .md-header__topic {
   display: none;
 }
+
+/* LIVE bar: Telegram and Discord monitoring links at the top of every page */
+.md-typeset .live-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid rgb(255 59 48 / 45%);
+  border-radius: 0.6rem;
+  background: linear-gradient(135deg, rgb(255 59 48 / 10%), rgb(88 101 242 / 10%));
+}
+
+.md-typeset .live-bar__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 1rem;
+  background: #ff3b30;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.md-typeset .live-bar__dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #fff;
+  animation: live-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.7); }
+}
+
+.md-typeset .live-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.4rem;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.md-typeset .live-button:hover,
+.md-typeset .live-button:focus {
+  color: #fff;
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.md-typeset .live-button--telegram {
+  background: #229ed9;
+  box-shadow: 0 0 0.6rem rgb(34 158 217 / 45%);
+}
+
+.md-typeset .live-button--telegram:hover {
+  box-shadow: 0 0 1rem rgb(34 158 217 / 70%);
+}
+
+.md-typeset .live-button--discord {
+  background: #5865f2;
+  box-shadow: 0 0 0.6rem rgb(88 101 242 / 45%);
+}
+
+.md-typeset .live-button--discord:hover {
+  box-shadow: 0 0 1rem rgb(88 101 242 / 70%);
+}
+
+.md-typeset .live-button__icon {
+  font-size: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .live-bar__dot { animation: none; }
+}
+
+/* LIVE bar layout: badge, then two equal-width buttons side by side */
+.md-typeset .live-bar {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+}
+
+.md-typeset .live-button {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .live-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .live-bar__badge {
+    justify-self: start;
+  }
+}
