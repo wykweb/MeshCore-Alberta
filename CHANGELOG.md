@@ -20,6 +20,8 @@ Newest changes are listed first.
   **Calgary** (after YYC Mesh Links).
 - Added the **Meshtastic Bots** table: F0X0, WYK0, WYK2, WYK8, BearClaw,
   ForestClaw, Nibiru and Krabs / Krab, with the networks and channels each runs on.
+- Added **Meshtastic Bot Commands** for F0X0, WYK0, WYK2 and WYK8, and the WYK8
+  `ask:` AI command.
 - Added the **MeshCore Bots** table: Telekom Meshcore Bot, TUSb0t (Tuscany Bot),
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
 - Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and

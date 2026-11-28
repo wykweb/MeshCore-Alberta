@@ -16,6 +16,22 @@ what each bot is and which networks and channels it runs on.
 | **Nibiru** | Private AI bot | Official Meshtastic |
 | **Krabs / Krab** | Bot | Canadaverse: LongFast and MediumFast |
 
+## Meshtastic Bot Commands
+
+Send `cmd` to **F0X0**, **WYK0**, **WYK2** or **WYK8** to get the list of
+commands. All four respond to:
+
+`ping` `bbshelp` `bbslist` `checkin` `checkout` `games` `hfcond` `joke` `moon`
+`motd` `readnews` `satpass` `sitrep` `solar` `sun` `sysinfo` `tide` `whereami`
+`whoami` `wiki:` `wx` `wxc`
+
+### WYK8 AI questions
+
+WYK8 also answers questions with AI. Start your message with `ask:` followed by
+your question, for example:
+
+`ask: what are the news from today`
+
 ## MeshCore Bots
 
 | Bot | Activity | Channels |
