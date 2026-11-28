@@ -19,14 +19,14 @@ theme:
     - toc.follow
 
 extra_css:
-  - stylesheets/extra.css?v=9
+  - stylesheets/extra.css?v=10
   - assets/regions/regions.css
 
 extra_javascript:
   - assets/regions/regions.js
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=1
-  - javascripts/feature-buttons.js?v=4
+  - javascripts/feature-buttons.js?v=6
 
 plugins:
   - search
@@ -67,6 +67,7 @@ nav:
       - Configuration: calgary/configuration.md
       - YYC Mesh Links: calgary/yyc-mesh-links.md
       - YYC Mesh Bots: calgary/yyc-mesh-bots.md
+      - Mesh Channels: calgary/mesh-channels.md
 
   - Edmonton:
       - Overview: edmonton/index.md

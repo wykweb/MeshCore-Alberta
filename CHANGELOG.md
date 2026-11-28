@@ -5,6 +5,13 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### New page: Mesh Channels
+- Created `docs/calgary/mesh-channels.md` under **Calgary** (after YYC Mesh Bots),
+  with **Meshtastic Channels** and **MeshCore Channels** sections. The MeshCore
+  section starts with a copy of the Calgary RX channel list.
+- Added a violet **📻 Mesh Channels** button on its own row, last in the top
+  button area of every page. Stylesheet `v=10`, script `v=6`.
+
 ### Feature buttons on every page
 - Added a **MeshMonitoring.com banner** with the Mesh Monitoring logo at the very
   top of every page, above the LIVE bar. Logo saved as
