@@ -5,6 +5,11 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### Repository
+- Added `README.md` describing albertamesh.ca, what the site covers, how it is
+  built, and how to update and publish it.
+- Added this `CHANGELOG.md`.
+
 ### Homepage
 - Added a neon green **Mesh Links Dashboards and Mesh Monitors** button directly
   under the page title, linking to the YYC Mesh Links page.
