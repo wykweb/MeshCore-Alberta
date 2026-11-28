@@ -23,14 +23,14 @@ what each bot is and which networks and channels it runs on.
 | **Telekom Meshcore Bot** | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
 | **TUSb0t** (Tuscany Bot) | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
 | **MeshcoreAlberta.ca** | Active on some channels only | `#bot`, `#test`, `#testing` and more |
-| **Cyb380t** | SW bot | `#bot`, `#test` |
+| **Cyb3r80t** | SW bot | `#bot`, `#test` |
 | **Sw@mpBRute** | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
 
 ## MeshCore Bot Commands
 
 Send a command as a message on any channel a bot listens to. The best channels
-for bot commands are `#bot`, `#test` and `#testing`. Send `cmd` to have a bot
-reply with its list of commands.
+for bot commands are `#bot`, `#test` and `#testing`. Send `cmd` to have every bot
+that hears it reply with its list of commands.
 
 ### Telekom Meshcore Bot
 
@@ -46,6 +46,14 @@ Weather needs a location after `wx`, for example `wx Calgary`, `wx yyc` or
 `aqi` `rain` `solar` `joke` `dadjoke` `hello` `dice` `roll` `magic8` `cmd` `help`
 
 Weather needs no location: `wx` on its own returns the current weather in Calgary.
+
+### Cyb3r80t
+
+`cmd` `ping` `version` `test` `path` `prefix` `leaderboard` `stats` `sun` `moon`
+`wx` `aqi` `rain` `wind` `snow` `solar` `joke` `dadjoke` `hello` `dice` `roll` `magic8`
+
+This bot also gives forecasts: `snow` for the snow forecast, `wind` for the wind
+forecast and `rain` for the rain forecast.
 
 ### Tips
 

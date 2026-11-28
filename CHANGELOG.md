@@ -19,6 +19,8 @@ Newest changes are listed first.
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
 - Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and
   TUSb0t, how weather (`wx`) works for each, and tips for `test`, `ping` and `path`.
+- Added Cyb3r80t commands, including its `snow`, `wind` and `rain` forecasts,
+  and corrected its name in the MeshCore Bots table (was "Cyb380t").
 
 ### Header
 - The "Alberta MeshCore" site name in the header now links to the homepage
