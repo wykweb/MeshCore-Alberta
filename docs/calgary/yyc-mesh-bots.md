@@ -25,3 +25,30 @@ what each bot is and which networks and channels it runs on.
 | **MeshcoreAlberta.ca** | Active on some channels only | `#bot`, `#test`, `#testing` and more |
 | **Cyb380t** | SW bot | `#bot`, `#test` |
 | **Sw@mpBRute** | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
+
+## MeshCore Bot Commands
+
+Send a command as a message on any channel a bot listens to. The best channels
+for bot commands are `#bot`, `#test` and `#testing`. Send `cmd` to have a bot
+reply with its list of commands.
+
+### Telekom Meshcore Bot
+
+`test` `ping` `help` `hello` `cmd` `advert` `wx` `aqi` `sun` `moon` `solar`
+`hfcond` `satpass` `prefix` `path` `sports` `dice`
+
+Weather needs a location after `wx`, for example `wx Calgary`, `wx yyc` or
+`wx Airdrie`.
+
+### TUSb0t (Tuscany Bot)
+
+`ping` `version` `test` `path` `prefix` `leaderboard` `stats` `sun` `moon` `wx`
+`aqi` `rain` `solar` `joke` `dadjoke` `hello` `dice` `roll` `magic8` `cmd` `help`
+
+Weather needs no location: `wx` on its own returns the current weather in Calgary.
+
+### Tips
+
+- `test` and `ping` trigger every bot that hears the command, so they are a quick
+  way to check which bots are in range.
+- `path` shows the route your message took through the MeshCore repeaters.

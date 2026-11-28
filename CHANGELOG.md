@@ -17,6 +17,8 @@ Newest changes are listed first.
   ForestClaw, Nibiru and Krabs / Krab, with the networks and channels each runs on.
 - Added the **MeshCore Bots** table: Telekom Meshcore Bot, TUSb0t (Tuscany Bot),
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
+- Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and
+  TUSb0t, how weather (`wx`) works for each, and tips for `test`, `ping` and `path`.
 
 ### Header
 - The "Alberta MeshCore" site name in the header now links to the homepage
