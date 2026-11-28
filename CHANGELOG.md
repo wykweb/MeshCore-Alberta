@@ -71,6 +71,8 @@ Newest changes are listed first.
 
 ### Repository
 - README: added the Mesh Channels and YYC Mesh Bots pages to "What's on the site".
+- README: added the LIVE Telegram and Discord monitoring links, Mesh Calgary on
+  Telegram and YYCMesh to "Join the community".
 - Added `README.md` describing albertamesh.ca, what the site covers and how it
   is built.
 - Added this `CHANGELOG.md`.

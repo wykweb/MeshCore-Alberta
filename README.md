@@ -37,6 +37,10 @@ This repository holds the source of the albertamesh.ca website.
 - [Calgary MeshCore Discord](https://discord.com/invite/CznDhsRWnJ)
 - [MeshCore Canada](https://meshcore.ca/)
 - [Canadaverse](https://canadaverse.org/)
+- [📡 Monitor LIVE the YYC Meshtastic Network on Telegram](https://t.me/+2YpADURQ7Pc3MWNh)
+- [💬 Monitor the YYC MeshCore Network LIVE on Discord](https://discord.gg/CznDhsRWnJ)
+- [✈️ Mesh Calgary on Telegram](https://t.me/meshtcalgary)
+- [🌐 YYC Meshtastic Custom Network - YYCMesh](https://yycmesh.com/about)
 
 ## How the site is built
 
