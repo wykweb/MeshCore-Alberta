@@ -49,6 +49,8 @@ Newest changes are listed first.
   🦀 Krabs / Krab, 🦫 WYK2 and 🔮 WYK8.
 - WYK2 and WYK8: added full names and node IDs (`!433c8308`, `!433c823c`);
   WYK2 takes `cmd` by DM, WYK8 takes `ask:` by DM.
+- Krabs: added its long name (Krabs Node), short name (Krab) and node ID
+  (`!9a9f3481`).
 - Added **Krabs AI chat** (talk to it by name on Canadaverse LongFast and
   MediumFast) and changed Krabs / Krab to "AI bot" in the Meshtastic Bots table.
 - Added **BearClaw and ForestClaw mesh statistics**: `bear help` / `forest help`

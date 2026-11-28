@@ -14,7 +14,7 @@ what each bot is and which networks and channels it runs on.
 | 🐻 **BearClaw** | Private AI bot | YYC Meshtastic |
 | 🌲 **ForestClaw** | Private AI bot | Canadaverse Meshtastic |
 | 🪐 **Nibiru** | Private AI bot | Official Meshtastic |
-| 🦀 **Krabs / Krab** | AI bot | Canadaverse: LongFast and MediumFast |
+| 🦀 **Krabs Node** (short name `Krab`)<br>Node `!9a9f3481` | AI bot | Canadaverse: LongFast and MediumFast |
 
 ## Meshtastic Bot Commands
 
