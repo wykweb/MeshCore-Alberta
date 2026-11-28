@@ -9,6 +9,9 @@ Newest changes are listed first.
 - Created `docs/calgary/mesh-channels.md` under **Calgary** (after YYC Mesh Bots),
   with **Meshtastic Channels** and **MeshCore Channels** sections. The MeshCore
   section starts with a copy of the Calgary RX channel list.
+- Added the **Meshtastic Channels** table: Custom (main YYC channel), LongFast,
+  MediumFast, LongTurbo, YYC, Airdrie, Calgary, Test and TUSW1 (Tuscany), with
+  the key for each.
 - Added a violet **📻 Mesh Channels** button on its own row, last in the top
   button area of every page. Stylesheet `v=10`, script `v=6`.
 
