@@ -22,6 +22,8 @@ Newest changes are listed first.
   ForestClaw, Nibiru and Krabs / Krab, with the networks and channels each runs on.
 - Added **Meshtastic Bot Commands** for F0X0, WYK0, WYK2 and WYK8, and the WYK8
   `ask:` AI command.
+- Added **Krabs AI chat** (talk to it by name on Canadaverse LongFast and
+  MediumFast) and changed Krabs / Krab to "AI bot" in the Meshtastic Bots table.
 - Added the **MeshCore Bots** table: Telekom Meshcore Bot, TUSb0t (Tuscany Bot),
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
 - Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and

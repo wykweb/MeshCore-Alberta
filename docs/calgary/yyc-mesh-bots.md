@@ -14,7 +14,7 @@ what each bot is and which networks and channels it runs on.
 | **BearClaw** | Private AI bot | YYC Meshtastic |
 | **ForestClaw** | Private AI bot | Canadaverse Meshtastic |
 | **Nibiru** | Private AI bot | Official Meshtastic |
-| **Krabs / Krab** | Bot | Canadaverse: LongFast and MediumFast |
+| **Krabs / Krab** | AI bot | Canadaverse: LongFast and MediumFast |
 
 ## Meshtastic Bot Commands
 
@@ -31,6 +31,15 @@ WYK8 also answers questions with AI. Start your message with `ask:` followed by
 your question, for example:
 
 `ask: what are the news from today`
+
+### Krabs AI chat
+
+Krabs is the most fun and reliable AI bot on Meshtastic Canadaverse. On the
+LongFast or MediumFast channels, just talk to it by name, for example:
+
+- `Krabs how is the weather today?`
+- `Krabs how are you doing?`
+- `hello Krabs`
 
 ## MeshCore Bots
 
