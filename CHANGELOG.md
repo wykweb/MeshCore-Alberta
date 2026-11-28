@@ -46,7 +46,9 @@ Newest changes are listed first.
 - F0X0 and WYK0: added their full names with icons, BBS, and node IDs
   (`!3839f73d`, `!0f9acbc3`); WYK0 takes `cmd` by DM.
 - Added icons to the bots table: 🐻 BearClaw, 🌲 ForestClaw, 🪐 Nibiru,
-  🦀 Krabs / Krab, 🦫 WYK2 and 🔮🧙 WYK8.
+  🦀 Krabs / Krab, 🦫 WYK2 and 🔮 WYK8.
+- WYK2 and WYK8: added full names and node IDs (`!433c8308`, `!433c823c`);
+  WYK2 takes `cmd` by DM, WYK8 takes `ask:` by DM.
 - Added **Krabs AI chat** (talk to it by name on Canadaverse LongFast and
   MediumFast) and changed Krabs / Krab to "AI bot" in the Meshtastic Bots table.
 - Added **BearClaw and ForestClaw mesh statistics**: `bear help` / `forest help`
