@@ -36,6 +36,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshView - Calgary](https://yycmesh.meshmonitoring.com/chat){ target="_blank" rel="noopener" } ([YYC Mesh - Observer Zapp Mobile](https://yycmesh.meshmonitoring.com/){ target="_blank" rel="noopener" })
 - [MeshView YYC - Calgary](https://yyc.meshmonitoring.com/chat){ target="_blank" rel="noopener" } ([YYC Mesh - Observer WYK0 bot](https://yyc.meshmonitoring.com/){ target="_blank" rel="noopener" })
 - [MeshView World](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
+- [MeshSense Global Map](https://meshsense.affirmatech.com/){ target="_blank" rel="noopener" }
 
 ## Canadaverse
 
