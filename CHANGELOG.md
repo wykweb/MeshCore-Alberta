@@ -26,6 +26,8 @@ Newest changes are listed first.
   MediumFast) and changed Krabs / Krab to "AI bot" in the Meshtastic Bots table.
 - Added **BearClaw and ForestClaw mesh statistics**: `bear help` / `forest help`
   and the shared statistics commands.
+- Added a "Krabs is super funny" tip box with four real Krabs replies and a
+  link to the Krabs node on MeshView.
 - Added the **MeshCore Bots** table: Telekom Meshcore Bot, TUSb0t (Tuscany Bot),
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
 - Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and
