@@ -52,12 +52,14 @@ Weather needs no location: `wx` on its own returns the current weather in Calgar
 `cmd` lists the commands, and `help <command>` shows how to use one, for example
 `help wx`.
 
-### Cyb3r80t
+### Cyb3r80t and Sw@mpBRute
+
+Both bots respond to the same commands.
 
 `cmd` `ping` `version` `test` `path` `prefix` `leaderboard` `stats` `sun` `moon`
 `wx` `aqi` `rain` `wind` `snow` `solar` `joke` `dadjoke` `hello` `dice` `roll` `magic8`
 
-This bot also gives forecasts: `snow` for the snow forecast, `wind` for the wind
+Both also give forecasts: `snow` for the snow forecast, `wind` for the wind
 forecast and `rain` for the rain forecast.
 
 ### Tips

@@ -23,6 +23,8 @@ Newest changes are listed first.
   and corrected its name in the MeshCore Bots table (was "Cyb380t").
 - Added `help` / `help <command>` usage, plus `t` (short for `test`) and
   `@string` to the Telekom Meshcore Bot commands.
+- Sw@mpBRute uses the same commands as Cyb3r80t, including the `snow`, `wind`
+  and `rain` forecasts; both now share one section.
 
 ### Header
 - The "Alberta MeshCore" site name in the header now links to the homepage
