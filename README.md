@@ -1,6 +1,6 @@
 # Alberta MeshCore
 
-**Website: [albertamesh.ca](https://albertamesh.ca)**
+**Website: [AlbertaMesh.ca](https://albertamesh.ca/) & [MeshcoreAlberta.ca](https://meshcorealberta.ca/)**
 
 Alberta MeshCore is a community-supported project helping people across Calgary
 and Alberta build resilient, long-range, off-grid text communication networks
