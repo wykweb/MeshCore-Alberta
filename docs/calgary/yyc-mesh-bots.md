@@ -78,6 +78,9 @@ Both bots support:
 
 `X` is a node's name, short name or `!id`.
 
+Both also chat with AI: start a question with `@BearClaw` or `@ForestClaw`, for
+example `@BearClaw how busy is the mesh today?`
+
 ## MeshCore Bots
 
 | Bot | Activity | Channels |
