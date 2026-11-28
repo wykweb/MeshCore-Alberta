@@ -642,3 +642,112 @@
   color: #fff;
   box-shadow: 0 0 1rem rgb(139 44 245 / 75%);
 }
+
+/* Mesh Channels banner: violet card with satellite, mesh and tower icons */
+.md-typeset a.ch-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.4rem 0 1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgb(168 85 247 / 60%);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(circle at 14% 50%, rgb(168 85 247 / 28%), transparent 55%),
+    linear-gradient(135deg, #140b22, #22113d 60%, #140b22);
+  box-shadow: 0 0 1.1rem rgb(168 85 247 / 32%), inset 0 0 1.5rem rgb(168 85 247 / 10%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset a.ch-banner:hover,
+.md-typeset a.ch-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 1.8rem rgb(168 85 247 / 55%), inset 0 0 1.5rem rgb(168 85 247 / 14%);
+}
+
+.md-typeset .ch-banner__icons {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 0 0 auto;
+}
+
+.md-typeset .ch-banner__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border: 1px solid rgb(196 140 255 / 55%);
+  border-radius: 50%;
+  background: rgb(139 44 245 / 22%);
+  box-shadow: 0 0 0.7rem rgb(168 85 247 / 45%);
+}
+
+.md-typeset .ch-banner__icon--main {
+  width: 3.3rem;
+  height: 3.3rem;
+  background: rgb(139 44 245 / 40%);
+}
+
+.md-typeset .ch-banner__icon svg {
+  width: 66%;
+  height: 66%;
+  fill: none;
+  stroke: #e3c8ff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 0.25rem rgb(196 140 255 / 80%));
+}
+
+.md-typeset .ch-banner__icon--main svg circle {
+  fill: #e3c8ff;
+}
+
+.md-typeset .ch-banner__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1 1 auto;
+}
+
+.md-typeset .ch-banner__title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 0 0 0.6rem rgb(168 85 247 / 60%);
+}
+
+.md-typeset .ch-banner__sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #d4b1ff;
+  letter-spacing: 0.03em;
+}
+
+.md-typeset .ch-banner__cta {
+  flex: 0 0 auto;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #8b2cf5;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.8rem rgb(139 44 245 / 65%);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.ch-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .md-typeset .ch-banner__text {
+    align-items: center;
+  }
+}
