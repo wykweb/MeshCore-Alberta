@@ -6,6 +6,10 @@ Newest changes are listed first.
 ## 2026-11-28
 
 ### Feature buttons on every page
+- Added a **LIVE bar** at the top of every page (homepage included) with a
+  pulsing LIVE badge and two buttons: Telegram (YYC Meshtastic, blue) and
+  Discord (YYC MeshCore, purple). Both open in a new tab. Stylesheet `v=7`,
+  script `feature-buttons.js?v=2`.
 - The green **Mesh Links Dashboards and Mesh Monitors** and orange
   **🤖 MeshCore & Meshtastic Mesh Bots** buttons now appear under the page
   title on every page (`docs/javascripts/feature-buttons.js`).
