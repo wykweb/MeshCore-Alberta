@@ -41,6 +41,23 @@ LongFast or MediumFast channels, just talk to it by name, for example:
 - `Krabs how are you doing?`
 - `hello Krabs`
 
+### BearClaw and ForestClaw mesh statistics
+
+These AI bots report live mesh statistics. Send `bear help` to BearClaw or
+`forest help` to ForestClaw for the list of commands.
+
+| Bot | Help command | Statistics for |
+|---|---|---|
+| 🐻 **BearClaw** | `bear help` | YYC Meshtastic Custom Mesh |
+| 🌲 **ForestClaw** | `forest help` | Canadaverse Meshtastic |
+
+Both bots support:
+
+`status` `online` `top` `talkers` `chat` `new` `busiest hour` `node X`
+`battery X` `temp X` `last X`
+
+`X` is a node's name, short name or `!id`.
+
 ## MeshCore Bots
 
 | Bot | Activity | Channels |
