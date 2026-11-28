@@ -5,6 +5,11 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### Header
+- The "Alberta MeshCore" site name in the header now links to the homepage
+  on every page (`docs/javascripts/header-home-link.js`). Stylesheet version
+  raised to `v=3`.
+
 ### Repository
 - Added `README.md` describing albertamesh.ca, what the site covers and how it
   is built.
