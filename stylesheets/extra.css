@@ -623,3 +623,22 @@
     align-items: center;
   }
 }
+
+/* Violet Mesh Channels button */
+.md-typeset .md-button--violet {
+  padding: 0.625em 1.1em;
+  margin-bottom: 0.3em;
+  background-color: #8b2cf5;
+  border-color: #8b2cf5;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 0 0.6rem rgb(139 44 245 / 50%);
+}
+
+.md-typeset .md-button--violet:hover,
+.md-typeset .md-button--violet:focus {
+  background-color: #a052ff;
+  border-color: #a052ff;
+  color: #fff;
+  box-shadow: 0 0 1rem rgb(139 44 245 / 75%);
+}

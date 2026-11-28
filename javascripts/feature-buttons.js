@@ -4,6 +4,7 @@
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
 //  3. The Mesh Calgary (Telegram) and YYCMesh buttons, on a row below.
+//  4. The Mesh Channels button, on its own row at the end.
 (function () {
   var LIVE_LINKS = [
     {
@@ -73,6 +74,15 @@
     return a;
   }
 
+  function channelsButton(home) {
+    var wrap = document.createElement("p");
+    wrap.className = "channels-button";
+    wrap.innerHTML =
+      '<a class="md-button md-button--violet" href="' + home +
+      'calgary/mesh-channels/">\uD83D\uDCFB Mesh Channels</a>';
+    return wrap;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -98,7 +108,9 @@
       bar.insertAdjacentElement("afterend", feature);
     }
 
-    feature.insertAdjacentElement("afterend", communityButtons());
+    var community = communityButtons();
+    feature.insertAdjacentElement("afterend", community);
+    community.insertAdjacentElement("afterend", channelsButton(home));
   }
 
   if (typeof document$ !== "undefined") {
