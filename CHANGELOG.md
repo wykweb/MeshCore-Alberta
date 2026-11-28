@@ -21,6 +21,8 @@ Newest changes are listed first.
   TUSb0t, how weather (`wx`) works for each, and tips for `test`, `ping` and `path`.
 - Added Cyb3r80t commands, including its `snow`, `wind` and `rain` forecasts,
   and corrected its name in the MeshCore Bots table (was "Cyb380t").
+- Added `help` / `help <command>` usage, plus `t` (short for `test`) and
+  `@string` to the Telekom Meshcore Bot commands.
 
 ### Header
 - The "Alberta MeshCore" site name in the header now links to the homepage

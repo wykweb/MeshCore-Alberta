@@ -31,11 +31,13 @@ what each bot is and which networks and channels it runs on.
 Send a command as a message on any channel a bot listens to. The best channels
 for bot commands are `#bot`, `#test` and `#testing`. Send `cmd` to have every bot
 that hears it reply with its list of commands.
+`help` also triggers some bots and rooms; on some bots `help <command>` explains
+how to use a command.
 
 ### Telekom Meshcore Bot
 
-`test` `ping` `help` `hello` `cmd` `advert` `wx` `aqi` `sun` `moon` `solar`
-`hfcond` `satpass` `prefix` `path` `sports` `dice`
+`test` (or `t`) `ping` `help` `hello` `cmd` `advert` `@string` `wx` `aqi` `sun`
+`moon` `solar` `hfcond` `satpass` `prefix` `path` `sports` `dice`
 
 Weather needs a location after `wx`, for example `wx Calgary`, `wx yyc` or
 `wx Airdrie`.
@@ -46,6 +48,9 @@ Weather needs a location after `wx`, for example `wx Calgary`, `wx yyc` or
 `aqi` `rain` `solar` `joke` `dadjoke` `hello` `dice` `roll` `magic8` `cmd` `help`
 
 Weather needs no location: `wx` on its own returns the current weather in Calgary.
+
+`cmd` lists the commands, and `help <command>` shows how to use one, for example
+`help wx`.
 
 ### Cyb3r80t
 
