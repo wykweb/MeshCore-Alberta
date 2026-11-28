@@ -5,6 +5,11 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### Feature buttons on every page
+- The green **Mesh Links Dashboards and Mesh Monitors** and orange
+  **🤖 MeshCore & Meshtastic Mesh Bots** buttons now appear under the page
+  title on every page (`docs/javascripts/feature-buttons.js`).
+
 ### Homepage: Mesh Bots button
 - Added an orange **🤖 MeshCore & Meshtastic Mesh Bots** button beside the neon
   green button, linking to the YYC Mesh Bots page (`.md-button--orange` style).
