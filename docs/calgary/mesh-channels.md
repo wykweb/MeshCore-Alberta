@@ -55,24 +55,40 @@ The public channel uses the default Primary Channel 0 settings (key `AQ==`).
     preset will replace LongFast as the default in North America. Until then, keep
     using the custom settings above.
 
-### YYC Custom Mesh vs. default Meshtastic
+### YYC Custom Mesh vs. Meshtastic LongFast vs. LongTurbo
 
-The default (main) Meshtastic network uses different settings. In North America
-(US region), a freshly flashed radio uses:
+There are three Meshtastic setups you may run into around Calgary. In North
+America (US region) the defaults are:
 
-| Setting | YYC Custom Mesh | Default Meshtastic (LongFast) |
-|---|---|---|
-| Preset | Off (custom) | LongFast |
-| Bandwidth | 500 kHz | 250 kHz |
-| Spread Factor | 11 | 11 |
-| Coding Rate | 4/8 | 4/5 |
-| Frequency | 902.6875 MHz | 906.875 MHz (slot 20) |
-| Main channel | Custom | LongFast |
+| Setting | YYC Custom Mesh | Meshtastic LongFast | Meshtastic LongTurbo |
+|---|---|---|---|
+| Preset | Off (custom) | LongFast | LongTurbo |
+| Bandwidth | 500 kHz | 250 kHz | 500 kHz |
+| Spread Factor | 11 | 11 | 11 |
+| Coding Rate | 4/8 | 4/5 | 4/8 |
+| Frequency | 902.6875 MHz | 906.875 MHz (slot 20) | 908.750 MHz (slot 14) |
+| Main channel | Custom | LongFast | LongTurbo |
+| Who uses it | YYC Mesh community | Long-time default; still used when the region is set from an app or CLI | New US default in Meshtastic 2.8 (region set on the device) |
 
-Source: [Meshtastic radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" }.
-The LongFast frequency is the US default after a factory reset (frequency slot 0,
-which works out to slot 20). Radios on different settings cannot hear each other,
-so switch your LoRa settings to match the network you want to join.
+!!! warning "These three networks cannot talk to each other"
+
+    Each setup runs on its own frequency, so a radio on one of them cannot hear
+    radios on the other two. YYC and Calgary mesh users need to choose which
+    network they want to join and set their LoRa settings to match.
+
+Sources: [Meshtastic radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" }
+and [Finding your local mesh](https://meshtastic.org/blog/finding-your-local-mesh/){ target="_blank" rel="noopener" }.
+The frequencies are the US defaults when the primary channel keeps its default
+name. In Meshtastic 2.8, a new node set to the US region on the device screen
+for the first time starts on LongTurbo; setting the region from an app or the
+CLI leaves it on LongFast.
+
+!!! success "YYCMesh in the Meshtastic 2.8 announcement"
+
+    Meshtastic's own 2.8 release post points to YYCMesh in Calgary as an example
+    of a large 500 kHz mesh running settings close to LongTurbo, with more than
+    300 nodes on its public channel.
+    [Read "Let's talk about 2.8" on meshtastic.org](https://meshtastic.org/blog/lets-talk-about-2-8/){ target="_blank" rel="noopener" }
 
 ### Channels
 

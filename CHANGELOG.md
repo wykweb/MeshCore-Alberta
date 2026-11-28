@@ -17,6 +17,10 @@ Newest changes are listed first.
   settings (500 kHz, SF 11, CR 4/8, 902.6875 MHz), iOS and saving tips, the
   planned move to LongTurbo, and a comparison with default LongFast
   (250 kHz, SF 11, CR 4/5, 906.875 MHz) from the Meshtastic docs.
+- Added a **LongTurbo** column (500 kHz, SF 11, CR 4/8, 908.750 MHz) and a
+  warning that YYC Custom, LongFast and LongTurbo are on three different
+  frequencies and cannot talk to each other.
+- Added a link to Meshtastic's "Let's talk about 2.8" post, which mentions YYCMesh.
 - Added a violet **Mesh Channels banner** (satellite antenna, mesh network and
   radio tower icons) as the last item in the top area of every page.
   Stylesheet `v=11`, script `v=7`.
