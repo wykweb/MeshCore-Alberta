@@ -1,6 +1,7 @@
 # Alberta MeshCore
 
 [Mesh Links Dashboards and Mesh Monitors](calgary/yyc-mesh-links.md){ .md-button .md-button--neon }
+[🤖 MeshCore & Meshtastic Mesh Bots](calgary/yyc-mesh-bots.md){ .md-button .md-button--orange }
 
 ## Building Alberta’s community-operated off-grid LoRa mesh network
 

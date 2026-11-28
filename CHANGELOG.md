@@ -5,6 +5,11 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### Homepage: Mesh Bots button
+- Added an orange **🤖 MeshCore & Meshtastic Mesh Bots** button beside the neon
+  green button, linking to the YYC Mesh Bots page (`.md-button--orange` style).
+  Stylesheet version raised to `v=4`.
+
 ### New page: YYC Mesh Bots
 - Created `docs/calgary/yyc-mesh-bots.md` and added it to the menu under
   **Calgary** (after YYC Mesh Links).
