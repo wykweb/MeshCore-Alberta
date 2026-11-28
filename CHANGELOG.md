@@ -6,6 +6,9 @@ Newest changes are listed first.
 ## 2026-11-28
 
 ### Feature buttons on every page
+- Added a **MeshMonitoring.com banner** with the Mesh Monitoring logo at the very
+  top of every page, above the LIVE bar. Logo saved as
+  `docs/assets/meshmonitoring-logo.webp`. Stylesheet `v=9`, script `v=4`.
 - Added a third row on every page, below the Mesh Links and Mesh Bots buttons:
   **Mesh Calgary on Telegram** (blue) and **YYC Meshtastic Custom Network -
   YYCMesh** (teal). Both open in a new tab. Stylesheet `v=8`, script `v=3`.

@@ -2,6 +2,7 @@
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
+//  3. The Mesh Calgary (Telegram) and YYCMesh buttons, on a row below.
 (function () {
   var LIVE_LINKS = [
     {
@@ -43,6 +44,17 @@
     return wrap;
   }
 
+  function communityButtons() {
+    var wrap = document.createElement("p");
+    wrap.className = "community-buttons";
+    wrap.innerHTML =
+      '<a class="md-button md-button--telegram" href="https://t.me/meshtcalgary" ' +
+      'target="_blank" rel="noopener">\u2708\uFE0F Mesh Calgary on Telegram</a> ' +
+      '<a class="md-button md-button--yycmesh" href="https://yycmesh.com/about" ' +
+      'target="_blank" rel="noopener">\uD83C\uDF10 YYC Meshtastic Custom Network - YYCMesh</a>';
+    return wrap;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -58,9 +70,15 @@
       article.insertBefore(bar, article.firstChild);
     }
 
-    if (!article.querySelector(".md-button--neon")) {
-      bar.insertAdjacentElement("afterend", featureButtons(home));
+    var feature = article.querySelector(".md-button--neon");
+    if (feature) {
+      feature = feature.closest("p") || feature;
+    } else {
+      feature = featureButtons(home);
+      bar.insertAdjacentElement("afterend", feature);
     }
+
+    feature.insertAdjacentElement("afterend", communityButtons());
   }
 
   if (typeof document$ !== "undefined") {

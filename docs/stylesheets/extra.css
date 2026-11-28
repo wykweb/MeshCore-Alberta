@@ -546,3 +546,80 @@
   color: #fff;
   box-shadow: 0 0 1rem rgb(15 159 143 / 70%);
 }
+
+/* MeshMonitoring.com banner: logo card at the very top of every page */
+.md-typeset a.mm-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgb(57 255 20 / 55%);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(circle at 12% 50%, rgb(57 255 20 / 22%), transparent 55%),
+    linear-gradient(135deg, #0b140d, #102417 60%, #0b140d);
+  box-shadow: 0 0 1.1rem rgb(57 255 20 / 28%), inset 0 0 1.5rem rgb(57 255 20 / 8%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset a.mm-banner:hover,
+.md-typeset a.mm-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 1.8rem rgb(57 255 20 / 50%), inset 0 0 1.5rem rgb(57 255 20 / 12%);
+}
+
+.md-typeset .mm-banner__logo {
+  flex: 0 0 auto;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 0.6rem rgb(57 255 20 / 55%));
+}
+
+.md-typeset .mm-banner__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1 1 auto;
+}
+
+.md-typeset .mm-banner__title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 0 0 0.6rem rgb(57 255 20 / 45%);
+}
+
+.md-typeset .mm-banner__sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #7dff5e;
+  letter-spacing: 0.03em;
+}
+
+.md-typeset .mm-banner__cta {
+  flex: 0 0 auto;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #39ff14;
+  color: #0b1a05;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.8rem rgb(57 255 20 / 55%);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.mm-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .md-typeset .mm-banner__text {
+    align-items: center;
+  }
+}

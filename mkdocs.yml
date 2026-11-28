@@ -19,14 +19,14 @@ theme:
     - toc.follow
 
 extra_css:
-  - stylesheets/extra.css?v=8
+  - stylesheets/extra.css?v=9
   - assets/regions/regions.css
 
 extra_javascript:
   - assets/regions/regions.js
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=1
-  - javascripts/feature-buttons.js?v=3
+  - javascripts/feature-buttons.js?v=4
 
 plugins:
   - search
