@@ -337,3 +337,20 @@
     text-align: center;
   }
 }
+
+/* Neon green homepage button (Mesh Links Dashboards and Mesh Monitors) */
+.md-typeset .md-button--neon {
+  background-color: #39ff14;
+  border-color: #39ff14;
+  color: #0b1a05;
+  font-weight: 700;
+  box-shadow: 0 0 0.6rem rgb(57 255 20 / 45%);
+}
+
+.md-typeset .md-button--neon:hover,
+.md-typeset .md-button--neon:focus {
+  background-color: #6cff52;
+  border-color: #6cff52;
+  color: #0b1a05;
+  box-shadow: 0 0 1rem rgb(57 255 20 / 70%);
+}
