@@ -11,9 +11,9 @@ what each bot is and which networks and channels it runs on.
 | 🤖 **WYK0 bot w/BBS**<br>DM `cmd`<br>Node `!0f9acbc3` | Bot with BBS | YYC Custom Mesh: Custom Channel<br>Canadaverse: LongFast<br>Main Meshtastic: LongFast |
 | **WYK2** | Bot | Canadaverse: LongFast |
 | **WYK8** | AI bot | Canadaverse: LongFast<br>Main Meshtastic: LongFast |
-| **BearClaw** | Private AI bot | YYC Meshtastic |
-| **ForestClaw** | Private AI bot | Canadaverse Meshtastic |
-| **Nibiru** | Private AI bot | Official Meshtastic |
+| 🐻 **BearClaw** | Private AI bot | YYC Meshtastic |
+| 🌲 **ForestClaw** | Private AI bot | Canadaverse Meshtastic |
+| 🪐 **Nibiru** | Private AI bot | Official Meshtastic |
 | **Krabs / Krab** | AI bot | Canadaverse: LongFast and MediumFast |
 
 ## Meshtastic Bot Commands
