@@ -70,6 +70,7 @@ Newest changes are listed first.
   raised to `v=3`.
 
 ### Repository
+- README: added the Mesh Channels and YYC Mesh Bots pages to "What's on the site".
 - Added `README.md` describing albertamesh.ca, what the site covers and how it
   is built.
 - Added this `CHANGELOG.md`.

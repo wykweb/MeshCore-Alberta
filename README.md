@@ -13,6 +13,13 @@ This repository holds the source of the albertamesh.ca website.
 - **[Mesh Links, Dashboards and Mesh Monitors](https://albertamesh.ca/calgary/yyc-mesh-links/)**:
   maps, live activity, chat viewers and monitoring tools for the Calgary (YYC)
   MeshCore and Meshtastic networks, plus Canadaverse resources.
+- **[Mesh Channels](https://albertamesh.ca/calgary/mesh-channels/)**: the
+  Meshtastic channels used in Calgary (YYC) with the key for each, including the
+  main Custom channel, and the recommended MeshCore channels by topic (community,
+  weather, emergency, radio, testing and more).
+- **[YYC Mesh Bots](https://albertamesh.ca/calgary/yyc-mesh-bots/)**: the
+  Meshtastic and MeshCore bots serving the Calgary mesh, the channels they run
+  on, and the commands they respond to, including the AI bots.
 - **Regional networks**: overview and configuration pages for
   [Calgary](https://albertamesh.ca/calgary/), [Airdrie](https://albertamesh.ca/airdrie/),
   [Edmonton](https://albertamesh.ca/edmonton/), [Red Deer](https://albertamesh.ca/red-deer/)
