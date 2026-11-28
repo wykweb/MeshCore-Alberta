@@ -12,6 +12,11 @@ Newest changes are listed first.
 - Added the **Meshtastic Channels** table: Custom (main YYC channel), LongFast,
   MediumFast, LongTurbo, YYC, Airdrie, Calgary, Test and TUSW1 (Tuscany), with
   the key for each.
+- Added **YYC Mesh radio settings** to the Meshtastic section: why default
+  Meshtastic firmware cannot talk on the YYC Custom Mesh, the custom LoRa
+  settings (500 kHz, SF 11, CR 4/8, 902.6875 MHz), iOS and saving tips, the
+  planned move to LongTurbo, and a comparison with default LongFast
+  (250 kHz, SF 11, CR 4/5, 906.875 MHz) from the Meshtastic docs.
 - Added a violet **Mesh Channels banner** (satellite antenna, mesh network and
   radio tower icons) as the last item in the top area of every page.
   Stylesheet `v=11`, script `v=7`.
