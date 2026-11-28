@@ -41,26 +41,10 @@ hosted on GitHub Pages at the custom domain albertamesh.ca.
 |---|---|
 | `docs/` | The website pages, written in Markdown |
 | `docs/stylesheets/extra.css` | Custom styles (for example the neon green homepage button) |
-| `docs/CNAME` | The custom domain, `albertamesh.ca`. Do not remove it. |
 | `mkdocs.yml` | Site settings and the navigation menu |
 | `start.sh` | Opens the project, pulls the latest changes and launches VS Code |
 | `publish.sh` | Builds, commits, pushes and deploys the site in one step |
 | `CHANGELOG.md` | A record of changes, including the full YYC Mesh Links list |
-
-## Updating the site
-
-On the maintainer's Mac:
-
-```zsh
-cd ~/GitHub/MeshCore-Alberta
-./start.sh                                   # activate environment, pull, open VS Code
-mkdocs serve                                 # preview at http://127.0.0.1:8000 (Control + C to stop)
-./publish.sh "Describe what you changed"     # build check, commit, push, deploy
-```
-
-`publish.sh` stops without publishing anything if the site fails to build.
-After a change to `docs/stylesheets/extra.css`, raise the version number in
-`mkdocs.yml` (`stylesheets/extra.css?v=2` to `?v=3`) so browsers load the new styles.
 
 ## Credits
 

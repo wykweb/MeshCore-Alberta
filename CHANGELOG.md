@@ -6,8 +6,8 @@ Newest changes are listed first.
 ## 2026-11-28
 
 ### Repository
-- Added `README.md` describing albertamesh.ca, what the site covers, how it is
-  built, and how to update and publish it.
+- Added `README.md` describing albertamesh.ca, what the site covers and how it
+  is built.
 - Added this `CHANGELOG.md`.
 
 ### Homepage
@@ -100,11 +100,3 @@ All links open in a new browser tab.
 - Canadaverse - MeshCore: https://canadaverse.org/
 - MeshCore Canada: https://meshcore.ca/ (also: Live Map - YYC: https://live.meshcore.ca/?iata=YYC&tab=Map)
 - Canadaverse Meshtastic & MeshCore MeshMonitor: https://meshmonitor.meshmonitoring.com
-
-## How to update the site
-
-1. Run `./start.sh` to activate the Python environment, pull the latest
-   changes and open the project in VS Code.
-2. Edit pages in `docs/`. Menu changes go in `mkdocs.yml`.
-3. Preview with `mkdocs serve` at http://127.0.0.1:8000 (Control + C to stop).
-4. Publish with `./publish.sh "Describe what you changed"`.
