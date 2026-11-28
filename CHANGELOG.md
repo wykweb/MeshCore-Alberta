@@ -27,6 +27,9 @@ Newest changes are listed first.
   and `rain` forecasts; both now share one section.
 
 ### Header
+- The header now always shows the linked "Alberta MeshCore" site name, even
+  after scrolling (the theme used to swap in the page title, which was not a
+  link). Stylesheet version raised to `v=5`.
 - The "Alberta MeshCore" site name in the header now links to the homepage
   on every page (`docs/javascripts/header-home-link.js`). Stylesheet version
   raised to `v=3`.

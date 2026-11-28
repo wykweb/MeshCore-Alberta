@@ -19,7 +19,7 @@ theme:
     - toc.follow
 
 extra_css:
-  - stylesheets/extra.css?v=4
+  - stylesheets/extra.css?v=5
   - assets/regions/regions.css
 
 extra_javascript:
