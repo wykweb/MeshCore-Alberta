@@ -45,6 +45,57 @@ Newest changes are listed first.
 - Fixed the custom domain in `.github/workflows/deploy.yml`
   (was `meshcore.ca`, now `albertamesh.ca`).
 
+## YYC Mesh Links page: full link list (as of 2026-11-28)
+
+Every link on https://albertamesh.ca/calgary/yyc-mesh-links/ by section.
+All links open in a new browser tab.
+
+### Mesh & Various Custom Dashboards
+
+- MeshMonitoring.com: https://meshmonitoring.com/
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Canadian NEWS Dashboard: https://cannewsdash.com/
+- MeshMonitor - Monitoring the Mesh: https://meshmonitor.meshmonitoring.com
+
+### YYC MeshCore
+
+- Calgary YYC MeshMapper: https://yyc.meshmapper.net/?lat=51.01674&lon=-114.00149&zoom=11.00
+- Calgary MeshCore Discord: https://discord.com/invite/CznDhsRWnJ
+- Calgary MeshCore Corescope LIVE Activity: https://live.meshcore.ca/#/live
+- Calgary MeshCore Observers: https://live.meshcore.ca/#/observers
+- Calgary MeshCore Channels: https://live.meshcore.ca/#/channels
+- Calgary MeshCore CartoLite: https://carto.canadaverse.org/
+- Calgary MeshCore Beacon: https://beacon.canadaverse.org/?tab=Live&iata=YYC
+- YYC MeshCore Beacon: https://dev.meshcore.ca/?tab=Map&iata=YYC
+- Calgary MeshCore Krabs Lagoon: https://canadaverse.org/krab/lagoon/
+- MeshMonitoring.com Crescope Calgary YYC: https://corescopeyyc.meshmonitoring.com/#/live
+- Calgary MeshCore CoreComms.net: https://corecomms.net/?region=na
+- Calgary MeshCore WAEV.app: https://waev.app/#/live-map/@51.08251,-114.08311,9.27z
+- Calgary MeshCore MeshRank.net Chat: https://www.meshrank.net/messages?channel=chat&region=ca
+- MeshMonitoring.com - Monitoring the Canadian & USA Mesh Networks: https://meshmonitoring.com/
+- Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
+- Canadaverse MeshCore Launch Directory: https://canadaverse.org/
+- MeshCore Canada: https://meshcore.ca/
+- YYC Meshtastic & YYC MeshCore MeshMonitor: https://yycmeshview.meshmonitoring.com
+
+### YYC Meshtastic
+
+- YYCmesh.com - Custom YYC Meshtastic Network: https://yycmesh.com/about
+- MeshView - MeshMonitoring.com (USA): https://meshview2.meshmonitoring.com/chat
+- MeshView - Canadaverse (Canada): https://ca.meshmonitoring.com/chat
+- MeshView - Calgary: https://yycmesh.meshmonitoring.com/chat (also: YYC Mesh - Observer Zapp Mobile: https://yycmesh.meshmonitoring.com/)
+- MeshView YYC - Calgary: https://yyc.meshmonitoring.com/chat (also: YYC Mesh - Observer WYK0 bot: https://yyc.meshmonitoring.com/)
+- MeshView World: https://meshview.world/static/instances.html
+- MeshSense Global Map: https://meshsense.affirmatech.com/
+- YYC MeshMonitor: https://yycmeshmonitor.meshmonitoring.com
+
+### Canadaverse
+
+- Canadaverse - Meshtastic: https://wiki.mt.gt/
+- Canadaverse - MeshCore: https://canadaverse.org/
+- MeshCore Canada: https://meshcore.ca/ (also: Live Map - YYC: https://live.meshcore.ca/?iata=YYC&tab=Map)
+- Canadaverse Meshtastic & MeshCore MeshMonitor: https://meshmonitor.meshmonitoring.com
+
 ## How to update the site
 
 1. Run `./start.sh` to activate the Python environment, pull the latest
