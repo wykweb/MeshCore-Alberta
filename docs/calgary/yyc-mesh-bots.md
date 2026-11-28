@@ -7,8 +7,8 @@ what each bot is and which networks and channels it runs on.
 
 | Bot | Type | Network & channels |
 |---|---|---|
-| **F0X0** | Bot | YYC Custom Mesh: Custom Channel |
-| **WYK0** | Bot | YYC Custom Mesh: Custom Channel<br>Canadaverse: LongFast<br>Main Meshtastic: LongFast |
+| 🦊🤖 **F0X0 bot w/BBS**<br>Node `!3839f73d` | Bot with BBS | YYC Custom Mesh: Custom Channel |
+| 🤖 **WYK0 bot w/BBS**<br>DM `cmd`<br>Node `!0f9acbc3` | Bot with BBS | YYC Custom Mesh: Custom Channel<br>Canadaverse: LongFast<br>Main Meshtastic: LongFast |
 | **WYK2** | Bot | Canadaverse: LongFast |
 | **WYK8** | AI bot | Canadaverse: LongFast<br>Main Meshtastic: LongFast |
 | **BearClaw** | Private AI bot | YYC Meshtastic |

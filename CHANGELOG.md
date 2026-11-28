@@ -43,6 +43,8 @@ Newest changes are listed first.
   ForestClaw, Nibiru and Krabs / Krab, with the networks and channels each runs on.
 - Added **Meshtastic Bot Commands** for F0X0, WYK0, WYK2 and WYK8, and the WYK8
   `ask:` AI command.
+- F0X0 and WYK0: added their full names with icons, BBS, and node IDs
+  (`!3839f73d`, `!0f9acbc3`); WYK0 takes `cmd` by DM.
 - Added **Krabs AI chat** (talk to it by name on Canadaverse LongFast and
   MediumFast) and changed Krabs / Krab to "AI bot" in the Meshtastic Bots table.
 - Added **BearClaw and ForestClaw mesh statistics**: `bear help` / `forest help`
