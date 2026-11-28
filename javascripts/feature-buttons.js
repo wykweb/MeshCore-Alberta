@@ -1,4 +1,5 @@
 // Adds the buttons shown at the top of every page, under the page title:
+//  0. The MeshMonitoring.com banner with its logo.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -55,6 +56,23 @@
     return wrap;
   }
 
+  function meshMonitoringBanner(home) {
+    var a = document.createElement("a");
+    a.className = "mm-banner";
+    a.href = "https://meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<img class="mm-banner__logo" src="' + home +
+      'assets/meshmonitoring-logo.webp" alt="Mesh Monitoring logo" width="96" height="96">' +
+      '<span class="mm-banner__text">' +
+      '<span class="mm-banner__title">MeshMonitoring.com</span>' +
+      '<span class="mm-banner__sub">Monitoring the Canadian &amp; USA Mesh Networks</span>' +
+      "</span>" +
+      '<span class="mm-banner__cta">Visit \u2192</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -62,13 +80,15 @@
 
     var home = logo.getAttribute("href").replace(/\/?$/, "/");
     var title = article.querySelector("h1");
+    var banner = meshMonitoringBanner(home);
     var bar = liveBar();
 
     if (title) {
-      title.insertAdjacentElement("afterend", bar);
+      title.insertAdjacentElement("afterend", banner);
     } else {
-      article.insertBefore(bar, article.firstChild);
+      article.insertBefore(banner, article.firstChild);
     }
+    banner.insertAdjacentElement("afterend", bar);
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
