@@ -4,7 +4,7 @@
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
 //  3. The Mesh Calgary (Telegram) and YYCMesh buttons, on a row below.
-//  4. The Mesh Channels button, on its own row at the end.
+//  4. The Mesh Channels banner (violet, with icons), last.
 (function () {
   var LIVE_LINKS = [
     {
@@ -74,13 +74,41 @@
     return a;
   }
 
-  function channelsButton(home) {
-    var wrap = document.createElement("p");
-    wrap.className = "channels-button";
-    wrap.innerHTML =
-      '<a class="md-button md-button--violet" href="' + home +
-      'calgary/mesh-channels/">\uD83D\uDCFB Mesh Channels</a>';
-    return wrap;
+  var ICONS = {
+    satellite:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l11.5 11.5a8.1 8.1 0 0 1-11.5-11.5z"/>' +
+      '<path d="M9.8 14.2l4.2-4.2"/><circle cx="15" cy="9" r="1.4"/>' +
+      '<path d="M16.5 4.6a4.6 4.6 0 0 1 2.9 2.9"/><path d="M17 1.6a7.6 7.6 0 0 1 5.4 5.4"/>' +
+      '<path d="M7.5 18.5l-2 3.5h7"/></svg>',
+    mesh:
+      '<svg viewBox="0 0 24 24" aria-hidden="true">' +
+      '<path d="M12 4.5L4.5 10M12 4.5L19.5 10M4.5 10L7.5 19.5M19.5 10L16.5 19.5M7.5 19.5h9' +
+      'M12 4.5v7.5M4.5 10l7.5 2M19.5 10L12 12M7.5 19.5L12 12M16.5 19.5L12 12"/>' +
+      '<circle cx="12" cy="4.5" r="1.9"/><circle cx="4.5" cy="10" r="1.9"/><circle cx="19.5" cy="10" r="1.9"/>' +
+      '<circle cx="7.5" cy="19.5" r="1.9"/><circle cx="16.5" cy="19.5" r="1.9"/><circle cx="12" cy="12" r="1.9"/></svg>',
+    tower:
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="1.5"/>' +
+      '<path d="M8 23l4-14 4 14M9.4 18h5.2M10.5 13.5h3"/>' +
+      '<path d="M8.6 3.6a4.8 4.8 0 0 0 0 6.8M15.4 3.6a4.8 4.8 0 0 1 0 6.8"/>' +
+      '<path d="M5.8 1a8.6 8.6 0 0 0 0 12M18.2 1a8.6 8.6 0 0 1 0 12"/></svg>'
+  };
+
+  function channelsBanner(home) {
+    var a = document.createElement("a");
+    a.className = "ch-banner";
+    a.href = home + "calgary/mesh-channels/";
+    a.innerHTML =
+      '<span class="ch-banner__icons">' +
+      '<span class="ch-banner__icon" title="Satellite antenna">' + ICONS.satellite + "</span>" +
+      '<span class="ch-banner__icon ch-banner__icon--main" title="Mesh network">' + ICONS.mesh + "</span>" +
+      '<span class="ch-banner__icon" title="Radio tower">' + ICONS.tower + "</span>" +
+      "</span>" +
+      '<span class="ch-banner__text">' +
+      '<span class="ch-banner__title">Mesh Channels</span>' +
+      '<span class="ch-banner__sub">Meshtastic &amp; MeshCore channels and keys for YYC</span>' +
+      "</span>" +
+      '<span class="ch-banner__cta">View channels \u2192</span>';
+    return a;
   }
 
   function addTopButtons() {
@@ -110,7 +138,7 @@
 
     var community = communityButtons();
     feature.insertAdjacentElement("afterend", community);
-    community.insertAdjacentElement("afterend", channelsButton(home));
+    community.insertAdjacentElement("afterend", channelsBanner(home));
   }
 
   if (typeof document$ !== "undefined") {

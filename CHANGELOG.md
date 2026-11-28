@@ -12,8 +12,9 @@ Newest changes are listed first.
 - Added the **Meshtastic Channels** table: Custom (main YYC channel), LongFast,
   MediumFast, LongTurbo, YYC, Airdrie, Calgary, Test and TUSW1 (Tuscany), with
   the key for each.
-- Added a violet **📻 Mesh Channels** button on its own row, last in the top
-  button area of every page. Stylesheet `v=10`, script `v=6`.
+- Added a violet **Mesh Channels banner** (satellite antenna, mesh network and
+  radio tower icons) as the last item in the top area of every page.
+  Stylesheet `v=11`, script `v=7`.
 
 ### Feature buttons on every page
 - Added a **MeshMonitoring.com banner** with the Mesh Monitoring logo at the very
