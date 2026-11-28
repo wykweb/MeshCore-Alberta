@@ -65,6 +65,7 @@ nav:
       - Overview: calgary/index.md
       - Configuration: calgary/configuration.md
       - YYC Mesh Links: calgary/yyc-mesh-links.md
+      - YYC Mesh Bots: calgary/yyc-mesh-bots.md
 
   - Edmonton:
       - Overview: edmonton/index.md

@@ -5,6 +5,12 @@ Newest changes are listed first.
 
 ## 2026-11-28
 
+### New page: YYC Mesh Bots
+- Created `docs/calgary/yyc-mesh-bots.md` and added it to the menu under
+  **Calgary** (after YYC Mesh Links).
+- Added the **Meshtastic Bots** table: F0X0, WYK0, WYK2, WYK8, BearClaw,
+  ForestClaw, Nibiru and Krabs / Krab, with the networks and channels each runs on.
+
 ### Header
 - The "Alberta MeshCore" site name in the header now links to the homepage
   on every page (`docs/javascripts/header-home-link.js`). Stylesheet version
