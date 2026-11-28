@@ -390,3 +390,16 @@
   padding: 0.625em 1.1em;
   margin-bottom: 0.3em;
 }
+
+/* Always show "Alberta MeshCore" (linked to the homepage) in the header.
+   The theme normally swaps it for the page title when you scroll. */
+.md-header__title--active .md-header__topic:first-child {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+  z-index: 0;
+}
+
+.md-header__title .md-header__topic + .md-header__topic {
+  display: none;
+}
