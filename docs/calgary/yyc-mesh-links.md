@@ -7,6 +7,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshMonitoring.com](https://meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canadian NEWS Dashboard](https://cannewsdash.com/){ target="_blank" rel="noopener" }
+- [MeshMonitor - Monitoring the Mesh](https://meshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 
@@ -27,6 +28,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
 - [Canadaverse MeshCore Launch Directory](https://canadaverse.org/){ target="_blank" rel="noopener" }
 - [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" }
+- [YYC Meshtastic & YYC MeshCore MeshMonitor](https://yycmeshview.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 
@@ -37,9 +39,11 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshView YYC - Calgary](https://yyc.meshmonitoring.com/chat){ target="_blank" rel="noopener" } ([YYC Mesh - Observer WYK0 bot](https://yyc.meshmonitoring.com/){ target="_blank" rel="noopener" })
 - [MeshView World](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
 - [MeshSense Global Map](https://meshsense.affirmatech.com/){ target="_blank" rel="noopener" }
+- [YYC MeshMonitor](https://yycmeshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## Canadaverse
 
 - [Canadaverse - Meshtastic](https://wiki.mt.gt/){ target="_blank" rel="noopener" }
 - [Canadaverse - MeshCore](https://canadaverse.org/){ target="_blank" rel="noopener" }
 - [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" } ([Live Map - YYC](https://live.meshcore.ca/?iata=YYC&tab=Map){ target="_blank" rel="noopener" })
+- [Canadaverse Meshtastic & MeshCore MeshMonitor](https://meshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
