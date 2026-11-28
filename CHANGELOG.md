@@ -70,6 +70,9 @@ Newest changes are listed first.
   link to the Krabs node on MeshView.
 - Added the **MeshCore Bots** table: Telekom Meshcore Bot, TUSb0t (Tuscany Bot),
   MeshcoreAlberta.ca, Cyb380t and Sw@mpBRute, with when and where each responds.
+- Added a **Location** column to the MeshCore bots table: Telekom Meshcore Bot and
+  TUSb0t (Tuscany, Calgary NW), MeshcoreAlberta.ca (Calgary NW), Cyb3r80t
+  (Auburn Bay, Calgary SE) and Sw@mpBRute (Airdrie).
 - Added **MeshCore Bot Commands**: command lists for Telekom Meshcore Bot and
   TUSb0t, how weather (`wx`) works for each, and tips for `test`, `ping` and `path`.
 - Added Cyb3r80t commands, including its `snow`, `wind` and `rain` forecasts,

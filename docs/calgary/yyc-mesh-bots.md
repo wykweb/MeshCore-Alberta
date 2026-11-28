@@ -83,13 +83,13 @@ example `@BearClaw how busy is the mesh today?`
 
 ## MeshCore Bots
 
-| Bot | Activity | Channels |
-|---|---|---|
-| **Telekom Meshcore Bot** | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
-| **TUSb0t** (Tuscany Bot) | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
-| **MeshcoreAlberta.ca** | Active on some channels only | `#bot`, `#test`, `#testing` and more |
-| **Cyb3r80t** | SW bot | `#bot`, `#test` |
-| **Sw@mpBRute** | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
+| Bot | Location | Activity | Channels |
+|---|---|---|---|
+| **Telekom Meshcore Bot** | Tuscany, Calgary NW | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
+| **TUSb0t** (Tuscany Bot) | Tuscany, Calgary NW | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
+| **MeshcoreAlberta.ca** | Calgary NW | Active on some channels only | `#bot`, `#test`, `#testing` and more |
+| **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
+| **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
 
 ## MeshCore Bot Commands
 
