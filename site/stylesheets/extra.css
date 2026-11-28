@@ -366,3 +366,27 @@
 .md-header__home-link:hover {
   opacity: 0.8;
 }
+
+/* Orange homepage button (MeshCore & Meshtastic Mesh Bots) */
+.md-typeset .md-button--orange {
+  background-color: #ff8c00;
+  border-color: #ff8c00;
+  color: #1a0e00;
+  font-weight: 700;
+  box-shadow: 0 0 0.6rem rgb(255 140 0 / 45%);
+}
+
+.md-typeset .md-button--orange:hover,
+.md-typeset .md-button--orange:focus {
+  background-color: #ffa733;
+  border-color: #ffa733;
+  color: #1a0e00;
+  box-shadow: 0 0 1rem rgb(255 140 0 / 70%);
+}
+
+/* Keep the two homepage feature buttons side by side */
+.md-typeset .md-button--neon,
+.md-typeset .md-button--orange {
+  padding: 0.625em 1.1em;
+  margin-bottom: 0.3em;
+}

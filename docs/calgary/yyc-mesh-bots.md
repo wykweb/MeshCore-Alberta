@@ -18,4 +18,10 @@ what each bot is and which networks and channels it runs on.
 
 ## MeshCore Bots
 
-MeshCore bot details coming soon.
+| Bot | Activity | Channels |
+|---|---|---|
+| **Telekom Meshcore Bot** | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
+| **TUSb0t** (Tuscany Bot) | Active on all channels, on demand | `#bot`, `#test`, `#testing` and more |
+| **MeshcoreAlberta.ca** | Active on some channels only | `#bot`, `#test`, `#testing` and more |
+| **Cyb380t** | SW bot | `#bot`, `#test` |
+| **Sw@mpBRute** | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
