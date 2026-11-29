@@ -111,6 +111,8 @@ Newest changes are listed first.
   (Canadaverse Potato Mesh and Potato Mesh Networks Federation Dashboard),
   MeshView.world instances, and four MeshView dashboards (MeshMonitoring.com,
   Canadaverse, Calgary-YYCmesh Zapp Mobile, YYC-Calgary WYK0).
+- Added **YYC MeshCore Corescope LIVE Channels** to both Mesh & Various Custom
+  Dashboards and YYC MeshCore.
 - New section **Mesh & Various Custom Dashboards** at the top of the page:
   MeshMonitoring.com, MeshDash, Canadian NEWS Dashboard and
   MeshMonitor - Monitoring the Mesh.
@@ -159,6 +161,7 @@ All links open in a new browser tab.
 - MeshView Canadaverse (Canada): https://ca.meshmonitoring.com
 - MeshView Calgary-YYCmesh Zapp Mobile (Canada): https://yycmesh.meshmonitoring.com
 - MeshView YYC-Calgary, AB WYK0 (Canada): https://yyc.meshmonitoring.com
+- YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 
 ### YYC MeshCore
 
@@ -180,6 +183,7 @@ All links open in a new browser tab.
 - Canadaverse MeshCore Launch Directory: https://canadaverse.org/
 - MeshCore Canada: https://meshcore.ca/
 - YYC Meshtastic & YYC MeshCore MeshMonitor: https://yycmeshview.meshmonitoring.com
+- YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 
 ### YYC Meshtastic
 

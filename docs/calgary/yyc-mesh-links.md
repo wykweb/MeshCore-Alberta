@@ -14,6 +14,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshView Canadaverse (Canada)](https://ca.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [MeshView Calgary-YYCmesh Zapp Mobile (Canada)](https://yycmesh.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [MeshView YYC-Calgary, AB WYK0 (Canada)](https://yyc.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 
@@ -35,6 +36,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Canadaverse MeshCore Launch Directory](https://canadaverse.org/){ target="_blank" rel="noopener" }
 - [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" }
 - [YYC Meshtastic & YYC MeshCore MeshMonitor](https://yycmeshview.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 
