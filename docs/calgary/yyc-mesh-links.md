@@ -8,6 +8,12 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canadian NEWS Dashboard](https://cannewsdash.com/){ target="_blank" rel="noopener" }
 - [MeshMonitor - Monitoring the Mesh](https://meshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
+- Potato Mesh Federation Dashboard: [Canadaverse Potato Mesh](https://mesh.sanguinius.dev/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
+- [MeshView.world - MeshViewWorld Instances](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
+- [MeshView MeshMonitoring.com (Canada & USA)](https://meshview2.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [MeshView Canadaverse (Canada)](https://ca.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [MeshView Calgary-YYCmesh Zapp Mobile (Canada)](https://yycmesh.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [MeshView YYC-Calgary, AB WYK0 (Canada)](https://yyc.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 

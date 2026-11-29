@@ -107,6 +107,10 @@ Newest changes are listed first.
   Increase the number whenever `extra.css` changes.
 
 ### YYC Mesh Links page (`docs/calgary/yyc-mesh-links.md`)
+- **Mesh & Various Custom Dashboards**: added Potato Mesh Federation Dashboard
+  (Canadaverse Potato Mesh and Potato Mesh Networks Federation Dashboard),
+  MeshView.world instances, and four MeshView dashboards (MeshMonitoring.com,
+  Canadaverse, Calgary-YYCmesh Zapp Mobile, YYC-Calgary WYK0).
 - New section **Mesh & Various Custom Dashboards** at the top of the page:
   MeshMonitoring.com, MeshDash, Canadian NEWS Dashboard and
   MeshMonitor - Monitoring the Mesh.
@@ -149,6 +153,12 @@ All links open in a new browser tab.
 - MeshDash: https://meshdash.meshmonitoring.com/
 - Canadian NEWS Dashboard: https://cannewsdash.com/
 - MeshMonitor - Monitoring the Mesh: https://meshmonitor.meshmonitoring.com
+- Potato Mesh Federation Dashboard: Canadaverse Potato Mesh: https://mesh.sanguinius.dev/ (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- MeshView.world - MeshViewWorld Instances: https://meshview.world/static/instances.html
+- MeshView MeshMonitoring.com (Canada & USA): https://meshview2.meshmonitoring.com
+- MeshView Canadaverse (Canada): https://ca.meshmonitoring.com
+- MeshView Calgary-YYCmesh Zapp Mobile (Canada): https://yycmesh.meshmonitoring.com
+- MeshView YYC-Calgary, AB WYK0 (Canada): https://yyc.meshmonitoring.com
 
 ### YYC MeshCore
 
