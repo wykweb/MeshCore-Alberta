@@ -3,6 +3,13 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-11-29
+
+### YYC Mesh Links page
+- Added **Grafana Meshtastic Metrics Exporter - YYCmesh** (guest login) and
+  **Canadaverse Meshtastic MeshSense - WYK1** to both Mesh & Various Custom
+  Dashboards and YYC Meshtastic.
+
 ## 2026-11-28
 
 ### New page: Mesh Channels
@@ -144,7 +151,7 @@ Newest changes are listed first.
 - Fixed the custom domain in `.github/workflows/deploy.yml`
   (was `meshcore.ca`, now `albertamesh.ca`).
 
-## YYC Mesh Links page: full link list (as of 2026-11-28)
+## YYC Mesh Links page: full link list (as of 2026-11-29)
 
 Every link on https://albertamesh.ca/calgary/yyc-mesh-links/ by section.
 All links open in a new browser tab.
@@ -162,6 +169,8 @@ All links open in a new browser tab.
 - MeshView Calgary-YYCmesh Zapp Mobile (Canada): https://yycmesh.meshmonitoring.com
 - MeshView YYC-Calgary, AB WYK0 (Canada): https://yyc.meshmonitoring.com
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
+- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
+- Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
 
 ### YYC MeshCore
 
@@ -195,6 +204,8 @@ All links open in a new browser tab.
 - MeshView World: https://meshview.world/static/instances.html
 - MeshSense Global Map: https://meshsense.affirmatech.com/
 - YYC MeshMonitor: https://yycmeshmonitor.meshmonitoring.com
+- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
+- Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
 
 ### Canadaverse
 

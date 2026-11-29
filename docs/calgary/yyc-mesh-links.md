@@ -15,6 +15,8 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshView Calgary-YYCmesh Zapp Mobile (Canada)](https://yycmesh.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [MeshView YYC-Calgary, AB WYK0 (Canada)](https://yyc.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
+- [Grafana Meshtastic Metrics Exporter - YYCmesh](https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now){ target="_blank" rel="noopener" } (login: user `guest`, password `guest`)
+- [Canadaverse Meshtastic MeshSense - WYK1](https://meshsense.meshmonitoring.com/){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 
@@ -48,6 +50,8 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshView World](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
 - [MeshSense Global Map](https://meshsense.affirmatech.com/){ target="_blank" rel="noopener" }
 - [YYC MeshMonitor](https://yycmeshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [Grafana Meshtastic Metrics Exporter - YYCmesh](https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now){ target="_blank" rel="noopener" } (login: user `guest`, password `guest`)
+- [Canadaverse Meshtastic MeshSense - WYK1](https://meshsense.meshmonitoring.com/){ target="_blank" rel="noopener" }
 
 ## Canadaverse
 
