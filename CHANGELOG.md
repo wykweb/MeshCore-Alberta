@@ -16,6 +16,9 @@ Newest changes are listed first.
 ### YYC Mesh Links page
 - Added **Carto LIVE MeshCore YYC Map** to Mesh & Various Custom Dashboards and
   YYC MeshCore.
+- Added **CartoLite · MeshCore Canada LIVE** (carto.canadaverse.org) with its
+  **LIVE Terminal** (/terminal/) to Mesh & Various Custom Dashboards, YYC MeshCore
+  and Canadaverse.
 
 ## 2026-11-29
 
@@ -209,6 +212,7 @@ All links open in a new browser tab.
 - MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 
 ### YYC MeshCore
 
@@ -235,6 +239,7 @@ All links open in a new browser tab.
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 
 ### YYC Meshtastic
 
@@ -263,6 +268,7 @@ All links open in a new browser tab.
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 
 ### Custom Mesh Firmware & Custom Mesh Dashboards
 

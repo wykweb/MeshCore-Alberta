@@ -770,3 +770,185 @@
   color: #fff;
   box-shadow: 0 0 1rem rgb(213 43 30 / 70%);
 }
+
+/* LIVE Carto Map banner: MeshCore YYC live traffic map */
+.md-typeset a.carto-banner {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0.8rem 1.1rem;
+  border: 1px solid rgb(0 200 255 / 55%);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(circle at 12% 50%, rgb(0 200 255 / 24%), transparent 55%),
+    repeating-linear-gradient(0deg, rgb(0 200 255 / 5%) 0 1px, transparent 1px 22px),
+    repeating-linear-gradient(90deg, rgb(0 200 255 / 5%) 0 1px, transparent 1px 22px),
+    linear-gradient(135deg, #04131c, #082636 60%, #04131c);
+  box-shadow: 0 0 1.1rem rgb(0 200 255 / 28%), inset 0 0 1.5rem rgb(0 200 255 / 8%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset a.carto-banner:hover,
+.md-typeset a.carto-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 1.8rem rgb(0 200 255 / 50%), inset 0 0 1.5rem rgb(0 200 255 / 12%);
+}
+
+.md-typeset .carto-banner__map {
+  position: relative;
+  flex: 0 0 auto;
+  width: 5.2rem;
+  height: 5.2rem;
+}
+
+.md-typeset .carto-banner__map > svg {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 0.4rem rgb(0 200 255 / 50%));
+}
+
+.md-typeset .carto-banner__land {
+  fill: rgb(0 200 255 / 16%);
+  stroke: #7fe3ff;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.md-typeset .carto-banner__fold {
+  fill: none;
+  stroke: rgb(127 227 255 / 55%);
+  stroke-width: 1.2;
+}
+
+.md-typeset .carto-banner__route {
+  fill: none;
+  stroke: #39ff14;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 4 3;
+  animation: carto-dash 1.6s linear infinite;
+}
+
+.md-typeset .carto-banner__node {
+  fill: #39ff14;
+}
+
+@keyframes carto-dash {
+  to { stroke-dashoffset: -14; }
+}
+
+.md-typeset .carto-banner__pin {
+  position: absolute;
+  right: 0.35rem;
+  top: 0.05rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.md-typeset .carto-banner__pin svg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  fill: #ff3b30;
+  stroke: #fff;
+  stroke-width: 1.2;
+  filter: drop-shadow(0 0.15rem 0.3rem rgb(0 0 0 / 60%));
+}
+
+.md-typeset .carto-banner__pin svg circle {
+  fill: #fff;
+  stroke: none;
+}
+
+.md-typeset .carto-banner__ping {
+  position: absolute;
+  left: 50%;
+  bottom: -0.15rem;
+  width: 1rem;
+  height: 0.45rem;
+  margin-left: -0.5rem;
+  border-radius: 50%;
+  background: rgb(255 59 48 / 70%);
+  animation: carto-ping 1.6s ease-out infinite;
+}
+
+@keyframes carto-ping {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+.md-typeset .carto-banner__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  flex: 1 1 auto;
+}
+
+.md-typeset .carto-banner__live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 1rem;
+  background: #ff3b30;
+  color: #fff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.md-typeset .carto-banner__dot {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: #fff;
+  animation: live-pulse 1.4s ease-in-out infinite;
+}
+
+.md-typeset .carto-banner__title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 0 0 0.6rem rgb(0 200 255 / 55%);
+}
+
+.md-typeset .carto-banner__sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #8be6ff;
+  letter-spacing: 0.03em;
+}
+
+.md-typeset .carto-banner__cta {
+  flex: 0 0 auto;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #00c8ff;
+  color: #03131b;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.8rem rgb(0 200 255 / 60%);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.carto-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .md-typeset .carto-banner__text {
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .carto-banner__route,
+  .md-typeset .carto-banner__ping,
+  .md-typeset .carto-banner__dot { animation: none; }
+}
