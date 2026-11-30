@@ -751,3 +751,22 @@
     align-items: center;
   }
 }
+
+/* Interlink Radio Canada button (community row) */
+.md-typeset .md-button--interlink {
+  padding: 0.625em 1.1em;
+  margin-bottom: 0.3em;
+  background-color: #d52b1e;
+  border-color: #d52b1e;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 0 0.6rem rgb(213 43 30 / 45%);
+}
+
+.md-typeset .md-button--interlink:hover,
+.md-typeset .md-button--interlink:focus {
+  background-color: #ea4336;
+  border-color: #ea4336;
+  color: #fff;
+  box-shadow: 0 0 1rem rgb(213 43 30 / 70%);
+}
