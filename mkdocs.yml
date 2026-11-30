@@ -26,7 +26,7 @@ extra_javascript:
   - assets/regions/regions.js
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=1
-  - javascripts/feature-buttons.js?v=8
+  - javascripts/feature-buttons.js?v=9
 
 plugins:
   - search

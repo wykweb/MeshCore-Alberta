@@ -53,7 +53,9 @@
       '<a class="md-button md-button--telegram" href="https://t.me/meshtcalgary" ' +
       'target="_blank" rel="noopener">\u2708\uFE0F Mesh Calgary on Telegram</a> ' +
       '<a class="md-button md-button--yycmesh" href="https://yycmesh.com/about" ' +
-      'target="_blank" rel="noopener">\uD83C\uDF10 YYC Meshtastic Custom Network - YYCMesh</a>';
+      'target="_blank" rel="noopener">\uD83C\uDF10 YYC Meshtastic Custom Network - YYCMesh</a> ' +
+      '<a class="md-button md-button--interlink" href="https://interlinkradio.weebly.com/" ' +
+      'target="_blank" rel="noopener">\uD83C\uDF41 Interlink Radio Canada - Support Channels</a>';
     return wrap;
   }
 

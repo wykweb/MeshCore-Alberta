@@ -3,6 +3,13 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-11-30
+
+### Feature buttons
+- Interlink Radio Canada button now reads "Interlink Radio Canada - Canadian
+  Meshtastic & MeshCore Support Channels (Telegram, Discord, Portals & More)".
+  Script `v=9`.
+
 ## 2026-11-29
 
 ### YYC Mesh Links page

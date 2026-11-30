@@ -55,7 +55,7 @@
       '<a class="md-button md-button--yycmesh" href="https://yycmesh.com/about" ' +
       'target="_blank" rel="noopener">\uD83C\uDF10 YYC Meshtastic Custom Network - YYCMesh</a> ' +
       '<a class="md-button md-button--interlink" href="https://interlinkradio.weebly.com/" ' +
-      'target="_blank" rel="noopener">\uD83C\uDF41 Interlink Radio Canada - Support Channels</a>';
+      'target="_blank" rel="noopener">\uD83C\uDF41 Interlink Radio Canada - Canadian Meshtastic &amp; MeshCore Support Channels (Telegram, Discord, Portals &amp; More)</a>';
     return wrap;
   }
 
