@@ -13,7 +13,7 @@ Newest changes are listed first.
   Custom Dashboards and YYC MeshCore.
 - Potato Mesh Federation Dashboard: Canadaverse Potato Mesh now links to
   https://potato.meshradionetworks.com/ (was mesh.sanguinius.dev); the whole
-  entry is now also in YYC Meshtastic and Canadaverse.
+  entry is now also in YYC MeshCore, YYC Meshtastic and Canadaverse.
 - The "Potato Mesh Federation Dashboard" name now links to
   https://potato.meshradionetworks.com/nodes.
 
@@ -202,6 +202,7 @@ All links open in a new browser tab.
 - YYC Meshtastic & YYC MeshCore MeshMonitor: https://yycmeshview.meshmonitoring.com
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 - MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 
 ### YYC Meshtastic
 

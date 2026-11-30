@@ -41,6 +41,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [YYC Meshtastic & YYC MeshCore MeshMonitor](https://yycmeshview.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
 - [MeshCore YYC Corescope LIVE Map (backup)](https://corescope.meshmonitoring.com/#/live){ target="_blank" rel="noopener" }
+- [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 
