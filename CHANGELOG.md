@@ -19,6 +19,8 @@ Newest changes are listed first.
   bottom, **Custom Mesh Firmware & Custom Mesh Dashboards**.
 - Mesh RF is now also in YYC Meshtastic and Canadaverse. Added **WYKWEB GitHub**
   to Custom Mesh Firmware & Custom Mesh Dashboards.
+- **MeshDash**: added a description (Meshtastic YYC, Canadaverse and USA, and
+  MeshCore YYC + MeshCore Canada) and added it to every section of the page.
 - The "Potato Mesh Federation Dashboard" name now links to
   https://potato.meshradionetworks.com/nodes.
 
@@ -209,6 +211,7 @@ All links open in a new browser tab.
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 - MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- MeshDash: https://meshdash.meshmonitoring.com/
 
 ### YYC Meshtastic
 
@@ -224,6 +227,7 @@ All links open in a new browser tab.
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
+- MeshDash: https://meshdash.meshmonitoring.com/
 
 ### Canadaverse
 
@@ -233,8 +237,10 @@ All links open in a new browser tab.
 - Canadaverse Meshtastic & MeshCore MeshMonitor: https://meshmonitor.meshmonitoring.com
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
+- MeshDash: https://meshdash.meshmonitoring.com/
 
 ### Custom Mesh Firmware & Custom Mesh Dashboards
 
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - WYKWEB GitHub: https://github.com/wykweb
+- MeshDash: https://meshdash.meshmonitoring.com/
