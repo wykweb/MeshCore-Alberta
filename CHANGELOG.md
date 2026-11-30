@@ -14,6 +14,8 @@ Newest changes are listed first.
 - Potato Mesh Federation Dashboard: Canadaverse Potato Mesh now links to
   https://potato.meshradionetworks.com/ (was mesh.sanguinius.dev); the whole
   entry is now also in YYC Meshtastic and Canadaverse.
+- The "Potato Mesh Federation Dashboard" name now links to
+  https://potato.meshradionetworks.com/nodes.
 
 ## 2026-11-28
 
@@ -167,7 +169,7 @@ All links open in a new browser tab.
 - MeshDash: https://meshdash.meshmonitoring.com/
 - Canadian NEWS Dashboard: https://cannewsdash.com/
 - MeshMonitor - Monitoring the Mesh: https://meshmonitor.meshmonitoring.com
-- Potato Mesh Federation Dashboard: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/ (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - MeshView.world - MeshViewWorld Instances: https://meshview.world/static/instances.html
 - MeshView MeshMonitoring.com (Canada & USA): https://meshview2.meshmonitoring.com
 - MeshView Canadaverse (Canada): https://ca.meshmonitoring.com
@@ -213,7 +215,7 @@ All links open in a new browser tab.
 - YYC MeshMonitor: https://yycmeshmonitor.meshmonitoring.com
 - Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
-- Potato Mesh Federation Dashboard: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/ (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 
 ### Canadaverse
 
@@ -221,4 +223,4 @@ All links open in a new browser tab.
 - Canadaverse - MeshCore: https://canadaverse.org/
 - MeshCore Canada: https://meshcore.ca/ (also: Live Map - YYC: https://live.meshcore.ca/?iata=YYC&tab=Map)
 - Canadaverse Meshtastic & MeshCore MeshMonitor: https://meshmonitor.meshmonitoring.com
-- Potato Mesh Federation Dashboard: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/ (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)

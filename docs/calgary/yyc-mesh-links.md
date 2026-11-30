@@ -8,7 +8,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canadian NEWS Dashboard](https://cannewsdash.com/){ target="_blank" rel="noopener" }
 - [MeshMonitor - Monitoring the Mesh](https://meshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
-- Potato Mesh Federation Dashboard: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
+- [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
 - [MeshView.world - MeshViewWorld Instances](https://meshview.world/static/instances.html){ target="_blank" rel="noopener" }
 - [MeshView MeshMonitoring.com (Canada & USA)](https://meshview2.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [MeshView Canadaverse (Canada)](https://ca.meshmonitoring.com){ target="_blank" rel="noopener" }
@@ -54,7 +54,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [YYC MeshMonitor](https://yycmeshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [Grafana Meshtastic Metrics Exporter - YYCmesh](https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now){ target="_blank" rel="noopener" } (login: user `guest`, password `guest`)
 - [Canadaverse Meshtastic MeshSense - WYK1](https://meshsense.meshmonitoring.com/){ target="_blank" rel="noopener" }
-- Potato Mesh Federation Dashboard: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
+- [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
 
 ## Canadaverse
 
@@ -62,4 +62,4 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Canadaverse - MeshCore](https://canadaverse.org/){ target="_blank" rel="noopener" }
 - [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" } ([Live Map - YYC](https://live.meshcore.ca/?iata=YYC&tab=Map){ target="_blank" rel="noopener" })
 - [Canadaverse Meshtastic & MeshCore MeshMonitor](https://meshmonitor.meshmonitoring.com){ target="_blank" rel="noopener" }
-- Potato Mesh Federation Dashboard: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
+- [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
