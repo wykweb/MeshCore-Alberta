@@ -17,6 +17,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
 - [Grafana Meshtastic Metrics Exporter - YYCmesh](https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now){ target="_blank" rel="noopener" } (login: user `guest`, password `guest`)
 - [Canadaverse Meshtastic MeshSense - WYK1](https://meshsense.meshmonitoring.com/){ target="_blank" rel="noopener" }
+- [MeshCore YYC Corescope LIVE Map (backup)](https://corescope.meshmonitoring.com/#/live){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 
@@ -39,6 +40,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshCore Canada](https://meshcore.ca/){ target="_blank" rel="noopener" }
 - [YYC Meshtastic & YYC MeshCore MeshMonitor](https://yycmeshview.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [YYC MeshCore Corescope LIVE Channels](https://corescopeyyc.meshmonitoring.com/#/channels/%23bot){ target="_blank" rel="noopener" }
+- [MeshCore YYC Corescope LIVE Map (backup)](https://corescope.meshmonitoring.com/#/live){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 

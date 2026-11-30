@@ -9,6 +9,8 @@ Newest changes are listed first.
 - Added **Grafana Meshtastic Metrics Exporter - YYCmesh** (guest login) and
   **Canadaverse Meshtastic MeshSense - WYK1** to both Mesh & Various Custom
   Dashboards and YYC Meshtastic.
+- Added **MeshCore YYC Corescope LIVE Map (backup)** to both Mesh & Various
+  Custom Dashboards and YYC MeshCore.
 
 ## 2026-11-28
 
@@ -171,6 +173,7 @@ All links open in a new browser tab.
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 - Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
+- MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
 
 ### YYC MeshCore
 
@@ -193,6 +196,7 @@ All links open in a new browser tab.
 - MeshCore Canada: https://meshcore.ca/
 - YYC Meshtastic & YYC MeshCore MeshMonitor: https://yycmeshview.meshmonitoring.com
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
+- MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
 
 ### YYC Meshtastic
 
