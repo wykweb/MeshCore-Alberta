@@ -1,5 +1,6 @@
 // Adds the buttons shown at the top of every page, under the page title:
 //  0. The MeshMonitoring.com banner with its logo.
+//  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -113,6 +114,36 @@
     return a;
   }
 
+  function cartoBanner() {
+    var a = document.createElement("a");
+    a.className = "carto-banner";
+    a.href = "https://cartoyyc.meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="carto-banner__map" aria-hidden="true">' +
+      '<svg viewBox="0 0 64 64">' +
+      '<path class="carto-banner__land" d="M6 14l16-6 20 6 16-6v42l-16 6-20-6-16 6z"/>' +
+      '<path class="carto-banner__fold" d="M22 8v42M42 14v42"/>' +
+      '<path class="carto-banner__route" d="M12 44c6-4 10 2 16-4s8-12 14-10 8-8 12-10"/>' +
+      '<circle class="carto-banner__node" cx="12" cy="44" r="2.2"/>' +
+      '<circle class="carto-banner__node" cx="28" cy="40" r="2.2"/>' +
+      '<circle class="carto-banner__node" cx="42" cy="30" r="2.2"/>' +
+      "</svg>" +
+      '<span class="carto-banner__pin">' +
+      '<span class="carto-banner__ping"></span>' +
+      '<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/>' +
+      '<circle cx="12" cy="9" r="2.6"/></svg>' +
+      "</span></span>" +
+      '<span class="carto-banner__text">' +
+      '<span class="carto-banner__live"><span class="carto-banner__dot"></span>LIVE</span>' +
+      '<span class="carto-banner__title">LIVE Carto Map</span>' +
+      '<span class="carto-banner__sub">MeshCore YYC Network: live traffic on the map</span>' +
+      "</span>" +
+      '<span class="carto-banner__cta">Open map \u2192</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -129,13 +160,14 @@
       article.insertBefore(banner, article.firstChild);
     }
     banner.insertAdjacentElement("afterend", bar);
+    bar.insertAdjacentElement("afterend", cartoBanner());
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      bar.insertAdjacentElement("afterend", feature);
+      article.querySelector(".carto-banner").insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();
