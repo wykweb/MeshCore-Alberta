@@ -24,6 +24,10 @@ Newest changes are listed first.
 - MeshDash description now links Meshtastic YYC, Canadaverse and USA to
   `#traffic`, MeshCore YYC + MeshCore Canada to `#mc-channels`, and
   MeshcoreCanada.ca to https://meshcore.ca/.
+- **Interlink Radio Canada** is now also in YYC Meshtastic and Canadaverse.
+- Added a red **🍁 Interlink Radio Canada - Support Channels** button to the
+  Mesh Calgary / YYCMesh row at the top of every page. Stylesheet `v=12`,
+  script `v=8`.
 - The "Potato Mesh Federation Dashboard" name now links to
   https://potato.meshradionetworks.com/nodes.
 
@@ -168,7 +172,7 @@ Newest changes are listed first.
 - Fixed the custom domain in `.github/workflows/deploy.yml`
   (was `meshcore.ca`, now `albertamesh.ca`).
 
-## YYC Mesh Links page: full link list (as of 2026-11-29)
+## YYC Mesh Links page: full link list (as of 2026-11-30)
 
 Every link on https://albertamesh.ca/calgary/yyc-mesh-links/ by section.
 All links open in a new browser tab.
@@ -231,6 +235,7 @@ All links open in a new browser tab.
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
 
 ### Canadaverse
 
@@ -241,6 +246,7 @@ All links open in a new browser tab.
 - Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
 
 ### Custom Mesh Firmware & Custom Mesh Dashboards
 

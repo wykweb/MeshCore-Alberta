@@ -60,6 +60,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
 - [Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery](https://meshrf.meshmonitoring.com/history){ target="_blank" rel="noopener" }
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }: a custom mesh dashboard reporting [Meshtastic YYC](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic Canadaverse](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic USA](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, and [MeshCore YYC + MeshCore Canada](https://meshdash.meshmonitoring.com/#mc-channels){ target="_blank" rel="noopener" } ([MeshcoreCanada.ca](https://meshcore.ca/){ target="_blank" rel="noopener" })
+- [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
 
 ## Canadaverse
 
@@ -70,6 +71,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Potato Mesh Federation Dashboard](https://potato.meshradionetworks.com/nodes){ target="_blank" rel="noopener" }: [Canadaverse Potato Mesh](https://potato.meshradionetworks.com/){ target="_blank" rel="noopener" } and [Potato Mesh Networks Federation Dashboard](https://potatomesh.net/federation){ target="_blank" rel="noopener" }
 - [Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery](https://meshrf.meshmonitoring.com/history){ target="_blank" rel="noopener" }
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }: a custom mesh dashboard reporting [Meshtastic YYC](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic Canadaverse](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic USA](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, and [MeshCore YYC + MeshCore Canada](https://meshdash.meshmonitoring.com/#mc-channels){ target="_blank" rel="noopener" } ([MeshcoreCanada.ca](https://meshcore.ca/){ target="_blank" rel="noopener" })
+- [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
 
 ## Custom Mesh Firmware & Custom Mesh Dashboards
 
