@@ -2,6 +2,7 @@
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
+//  1d. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den).
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -186,6 +187,28 @@
     return a;
   }
 
+  function bearspawBanner(home) {
+    var a = document.createElement("a");
+    a.className = "bearspaw-banner";
+    a.href = "https://bearspaw.meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.style.setProperty("--bearspaw-bg", "url('" + home + "assets/bearspaw-bg.webp')");
+    a.innerHTML =
+      '<span class="bearspaw-banner__aurora" aria-hidden="true"></span>' +
+      '<span class="bearspaw-banner__stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>' +
+      '<span class="bearspaw-banner__den">' +
+      '<img src="' + home + 'assets/bearspaw-den.webp" alt="" width="180" height="173">' +
+      '<span class="bearspaw-banner__glow" aria-hidden="true"></span>' +
+      "</span>" +
+      '<span class="bearspaw-banner__text">' +
+      '<span class="bearspaw-banner__title">🐻 YYC MeshCore Bearspaw Den</span>' +
+      '<span class="bearspaw-banner__sub">The YYC MeshCore network from the den, under the aurora</span>' +
+      "</span>" +
+      '<span class="bearspaw-banner__cta">Enter the den →</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -204,14 +227,16 @@
     banner.insertAdjacentElement("afterend", bar);
     var carto = cartoBanner();
     bar.insertAdjacentElement("afterend", carto);
-    carto.insertAdjacentElement("afterend", krabsBanner());
+    var krabs = krabsBanner();
+    carto.insertAdjacentElement("afterend", krabs);
+    krabs.insertAdjacentElement("afterend", bearspawBanner(home));
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      article.querySelector(".krabs-banner").insertAdjacentElement("afterend", feature);
+      article.querySelector(".bearspaw-banner").insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();

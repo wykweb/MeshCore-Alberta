@@ -1161,3 +1161,174 @@
   .md-typeset .krab__claw--r { animation: none; }
   .md-typeset .krabs-banner__bubbles i { opacity: 0; }
 }
+
+/* YYC MeshCore Bearspaw Den banner: aurora lagoon background, bear in the den */
+.md-typeset a.bearspaw-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  min-height: 9rem;
+  margin: 0 0 1rem;
+  padding: 0.6rem 1.2rem 0.6rem 0.6rem;
+  overflow: hidden;
+  border: 1px solid rgb(57 255 20 / 55%);
+  border-radius: 0.8rem;
+  background:
+    linear-gradient(90deg, rgb(4 12 20 / 25%) 0%, rgb(4 12 20 / 55%) 45%, rgb(4 12 20 / 75%) 100%),
+    var(--bearspaw-bg) center 35% / cover no-repeat,
+    #0b1d2a;
+  box-shadow: 0 0 1.2rem rgb(57 255 20 / 30%), inset 0 0 1.5rem rgb(57 255 20 / 10%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset a.bearspaw-banner:hover,
+.md-typeset a.bearspaw-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 2rem rgb(57 255 20 / 55%), inset 0 0 1.5rem rgb(57 255 20 / 14%);
+}
+
+.md-typeset .bearspaw-banner__aurora {
+  position: absolute;
+  inset: -40% -20% 45% -20%;
+  background:
+    radial-gradient(ellipse 30% 60% at 25% 60%, rgb(57 255 20 / 35%), transparent 70%),
+    radial-gradient(ellipse 25% 55% at 60% 50%, rgb(0 255 170 / 30%), transparent 70%),
+    radial-gradient(ellipse 22% 50% at 85% 60%, rgb(168 85 247 / 30%), transparent 70%);
+  filter: blur(8px);
+  mix-blend-mode: screen;
+  animation: bearspaw-aurora 10s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes bearspaw-aurora {
+  0% { transform: translateX(-6%) skewX(-8deg); opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { transform: translateX(6%) skewX(8deg); opacity: 0.8; }
+}
+
+.md-typeset .bearspaw-banner__stars i {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 4px #fff;
+  animation: bearspaw-twinkle 3s ease-in-out infinite;
+}
+
+.md-typeset .bearspaw-banner__stars i:nth-child(1) { top: 10%; left: 30%; animation-delay: 0s; }
+.md-typeset .bearspaw-banner__stars i:nth-child(2) { top: 18%; left: 48%; animation-delay: 0.7s; }
+.md-typeset .bearspaw-banner__stars i:nth-child(3) { top: 8%; left: 62%; animation-delay: 1.4s; }
+.md-typeset .bearspaw-banner__stars i:nth-child(4) { top: 22%; left: 74%; animation-delay: 2.1s; }
+.md-typeset .bearspaw-banner__stars i:nth-child(5) { top: 12%; left: 88%; animation-delay: 1s; }
+.md-typeset .bearspaw-banner__stars i:nth-child(6) { top: 26%; left: 40%; animation-delay: 2.5s; }
+
+@keyframes bearspaw-twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.md-typeset .bearspaw-banner__den {
+  position: relative;
+  flex: 0 0 auto;
+  width: 9rem;
+  z-index: 1;
+  animation: bearspaw-float 4.5s ease-in-out infinite;
+}
+
+.md-typeset .bearspaw-banner__den img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0.4rem 0.6rem rgb(0 0 0 / 55%)) drop-shadow(0 0 0.5rem rgb(57 255 20 / 35%));
+}
+
+.md-typeset .bearspaw-banner__glow {
+  position: absolute;
+  left: 46%;
+  top: 52%;
+  width: 2.2rem;
+  height: 1.6rem;
+  margin: -0.8rem 0 0 -1.1rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(255 190 80 / 55%), transparent 70%);
+  mix-blend-mode: screen;
+  animation: bearspaw-lantern 2.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes bearspaw-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes bearspaw-lantern {
+  0%, 100% { opacity: 0.45; }
+  40% { opacity: 0.9; }
+  60% { opacity: 0.6; }
+}
+
+.md-typeset .bearspaw-banner__text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1 1 auto;
+  z-index: 1;
+}
+
+.md-typeset .bearspaw-banner__title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: #fff;
+  text-shadow: 0 0 0.7rem rgb(57 255 20 / 65%), 0 0.1rem 0.3rem rgb(0 0 0 / 80%);
+}
+
+.md-typeset .bearspaw-banner__sub {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #b8ffa6;
+  letter-spacing: 0.03em;
+  text-shadow: 0 0.1rem 0.3rem rgb(0 0 0 / 85%);
+}
+
+.md-typeset .bearspaw-banner__cta {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #39ff14;
+  color: #0b1a05;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.9rem rgb(57 255 20 / 65%);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.bearspaw-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 0.8rem;
+    background:
+      linear-gradient(180deg, rgb(4 12 20 / 20%) 0%, rgb(4 12 20 / 70%) 60%),
+      var(--bearspaw-bg) center top / cover no-repeat,
+      #0b1d2a;
+  }
+
+  .md-typeset .bearspaw-banner__text {
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .bearspaw-banner__aurora,
+  .md-typeset .bearspaw-banner__stars i,
+  .md-typeset .bearspaw-banner__den,
+  .md-typeset .bearspaw-banner__glow { animation: none; }
+}
