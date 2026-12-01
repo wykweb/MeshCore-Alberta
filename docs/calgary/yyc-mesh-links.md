@@ -21,6 +21,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery](https://meshrf.meshmonitoring.com/history){ target="_blank" rel="noopener" }
 - [Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto](https://cartoyyc.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [CartoLite · MeshCore Canada LIVE](https://carto.canadaverse.org/){ target="_blank" rel="noopener" } ([CartoLite · MeshCore Canada LIVE Terminal](https://carto.canadaverse.org/terminal/){ target="_blank" rel="noopener" })
+- [YYC Krabs Lagoon - MeshCore YYC network snapshot](https://krabsyyc.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
 
@@ -48,6 +49,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }: a custom mesh dashboard reporting [Meshtastic YYC](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic Canadaverse](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic USA](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, and [MeshCore YYC + MeshCore Canada](https://meshdash.meshmonitoring.com/#mc-channels){ target="_blank" rel="noopener" } ([MeshcoreCanada.ca](https://meshcore.ca/){ target="_blank" rel="noopener" })
 - [Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto](https://cartoyyc.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [CartoLite · MeshCore Canada LIVE](https://carto.canadaverse.org/){ target="_blank" rel="noopener" } ([CartoLite · MeshCore Canada LIVE Terminal](https://carto.canadaverse.org/terminal/){ target="_blank" rel="noopener" })
+- [YYC Krabs Lagoon - MeshCore YYC network snapshot](https://krabsyyc.meshmonitoring.com){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 
@@ -83,3 +85,4 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery](https://meshrf.meshmonitoring.com/history){ target="_blank" rel="noopener" }
 - [WYKWEB GitHub](https://github.com/wykweb){ target="_blank" rel="noopener" }
 - [MeshDash](https://meshdash.meshmonitoring.com/){ target="_blank" rel="noopener" }: a custom mesh dashboard reporting [Meshtastic YYC](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic Canadaverse](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, [Meshtastic USA](https://meshdash.meshmonitoring.com/#traffic){ target="_blank" rel="noopener" }, and [MeshCore YYC + MeshCore Canada](https://meshdash.meshmonitoring.com/#mc-channels){ target="_blank" rel="noopener" } ([MeshcoreCanada.ca](https://meshcore.ca/){ target="_blank" rel="noopener" })
+- [YYC Krabs Lagoon - MeshCore YYC network snapshot](https://krabsyyc.meshmonitoring.com){ target="_blank" rel="noopener" }

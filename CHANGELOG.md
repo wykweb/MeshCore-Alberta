@@ -12,6 +12,10 @@ Newest changes are listed first.
 - Added a **LIVE Carto Map - MeshCore YYC Network** banner on every page, right
   after the LIVE bar: animated map with a dropped pin and moving route, linking
   to https://cartoyyc.meshmonitoring.com/. Stylesheet `v=13`, script `v=10`.
+- Added a **YYC Krabs Lagoon** banner on every page, after the Carto banner:
+  lagoon water with moving waves, rising bubbles, a sandy floor and a red crab
+  walking back and forth (legs moving, claws snapping), linking to
+  https://krabsyyc.meshmonitoring.com. Stylesheet `v=14`, script `v=11`.
 
 ### YYC Mesh Links page
 - Added **Carto LIVE MeshCore YYC Map** to Mesh & Various Custom Dashboards and
@@ -19,6 +23,8 @@ Newest changes are listed first.
 - Added **CartoLite · MeshCore Canada LIVE** (carto.canadaverse.org) with its
   **LIVE Terminal** (/terminal/) to Mesh & Various Custom Dashboards, YYC MeshCore
   and Canadaverse.
+- Added **YYC Krabs Lagoon** to Mesh & Various Custom Dashboards, YYC MeshCore and
+  Custom Mesh Firmware & Custom Mesh Dashboards.
 
 ## 2026-11-29
 
@@ -213,6 +219,7 @@ All links open in a new browser tab.
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 
 ### YYC MeshCore
 
@@ -240,6 +247,7 @@ All links open in a new browser tab.
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 
 ### YYC Meshtastic
 
@@ -275,3 +283,4 @@ All links open in a new browser tab.
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - WYKWEB GitHub: https://github.com/wykweb
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
