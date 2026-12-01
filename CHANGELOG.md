@@ -3,6 +3,21 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-12-01
+
+### New banners
+- Added two artwork banners on every page, after the YYC Krabs Lagoon banner:
+  **Calgary Mesh - the custom YYC Meshtastic Lagoon** (https://bearclawyyc.meshmonitoring.com/,
+  amber theme, bear-with-tower badge over the grizzly aurora lake) and
+  **Canada Mesh Lagoon** (https://canadamesh.meshmonitoring.com, red theme,
+  crab cove island over the aurora lake valley). Images in `docs/assets/`
+  (`calgarymesh-*.webp`, `canadamesh-*.webp`). Stylesheet `v=16`, script `v=14`.
+
+### YYC Mesh Links page
+- Added **Calgary Mesh - Custom YYC Meshtastic Lagoon** and **Canada Mesh Lagoon -
+  Canadaverse Meshtastic** to Mesh & Various Custom Dashboards, YYC Meshtastic and
+  Custom Mesh Firmware & Custom Mesh Dashboards; Canada Mesh also in Canadaverse.
+
 ## 2026-11-30
 
 ### Feature buttons
@@ -205,7 +220,7 @@ Newest changes are listed first.
 - Fixed the custom domain in `.github/workflows/deploy.yml`
   (was `meshcore.ca`, now `albertamesh.ca`).
 
-## YYC Mesh Links page: full link list (as of 2026-11-30)
+## YYC Mesh Links page: full link list (as of 2026-12-01)
 
 Every link on https://albertamesh.ca/calgary/yyc-mesh-links/ by section.
 All links open in a new browser tab.
@@ -231,6 +246,8 @@ All links open in a new browser tab.
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
+- Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
+- Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
 
 ### YYC MeshCore
 
@@ -277,6 +294,8 @@ All links open in a new browser tab.
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
+- Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
+- Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
 
 ### Canadaverse
 
@@ -289,6 +308,7 @@ All links open in a new browser tab.
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
 
 ### Custom Mesh Firmware & Custom Mesh Dashboards
 
@@ -297,3 +317,5 @@ All links open in a new browser tab.
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
+- Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
+- Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
