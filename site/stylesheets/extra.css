@@ -952,3 +952,212 @@
   .md-typeset .carto-banner__ping,
   .md-typeset .carto-banner__dot { animation: none; }
 }
+
+/* YYC Krabs Lagoon banner: lagoon water, rising bubbles and a walking red crab */
+.md-typeset a.krabs-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 7.2rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.2rem 2.6rem;
+  overflow: hidden;
+  border: 1px solid rgb(45 212 191 / 55%);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(circle at 80% 20%, rgb(45 212 191 / 22%), transparent 50%),
+    linear-gradient(180deg, #032a33 0%, #05434f 55%, #07606b 100%);
+  box-shadow: 0 0 1.1rem rgb(45 212 191 / 28%), inset 0 0 1.5rem rgb(45 212 191 / 8%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.md-typeset a.krabs-banner:hover,
+.md-typeset a.krabs-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 1.8rem rgb(45 212 191 / 50%), inset 0 0 1.5rem rgb(45 212 191 / 12%);
+}
+
+.md-typeset .krabs-banner__waves {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 200%;
+  height: 1.6rem;
+  transform: rotate(180deg);
+  opacity: 0.55;
+  animation: krabs-waves 9s linear infinite;
+}
+
+.md-typeset .krabs-banner__waves svg {
+  width: 100%;
+  height: 100%;
+}
+
+.md-typeset .krabs-banner__wave--back { fill: rgb(127 255 230 / 25%); }
+.md-typeset .krabs-banner__wave--front { fill: rgb(127 255 230 / 40%); }
+
+@keyframes krabs-waves {
+  from { transform: rotate(180deg) translateX(0); }
+  to { transform: rotate(180deg) translateX(50%); }
+}
+
+.md-typeset .krabs-banner__bubbles i {
+  position: absolute;
+  bottom: 1.4rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border: 1px solid rgb(190 255 245 / 80%);
+  border-radius: 50%;
+  background: rgb(190 255 245 / 15%);
+  animation: krabs-bubble 5s ease-in infinite;
+  opacity: 0;
+}
+
+.md-typeset .krabs-banner__bubbles i:nth-child(1) { left: 12%; animation-delay: 0s; }
+.md-typeset .krabs-banner__bubbles i:nth-child(2) { left: 34%; animation-delay: 1.4s; width: 0.35rem; height: 0.35rem; }
+.md-typeset .krabs-banner__bubbles i:nth-child(3) { left: 58%; animation-delay: 2.6s; }
+.md-typeset .krabs-banner__bubbles i:nth-child(4) { left: 76%; animation-delay: 0.8s; width: 0.3rem; height: 0.3rem; }
+.md-typeset .krabs-banner__bubbles i:nth-child(5) { left: 92%; animation-delay: 3.4s; }
+
+@keyframes krabs-bubble {
+  0% { transform: translateY(0) scale(0.6); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateY(-5.5rem) scale(1.1); opacity: 0; }
+}
+
+.md-typeset .krabs-banner__sand {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.5rem;
+  background:
+    radial-gradient(circle at 20% 40%, rgb(255 255 255 / 18%) 0 1px, transparent 2px) 0 0 / 1.3rem 0.9rem,
+    linear-gradient(180deg, #d9b778, #b8935a);
+  border-top: 1px solid rgb(255 230 170 / 45%);
+}
+
+.md-typeset .krabs-banner__krab {
+  position: absolute;
+  bottom: 0.55rem;
+  left: 2%;
+  width: 3.6rem;
+  height: 2.25rem;
+  animation: krabs-walk 14s ease-in-out infinite;
+  z-index: 1;
+}
+
+.md-typeset .krabs-banner__krab svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 0.15rem 0.2rem rgb(0 0 0 / 45%));
+  animation: krabs-bob 0.5s ease-in-out infinite;
+}
+
+@keyframes krabs-walk {
+  0% { left: 2%; }
+  48% { left: calc(98% - 3.6rem); }
+  52% { left: calc(98% - 3.6rem); }
+  100% { left: 2%; }
+}
+
+@keyframes krabs-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+}
+
+.md-typeset .krab__body { fill: #e63946; stroke: #9d0208; stroke-width: 1.2; }
+.md-typeset .krab__legs path,
+.md-typeset .krab__arm,
+.md-typeset .krab__stalk {
+  fill: none;
+  stroke: #c1121f;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.md-typeset .krab__stalk { stroke-width: 1.6; }
+.md-typeset .krab__claw path { fill: #e63946; stroke: #9d0208; stroke-width: 1; }
+.md-typeset .krab__eye { fill: #fff; stroke: #9d0208; stroke-width: 0.8; }
+.md-typeset .krab__pupil { fill: #111; }
+.md-typeset .krab__smile { fill: none; stroke: #6a040f; stroke-width: 1.3; stroke-linecap: round; }
+
+.md-typeset .krab__legs--l { transform-origin: 22px 27px; animation: krab-legs 0.5s ease-in-out infinite; }
+.md-typeset .krab__legs--r { transform-origin: 42px 27px; animation: krab-legs 0.5s ease-in-out infinite reverse; }
+.md-typeset .krab__claw--l { transform-origin: 14px 14px; animation: krab-snap 1.2s ease-in-out infinite; }
+.md-typeset .krab__claw--r { transform-origin: 50px 14px; animation: krab-snap 1.2s ease-in-out infinite 0.6s; }
+
+@keyframes krab-legs {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@keyframes krab-snap {
+  0%, 70%, 100% { transform: rotate(0deg); }
+  80% { transform: rotate(-14deg); }
+  90% { transform: rotate(6deg); }
+}
+
+.md-typeset .krabs-banner__text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1 1 auto;
+  z-index: 2;
+}
+
+.md-typeset .krabs-banner__title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #fff;
+  text-shadow: 0 0 0.6rem rgb(45 212 191 / 60%);
+}
+
+.md-typeset .krabs-banner__sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #9ff5e6;
+  letter-spacing: 0.03em;
+}
+
+.md-typeset .krabs-banner__cta {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 2;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #e63946;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.8rem rgb(230 57 70 / 60%);
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.krabs-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .md-typeset .krabs-banner__text {
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .krabs-banner__waves,
+  .md-typeset .krabs-banner__bubbles i,
+  .md-typeset .krabs-banner__krab,
+  .md-typeset .krabs-banner__krab svg,
+  .md-typeset .krab__legs--l,
+  .md-typeset .krab__legs--r,
+  .md-typeset .krab__claw--l,
+  .md-typeset .krab__claw--r { animation: none; }
+  .md-typeset .krabs-banner__bubbles i { opacity: 0; }
+}

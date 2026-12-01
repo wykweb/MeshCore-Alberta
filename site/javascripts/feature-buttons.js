@@ -1,6 +1,7 @@
 // Adds the buttons shown at the top of every page, under the page title:
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
+//  1c. The YYC Krabs Lagoon banner, with a walking red crab.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -144,6 +145,47 @@
     return a;
   }
 
+  var CRAB_SVG =
+    '<svg viewBox="0 0 64 40" aria-hidden="true">' +
+    '<g class="krab__legs krab__legs--l">' +
+    '<path d="M22 24L10 20M22 27L8 28M23 30L10 36"/></g>' +
+    '<g class="krab__legs krab__legs--r">' +
+    '<path d="M42 24L54 20M42 27L56 28M41 30L54 36"/></g>' +
+    '<path class="krab__arm" d="M22 21L14 14M42 21L50 14"/>' +
+    '<g class="krab__claw krab__claw--l">' +
+    '<path d="M14 14Q6 9 11 3Q16 5 15 10Z"/><path d="M14 14Q9 17 7 13Q10 11 13 12Z"/></g>' +
+    '<g class="krab__claw krab__claw--r">' +
+    '<path d="M50 14Q58 9 53 3Q48 5 49 10Z"/><path d="M50 14Q55 17 57 13Q54 11 51 12Z"/></g>' +
+    '<path class="krab__stalk" d="M28 19L27 12M36 19L37 12"/>' +
+    '<ellipse class="krab__body" cx="32" cy="26" rx="13" ry="9"/>' +
+    '<circle class="krab__eye" cx="27" cy="11" r="2.6"/><circle class="krab__eye" cx="37" cy="11" r="2.6"/>' +
+    '<circle class="krab__pupil" cx="27.6" cy="11" r="1.2"/><circle class="krab__pupil" cx="37.6" cy="11" r="1.2"/>' +
+    '<path class="krab__smile" d="M28.5 28.5Q32 31.5 35.5 28.5"/>' +
+    "</svg>";
+
+  function krabsBanner() {
+    var a = document.createElement("a");
+    a.className = "krabs-banner";
+    a.href = "https://krabsyyc.meshmonitoring.com";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="krabs-banner__waves" aria-hidden="true">' +
+      '<svg viewBox="0 0 400 40" preserveAspectRatio="none">' +
+      '<path class="krabs-banner__wave krabs-banner__wave--back" d="M0 20Q25 8 50 20T100 20T150 20T200 20T250 20T300 20T350 20T400 20V40H0Z"/>' +
+      '<path class="krabs-banner__wave krabs-banner__wave--front" d="M0 24Q25 14 50 24T100 24T150 24T200 24T250 24T300 24T350 24T400 24V40H0Z"/>' +
+      "</svg></span>" +
+      '<span class="krabs-banner__bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>' +
+      '<span class="krabs-banner__sand" aria-hidden="true"></span>' +
+      '<span class="krabs-banner__krab" aria-hidden="true">' + CRAB_SVG + "</span>" +
+      '<span class="krabs-banner__text">' +
+      '<span class="krabs-banner__title">🦀 YYC Krabs Lagoon</span>' +
+      '<span class="krabs-banner__sub">Explore the YYC MeshCore network, lagoon style</span>' +
+      "</span>" +
+      '<span class="krabs-banner__cta">Dive in →</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -160,14 +202,16 @@
       article.insertBefore(banner, article.firstChild);
     }
     banner.insertAdjacentElement("afterend", bar);
-    bar.insertAdjacentElement("afterend", cartoBanner());
+    var carto = cartoBanner();
+    bar.insertAdjacentElement("afterend", carto);
+    carto.insertAdjacentElement("afterend", krabsBanner());
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      article.querySelector(".carto-banner").insertAdjacentElement("afterend", feature);
+      article.querySelector(".krabs-banner").insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();

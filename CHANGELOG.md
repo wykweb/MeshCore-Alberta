@@ -16,6 +16,12 @@ Newest changes are listed first.
   lagoon water with moving waves, rising bubbles, a sandy floor and a red crab
   walking back and forth (legs moving, claws snapping), linking to
   https://krabsyyc.meshmonitoring.com. Stylesheet `v=14`, script `v=11`.
+- Added a **YYC MeshCore Bearspaw Den** banner on every page, after the Krabs
+  Lagoon banner: the aurora lagoon artwork as the background with a moving
+  aurora shimmer and twinkling stars, and the bear-in-the-den artwork in front
+  with a glowing lantern, linking to https://bearspaw.meshmonitoring.com/.
+  Images: `docs/assets/bearspaw-bg.webp`, `docs/assets/bearspaw-den.webp`.
+  Stylesheet `v=15`, script `v=12`.
 
 ### YYC Mesh Links page
 - Added **Carto LIVE MeshCore YYC Map** to Mesh & Various Custom Dashboards and
@@ -25,6 +31,8 @@ Newest changes are listed first.
   and Canadaverse.
 - Added **YYC Krabs Lagoon** to Mesh & Various Custom Dashboards, YYC MeshCore and
   Custom Mesh Firmware & Custom Mesh Dashboards.
+- Added **YYC MeshCore Bearspaw Den** to Mesh & Various Custom Dashboards, YYC
+  MeshCore and Custom Mesh Firmware & Custom Mesh Dashboards.
 
 ## 2026-11-29
 
@@ -220,6 +228,7 @@ All links open in a new browser tab.
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
+- YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
 
 ### YYC MeshCore
 
@@ -248,6 +257,7 @@ All links open in a new browser tab.
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
+- YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
 
 ### YYC Meshtastic
 
@@ -284,3 +294,4 @@ All links open in a new browser tab.
 - WYKWEB GitHub: https://github.com/wykweb
 - MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
+- YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
