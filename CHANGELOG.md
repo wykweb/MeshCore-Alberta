@@ -22,6 +22,8 @@ Newest changes are listed first.
   with a glowing lantern, linking to https://bearspaw.meshmonitoring.com/.
   Images: `docs/assets/bearspaw-bg.webp`, `docs/assets/bearspaw-den.webp`.
   Stylesheet `v=15`, script `v=12`.
+- Moved the Bearspaw Den banner to the very top of every page, above all other
+  banners. Script `v=13`.
 
 ### YYC Mesh Links page
 - Added **Carto LIVE MeshCore YYC Map** to Mesh & Various Custom Dashboards and

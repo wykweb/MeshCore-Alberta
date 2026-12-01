@@ -1,8 +1,8 @@
 // Adds the buttons shown at the top of every page, under the page title:
+//  00. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den), first.
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
-//  1d. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den).
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -216,27 +216,28 @@
 
     var home = logo.getAttribute("href").replace(/\/?$/, "/");
     var title = article.querySelector("h1");
+    var bearspaw = bearspawBanner(home);
     var banner = meshMonitoringBanner(home);
     var bar = liveBar();
 
     if (title) {
-      title.insertAdjacentElement("afterend", banner);
+      title.insertAdjacentElement("afterend", bearspaw);
     } else {
-      article.insertBefore(banner, article.firstChild);
+      article.insertBefore(bearspaw, article.firstChild);
     }
+    bearspaw.insertAdjacentElement("afterend", banner);
     banner.insertAdjacentElement("afterend", bar);
     var carto = cartoBanner();
     bar.insertAdjacentElement("afterend", carto);
     var krabs = krabsBanner();
     carto.insertAdjacentElement("afterend", krabs);
-    krabs.insertAdjacentElement("afterend", bearspawBanner(home));
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      article.querySelector(".bearspaw-banner").insertAdjacentElement("afterend", feature);
+      krabs.insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();
