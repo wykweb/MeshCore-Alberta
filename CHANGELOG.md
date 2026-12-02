@@ -32,6 +32,8 @@ Newest changes are listed first.
   address and TCP (rns.eccecipher.ca:4242) and I2P config, with `mode = boundary`.
 - Added a "Local experience" tip: a Calgary user connected to the Canadian
   servers via the BackboneInterface, not I2P.
+- Video Tutorials: added a recommended video, "I am DONE with Reticulum" (The Tech
+  Prepper), with his NomadNet page address.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

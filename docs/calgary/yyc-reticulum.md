@@ -361,6 +361,13 @@ introduction, and [all posts](https://codemonkeybr.github.io/posts/){ target="_b
 
 ### Video Tutorials
 
+!!! tip "Recommended: one of the most comprehensive Reticulum videos"
+
+    [I am DONE with Reticulum](https://www.youtube.com/watch?v=E8yarbRFtb4){ target="_blank" rel="noopener" }
+    by The Tech Prepper covers a lot of ground, with some real gems in it.
+    Everything from the video is also on his NomadNet page:
+    `53819f99223ed8a5676b5900d285eb3f:/page/index.mu`
+
 - [The Internet, Reinvented.](https://www.youtube.com/watch?v=XTnYVh7K6xQ){ target="_blank" rel="noopener" }: Data Slayer
 - [Reticulum Network: How it Works and Why it's SO GOOD](https://youtu.be/q8ltLt5SK6A){ target="_blank" rel="noopener" }: Linux in a Bit
 - [How to get started with Reticulum and RNode](https://youtu.be/aBt56UpaQ0E){ target="_blank" rel="noopener" }: Andy Kirby
