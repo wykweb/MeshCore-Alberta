@@ -5,6 +5,13 @@ Newest changes are listed first.
 
 ## 2026-12-01
 
+### New page: YYC Reticulum
+- Created `docs/calgary/yyc-reticulum.md` and added it to the menu under
+  **Calgary** (after Mesh Channels).
+- Added the **YYC Nomadnet Websites** section with five NomadNet addresses
+  (POUTINE NODE, RSS News North America, RSS Warnings Canada and two more).
+- Added **Cyberdelia Game Center** to YYC Nomadnet Websites.
+
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
   after the MeshMapper banner, linking to https://yycmesh.meshmonitoring.com/map
