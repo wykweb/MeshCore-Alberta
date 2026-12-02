@@ -83,6 +83,11 @@ POUTINE NODE also hosts step-by-step Reticulum setup tutorials.
 - [Ratspeak](https://ratspeak.org/index.html){ target="_blank" rel="noopener" } and
   [Ratdeck](https://github.com/ratspeak/ratdeck){ target="_blank" rel="noopener" }: standalone Reticulum on
   handhelds such as the LilyGO T-Deck and M5Stack Cardputer.
+- [Columba](https://github.com/torlando-tech/columba){ target="_blank" rel="noopener" }: a native mobile LXMF
+  messaging app (Android, with an iOS version) that supports Bluetooth LE, WiFi,
+  LoRa (RNode) and TCP.
+- [MeshChatX](https://git.quad4.io/RNS-Things/MeshChatX){ target="_blank" rel="noopener" }: a feature-rich
+  desktop/web fork of Reticulum MeshChat ([meshchatx.com](https://meshchatx.com){ target="_blank" rel="noopener" }).
 
 ## RNode Hardware & Flashing
 
@@ -139,6 +144,99 @@ currently in use around Calgary:
     ```
 
     Check it with `rnstatus`. Both interfaces should show **Status: Up**.
+
+## Gateway Setup & LoRa Airtime
+
+Key takeaways from codemonkeybr's home Reticulum series
+([1](https://codemonkeybr.github.io/posts/reticulum-gateway-fundamentals/){ target="_blank" rel="noopener" }, [2](https://codemonkeybr.github.io/posts/reticulum-lora-gateway/){ target="_blank" rel="noopener" }, [3](https://codemonkeybr.github.io/posts/reticulum-interface-modes/){ target="_blank" rel="noopener" }). Read the posts for the full
+walk-through.
+
+### One gateway for the whole house
+
+- A fresh Reticulum install is a **leaf node**: it only sees peers on your local
+  network. Pick **one** always-on machine, give it your outside links (internet,
+  LoRa), and turn on **transport**. Every other device on your LAN then reaches
+  everything the gateway can, using just the default AutoInterface. No extra
+  setup is needed on phones or laptops.
+- Install with `pip install rns` (on a Raspberry Pi or recent Debian, add
+  `--break-system-packages`). Check the gateway with `rnstatus`.
+- One **Raspberry Pi 4/5** (or an old laptop, mini PC or VM) comfortably runs
+  `rnsd`, NomadNet and `lxmd` together. A Pi 3 struggles with all of them at once.
+
+```ini
+[reticulum]
+  enable_transport = True
+  share_instance = Yes
+```
+
+### Connecting outward
+
+- Use a `TCPClientInterface` to a public entrypoint as a starting point. Find
+  currently active ones at
+  [rmap.world](https://rmap.world){ target="_blank" rel="noopener" } and
+  [directory.rns.recipes](https://directory.rns.recipes){ target="_blank" rel="noopener" }.
+- Don't depend on a single entrypoint. Use more than one if you can, and let
+  Reticulum discover more peers over time.
+- To **be** an entrypoint others connect to, use a `BackboneInterface` with
+  `mode = gateway` and turn on the `announce_rate_*` limits. Any interface open to
+  strangers needs rate limiting to avoid announce flooding.
+
+### Protect LoRa airtime with interface modes
+
+A transport node relays every announce it hears to every interface. Connect to a
+busy public network and its announces get rebroadcast over your LoRa radio,
+wasting precious airtime. The structural fix is two interface modes:
+
+- `internal` on the interfaces that are **your** network (your LAN and your LoRa
+  radio).
+- `boundary` on the link to **everyone else's** network (the public internet
+  uplink).
+
+Your own announces still go out, so you stay discoverable, but the public
+network's announce chatter stops at the boundary instead of flooding your radio.
+
+```ini
+[[Local LAN]]
+  type = AutoInterface
+  mode = internal
+
+[[Heltec V3]]
+  type = RNodeInterface
+  mode = internal
+  # ...radio settings...
+
+[[Public Uplink]]
+  type = TCPClientInterface
+  mode = boundary
+  target_host = rmap.world
+  target_port = 4242
+```
+
+!!! warning "Easy mistakes with modes"
+
+    - `boundary` goes on the **internet uplink**, not on the LoRa radio, even
+      though the radio feels like "the edge".
+    - `gateway` mode belongs on the interface **facing the clients**, not the one
+      facing the wider network.
+    - Setting `discoverable = yes` without a `mode` quietly switches the interface
+      to `access_point` (radio interfaces) or `gateway` (everything else).
+
+### More LoRa tips
+
+- **Airtime caps as a safety net:** `RNodeInterface` supports
+  `airtime_limit_short` (rolling ~15 s window) and `airtime_limit_long` (rolling
+  60 min window), as a percentage of airtime. They're off by default; turning them
+  on limits how much damage a noisy interface can do.
+- **Use a legal frequency.** In Canada and the US the LoRa ISM band is commonly
+  902 to 928 MHz. Check the rules before transmitting.
+- **RNode over WiFi** lets you put the radio wherever the antenna works best
+  (a window, attic or outdoors) instead of next to the computer.
+- **Don't guess, test:** trigger a manual "announce now" from a client and watch
+  the interface's traffic counter in `rnstatus`. If it ticks up, the link works.
+- **Hardware notes from local testing:** the ClockworkPi uConsole's built-in LoRa
+  module is a bare radio chip and can't run Reticulum yet (a Heltec V3 plugged in
+  over USB works instead), and RNode firmware on a RAK4631 crash-looped in one
+  local test.
 
 ## Tutorials
 

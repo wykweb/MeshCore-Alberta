@@ -21,6 +21,9 @@ Newest changes are listed first.
   Community Tutorials.
 - Added the codemonkeybr home Reticulum network series (gateway, Heltec V3 LoRa
   gateway over WiFi, interface modes) plus the blog welcome post and post list.
+- Added a **Gateway Setup & LoRa Airtime** section summarizing the codemonkeybr
+  series (gateway/transport, public entrypoints, internal/boundary interface
+  modes, airtime caps, testing tips); added Columba and MeshChatX to Apps & Tools.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
