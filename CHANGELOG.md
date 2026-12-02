@@ -39,6 +39,10 @@ Newest changes are listed first.
 - Added "What still works with internal and boundary" (LoRa users can still reach
   internal NomadNet pages and the TCP uplink), and a note that two Calgary LoRa
   gateways are visible on rmap.world.
+- Added **Reticulum over MeshCore (YYC Bridge)**: announcement, link to the setup
+  guide, requirements, short setup with config (secret left as a placeholder,
+  ask in Mesh Calgary Telegram) and gotchas. Updated the "do not talk to each
+  other" note to point to the bridge.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

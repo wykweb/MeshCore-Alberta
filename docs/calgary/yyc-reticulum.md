@@ -23,8 +23,9 @@ one encrypted mesh.
 
     Reticulum uses the same kind of LoRa radios but a completely different
     protocol, so an RNode cannot message a Meshtastic or MeshCore radio directly.
-    Some locals are experimenting with MeshCore-to-Reticulum bridges; these are
-    early-stage and experimental.
+    The one exception in Calgary is the
+    [Reticulum over MeshCore bridge](#reticulum-over-meshcore-yyc-bridge), which
+    tunnels Reticulum through a MeshCore channel.
 
 ## Getting Started
 
@@ -325,6 +326,65 @@ You can already see **two Calgary Reticulum LoRa gateways** on
   module is a bare radio chip and can't run Reticulum yet (a Heltec V3 plugged in
   over USB works instead), and RNode firmware on a RAK4631 crash-looped in one
   local test.
+
+## Reticulum over MeshCore (YYC Bridge)
+
+!!! success "New in YYC: a working Reticulum over MeshCore bridge"
+
+    Calgary now has a **Reticulum over MeshCore bridge**. You can use the
+    existing YYC **MeshCore** infrastructure, with a regular MeshCore companion
+    radio, to connect to the Reticulum network. The Reticulum data is tunnelled
+    through an encrypted MeshCore channel. NomadNet pages have already been
+    loaded across MeshCore this way. It's slower than Reticulum over its own LoRa
+    link, but it works. Come try it and help test it on the YYC MeshCore network.
+
+**Full setup guide:**
+[Reticulum over MeshCore: YYC Bridge setup guide](https://gist.github.com/codemonkeybr/e133c1406e7d080a0fe4b2b7d4c40117){ target="_blank" rel="noopener" } by codemonkeybr.
+
+**What you need**
+
+- A MeshCore **companion**-capable LoRa board (for example a RAK4631, Heltec or
+  T-Echo) plugged into a PC or Raspberry Pi over USB that stays running. The
+  phone app on its own isn't enough.
+- Python 3.8+ with the `rns`, `lxmf` and `meshcore` packages (`nomadnet` is
+  optional), plus the RNS_Over_MeshCore interface from GitHub (see the guide).
+
+**Setup in short** (see the guide for exact commands)
+
+1. Install the Python packages (`--break-system-packages` only on Debian or
+   Raspberry Pi OS).
+2. Clone the interface into `~/.reticulum/interfaces` and create the
+   `MeshCoreInterface.py` symlink.
+3. Add the interface to `~/.reticulum/config`:
+
+    ```ini
+    [[MeshCore]]
+      type = MeshCoreInterface
+      interface_enabled = true
+      transport = serial
+      port = /dev/ttyACM0
+      baudrate = 115200
+      channel_name = yyc-reticulum-tunnel
+      channel_secret = PASTE_SECRET_HERE
+    ```
+
+4. Run `rnsd`, then check `rnstatus` for `MeshCoreInterface[MeshCore]` with
+   **Status: Up**. The interface sets up the channel on your companion radio by
+   itself, so there's nothing to configure in the MeshCore app.
+
+!!! info "Getting the channel secret"
+
+    The tunnel uses a shared channel secret. Ask for it in the
+    [Mesh Calgary Telegram group](https://t.me/meshtcalgary){ target="_blank" rel="noopener" }.
+
+!!! warning "Gotchas"
+
+    - The symlink name is **case-sensitive**. If it's wrong, the interface fails
+      to load with no visible error.
+    - Your serial port may differ (for example `/dev/ttyUSB0`). Check with
+      `ls /dev/tty*`.
+    - The bridge only helps while the YYC gateway is reachable over MeshCore.
+    - Announces from other nodes can take a few minutes to appear.
 
 ## Tutorials
 
