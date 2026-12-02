@@ -174,43 +174,74 @@ RNode must match its radio settings exactly.
 
 | | Calgary Deep SE RNode Entrypoint | Spot 0001 |
 |---|---|---|
-| Area | Deep SE Calgary | West Calgary |
-| Frequency | 915.687 MHz | 914.200 MHz |
-| Bandwidth | 125 kHz | 500 kHz |
-| Spreading factor | SF8 | SF10 |
-| Coding rate | 4/5 | 4/5 |
-| Transport | Enabled | Enabled |
+| Type | RNode LoRa | RNode LoRa |
 | Hash | `09eb18c7cf58c75569dc3d87b04ca5ce` | `b2c8c87c95c172f23f9e5c8b48b57682` |
 | Transport ID | `1926cbaf4dd853f58303d09682912f9c` | `f748cb7b4fc8506cab5859fd7c7c9a5e` |
+| Transport | Enabled | Enabled |
+| **Location** | | |
+| Coordinates | 50.90466, -113.94229 | 51.07067, -114.18280 |
+| Altitude | 10 m | — |
+| **Radio** | | |
+| Frequency | 915.687 MHz | 914.200 MHz |
+| Bandwidth | 125.0 kHz | 500.0 kHz |
+| Spreading factor | SF8 | SF10 |
+| Coding rate | 4/5 | 4/5 |
+| Running | — | RNS 1.5.7 |
+| **All parameters** | | |
+| Interface type | RNodeInterface | RNodeInterface |
+| Path via | `bceb10a72210ef9afcd10c9647c7665d` | `1185b1d3c0c343875d3124c0ee3cee85` |
+| **Discovery** (as of Dec 1, 2026) | | |
+| First seen | 106 days ago | 28 days ago |
+| Last seen | 22 min ago | 40 min ago |
+| Announces | 2153 | 112 |
+| Announce rate | 0.879/h (every 1.1 h), healthy | 0.155/h (every 6.4 h), healthy |
+| Hops from rmap | 8 hops | 18 hops |
+| Source | Auto-Discovery ✓ | Auto-Discovery ✓ |
+
+Discovery numbers change constantly. Check [rmap.world](https://rmap.world){t}
+for live values.
 
 ??? example "rmap.world config for these nodes"
 
-    Paste under `[interfaces]` in `~/.reticulum/config`, fill in your serial
-    port and TX power, then restart Reticulum. Use only the block for the node
-    you want to reach. One RNode can only be on one frequency at a time.
+    As published on rmap.world. Instructions: 1. Open your Reticulum config
+    file. 2. Paste this configuration under the `[interfaces]` section. 3. Save
+    the file and restart Reticulum. Use only the block for the node you want to
+    reach. One RNode can only be on one frequency at a time.
+
+    **Calgary Deep SE RNode Entrypoint**
 
     ```ini
-    # Calgary Deep SE RNode Entrypoint
     [[RNode LoRa Interface]]
       type = RNodeInterface
       enabled = yes
-      port =              # e.g. /dev/ttyUSB0 (Linux) or COM3 (Windows)
+      # your serial port (Windows: COMx, Linux: /dev/ttyUSBx)
+      port =
       frequency = 915687000
       bandwidth = 125000
       spreadingfactor = 8
       codingrate = 5
-      txpower =           # set your own; not announced by the remote node
+      # TX power is not announced by the remote node, set your own
+      txpower =
+      # Radio parameters as published on RMAP, rounded to the nearest kHz.
+      # They have to match the node you want to reach.
+    ```
 
-    # Spot 0001
+    **Spot 0001**
+
+    ```ini
     [[RNode LoRa Interface]]
       type = RNodeInterface
       enabled = yes
+      # your serial port (Windows: COMx, Linux: /dev/ttyUSBx)
       port =
       frequency = 914200000
       bandwidth = 500000
       spreadingfactor = 10
       codingrate = 5
+      # TX power is not announced by the remote node, set your own
       txpower =
+      # Radio parameters as published on RMAP, rounded to the nearest kHz.
+      # They have to match the node you want to reach.
     ```
 
 ## Gateway Setup & LoRa Airtime

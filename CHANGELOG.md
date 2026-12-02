@@ -29,8 +29,9 @@ Newest changes are listed first.
   `915687500` and 915.687 MHz / `915687000`) with a "not decided yet" warning.
 - Radio Settings: added profile C (914.200 MHz, 500 kHz, SF10, CR 4/5), a note that
   rmap.world rounds to the nearest kHz, and a **Calgary RNodes on rmap.world**
-  table (Calgary Deep SE RNode Entrypoint, Spot 0001) with general area only and
-  their rmap.world config blocks.
+  table (Calgary Deep SE RNode Entrypoint, Spot 0001) with the full details as
+  published on rmap.world (coordinates, radio, parameters, discovery) and their
+  rmap.world config blocks.
 - Added **Put your node on the map (rmap.world)**: how to list a node on rmap.world.
 - Added **Canadian gateway: ECCE Collective** (Greater Toronto Area): NomadNet
   address and TCP (rns.eccecipher.ca:4242) and I2P config, with `mode = boundary`.
