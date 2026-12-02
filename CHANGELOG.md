@@ -6,6 +6,13 @@ Newest changes are listed first.
 ## 2026-12-01
 
 ### New banners
+- Added three live map banners on every page, after the LIVE Carto Map banner,
+  in the same style: **LIVE Corescope Map** (green, animated radar sweep,
+  https://corescopeyyc.meshmonitoring.com/#/live), **LIVE BEACON Map** (amber,
+  lighthouse with sweeping beam, https://live.meshcore.ca/?iata=YYC&tab=Map) and
+  **YYC.MeshMapper.net** (pink, #wardriving tag, MeshMapper logo loaded from
+  yyc.meshmapper.net with ripple rings; shows a map pin if the logo cannot
+  load). Stylesheet `v=18`, script `v=16`.
 - Added two artwork banners on every page, after the YYC Krabs Lagoon banner:
   **Calgary Mesh - the custom YYC Meshtastic Lagoon** (https://bearclawyyc.meshmonitoring.com/,
   amber theme, bear-with-tower badge over the grizzly aurora lake) and
