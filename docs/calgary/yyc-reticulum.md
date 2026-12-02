@@ -116,19 +116,25 @@ There is **no agreed YYC standard yet**. All RNodes must use the same settings t
 hear each other, so check with the local group before you pick. Settings
 currently in use around Calgary:
 
-| Setting | Option A | Option B | Config value |
-|---|---|---|---|
-| Frequency | 915.6875 MHz | 915.687 MHz | `915687500` (A) or `915687000` (B) |
-| Bandwidth | 125 kHz | 125 kHz | `125000` |
-| Spreading factor | 8 | 8 | `8` |
-| Coding rate | 5 | 5 | `5` |
+| Profile | Frequency | Bandwidth | SF | CR | Config `frequency` | Seen on |
+|---|---|---|---|---|---|---|
+| **A** | 915.6875 MHz | 125 kHz | 8 | 5 | `915687500` | Local group |
+| **B** | 915.687 MHz | 125 kHz | 8 | 5 | `915687000` | Deep SE node (rmap) |
+| **C** | 914.200 MHz | 500 kHz | 10 | 5 | `914200000` | Spot 0001 (rmap) |
+
+Config values for bandwidth are `125000` (A and B) or `500000` (C). A coding rate
+of 5 means 4/5.
 
 !!! warning "Frequency not decided yet"
 
-    Both frequencies above are being discussed locally, and the group hasn't
-    settled on one yet. They're only 500 Hz apart, but RNodes must use **exactly**
-    the same frequency to hear each other, so confirm with the local group before
-    you set yours. (915.000 MHz has also been seen in use.)
+    The local group hasn't settled on one set of settings yet. RNodes must use
+    **exactly** the same frequency, bandwidth, spreading factor and coding rate
+    to hear each other, so a node on profile C cannot hear nodes on A or B.
+
+    rmap.world rounds frequencies to the nearest kHz, so profiles A and B may
+    actually be the same setting (915.6875 MHz shows as 915.687 MHz on the map).
+    Confirm the exact value with the node's operator before you set yours.
+    (915.000 MHz has also been seen in use.)
 
 !!! example "Example: RNode over WiFi in `~/.reticulum/config`"
 
@@ -159,6 +165,53 @@ currently in use around Calgary:
     transport gateway connected to public networks, add `mode = internal` to both
     interfaces above to protect your LoRa airtime. See
     [Gateway Setup & LoRa Airtime](#gateway-setup-lora-airtime).
+
+### Calgary RNodes on rmap.world
+
+These Calgary RNode LoRa nodes are currently visible on
+[rmap.world](https://rmap.world){ target="_blank" rel="noopener" }. To reach one directly over LoRa, your
+RNode must match its radio settings exactly.
+
+| | Calgary Deep SE RNode Entrypoint | Spot 0001 |
+|---|---|---|
+| Area | Deep SE Calgary | West Calgary |
+| Frequency | 915.687 MHz | 914.200 MHz |
+| Bandwidth | 125 kHz | 500 kHz |
+| Spreading factor | SF8 | SF10 |
+| Coding rate | 4/5 | 4/5 |
+| Transport | Enabled | Enabled |
+| Hash | `09eb18c7cf58c75569dc3d87b04ca5ce` | `b2c8c87c95c172f23f9e5c8b48b57682` |
+| Transport ID | `1926cbaf4dd853f58303d09682912f9c` | `f748cb7b4fc8506cab5859fd7c7c9a5e` |
+
+??? example "rmap.world config for these nodes"
+
+    Paste under `[interfaces]` in `~/.reticulum/config`, fill in your serial
+    port and TX power, then restart Reticulum. Use only the block for the node
+    you want to reach. One RNode can only be on one frequency at a time.
+
+    ```ini
+    # Calgary Deep SE RNode Entrypoint
+    [[RNode LoRa Interface]]
+      type = RNodeInterface
+      enabled = yes
+      port =              # e.g. /dev/ttyUSB0 (Linux) or COM3 (Windows)
+      frequency = 915687000
+      bandwidth = 125000
+      spreadingfactor = 8
+      codingrate = 5
+      txpower =           # set your own; not announced by the remote node
+
+    # Spot 0001
+    [[RNode LoRa Interface]]
+      type = RNodeInterface
+      enabled = yes
+      port =
+      frequency = 914200000
+      bandwidth = 500000
+      spreadingfactor = 10
+      codingrate = 5
+      txpower =
+    ```
 
 ## Gateway Setup & LoRa Airtime
 
