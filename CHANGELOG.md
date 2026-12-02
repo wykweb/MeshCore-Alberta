@@ -11,6 +11,9 @@ Newest changes are listed first.
 - Added the **YYC Nomadnet Websites** section with five NomadNet addresses
   (POUTINE NODE, RSS News North America, RSS Warnings Canada and two more).
 - Added **Cyberdelia Game Center** to YYC Nomadnet Websites.
+- Filled out the YYC Reticulum page from the local Reticulum discussion (no names):
+  What is Reticulum?, Getting Started, Nomadnet tips, Apps & Tools, RNode Hardware
+  & Flashing, Radio Settings in YYC, Video Tutorials, Tips & Troubleshooting.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

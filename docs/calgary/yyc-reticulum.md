@@ -1,11 +1,46 @@
 # YYC Reticulum
 
-Reticulum networking resources for the Calgary (YYC) area.
+Reticulum networking resources for the Calgary (YYC) area: what it is, how to get
+started, the apps and hardware people are using locally, and the NomadNet pages
+you can visit.
+
+## What is Reticulum?
+
+Reticulum is a networking stack, not a single radio product. Meshtastic and
+MeshCore are complete solutions for communicating over LoRa. Reticulum is a
+network protocol that does not care which hardware carries it: LoRa radios,
+WiFi, Ethernet, the internet, serial links or packet radio can all be mixed in
+one encrypted mesh.
+
+- **RNode**: a LoRa radio running the open-source RNode firmware. It is how
+  Reticulum talks over LoRa, so two RNodes can exchange messages with no internet.
+- **LXMF**: the messaging layer used by Reticulum apps such as MeshChat, Sideband
+  and NomadNet.
+- **NomadNet**: a Reticulum app for messaging and for hosting and browsing simple
+  "websites" (pages) over the mesh, even over very slow radio links.
+
+!!! note "Reticulum, Meshtastic and MeshCore do not talk to each other"
+
+    Reticulum uses the same kind of LoRa radios but a completely different
+    protocol, so an RNode cannot message a Meshtastic or MeshCore radio directly.
+    Some locals are experimenting with MeshCore-to-Reticulum bridges; these are
+    early-stage and experimental.
+
+## Getting Started
+
+- [Reticulum Network: official site](https://reticulum.network/){ target="_blank" rel="noopener" }
+- [Getting Started (start here)](https://reticulum.network/start.html){ target="_blank" rel="noopener" }
+- [Getting Started Fast: Reticulum manual](https://reticulum.network/manual/gettingstartedfast.html){ target="_blank" rel="noopener" }
+- [Programs Using Reticulum](https://reticulum.network/manual/software.html){ target="_blank" rel="noopener" }
+- [RNode LoRa interface: Reticulum manual](https://markqvist.github.io/Reticulum/manual/interfaces.html#rnode-lora-interface){ target="_blank" rel="noopener" }
+- [Support Reticulum and RNode development](https://unsigned.io/donate.html){ target="_blank" rel="noopener" }
 
 ## YYC Nomadnet Websites
 
 These pages live on the Reticulum network, not the regular web. Open them in a
 NomadNet client (such as NomadNet or Reticulum MeshChat) by entering the address.
+In Reticulum MeshChat, go to **Nomad Network → Open a NomadNet URL**. The
+POUTINE NODE also hosts step-by-step Reticulum setup tutorials.
 
 | # | Name | NomadNet address |
 |---|---|---|
@@ -15,3 +50,123 @@ NomadNet client (such as NomadNet or Reticulum MeshChat) by entering the address
 | 4 | | `20a9b565df2065b9c95dcfb3afb09c77:/page/index.mu` |
 | 5 | | `8fd772fdde481bb2b577b2485a63aba7:/page/index.mu` |
 | 6 | **Cyberdelia Game Center** | `f1c788ea56c457a13620addca83459f5:/page/index.mu` |
+
+!!! tip "Page won't load? (Could not establish link to destination)"
+
+    - Reticulum has no IP addresses. A page can only be reached after your node
+      has heard an **announce** from it, so give it time.
+    - Set your own announce interval to **15 minutes** (many local pages do the
+      same) and wait for a few announces.
+    - To reach pages outside your own network, add at least one **interface
+      connected to a server** (for example a TCP interface). Public servers come
+      and go, so if one is down, try another.
+    - In MeshChat, the **Announces** tab fills up over time. Favourite the pages
+      you like.
+
+## Apps & Tools
+
+- [Reticulum MeshChat](https://github.com/liamcottle/reticulum-meshchat){ target="_blank" rel="noopener" }: messaging
+  app that works with MeshChat, Sideband and NomadNet users.
+- [Sideband](https://github.com/markqvist/Sideband){ target="_blank" rel="noopener" }: LXMF messaging app with a
+  graphical interface (Linux, Android, macOS).
+- [NomadNet](https://github.com/markqvist/NomadNet){ target="_blank" rel="noopener" }: private, resilient
+  messaging and page hosting with no sign-ups, no internet required, and
+  usable over links as slow as 300 bps.
+- [rns-page-node](https://git.quad4.io/RNS-Things/rns-page-node){ target="_blank" rel="noopener" }: a simple way to
+  serve pages and files over Reticulum; a drop-in replacement for NomadNet nodes
+  that mainly serve pages (supports dynamic pages and form data).
+- [RNS-Things](https://git.quad4.io/RNS-Things){ target="_blank" rel="noopener" }: a collection of Reticulum tools.
+- [Retipedia](https://github.com/RFnexus/Retipedia){ target="_blank" rel="noopener" }: Wikipedia served over Reticulum.
+- [Reticulum Telemetry Hub](https://github.com/FreeTAKTeam/Reticulum-Telemetry-Hub){ target="_blank" rel="noopener" }:
+  a service that shares messages and telemetry between Reticulum and LXMF apps
+  (including Sideband), with ATAK integration.
+- [Ratspeak](https://ratspeak.org/index.html){ target="_blank" rel="noopener" } and
+  [Ratdeck](https://github.com/ratspeak/ratdeck){ target="_blank" rel="noopener" }: standalone Reticulum on
+  handhelds such as the LilyGO T-Deck and M5Stack Cardputer.
+
+## RNode Hardware & Flashing
+
+- [RNode Web Flasher](https://liamcottle.github.io/rnode-flasher/){ target="_blank" rel="noopener" }
+  ([source](https://github.com/liamcottle/rnode-flasher){ target="_blank" rel="noopener" }): the easiest way to
+  flash RNode firmware. Runs in a Chrome-based browser on Linux, Mac and Windows.
+  On Firefox, install the
+  [WebSerial for Firefox](https://addons.mozilla.org/en-US/firefox/addon/webserial-for-firefox){ target="_blank" rel="noopener" }
+  extension.
+- **Command line:** with the Reticulum Python package installed, run
+  `rnodeconf --autoinstall` (or `rnodeconf -a`).
+- [RNode Firmware](https://github.com/markqvist/RNode_Firmware){ target="_blank" rel="noopener" } and the
+  [list of supported devices](https://reticulum.network/manual/hardware.html#rnode){ target="_blank" rel="noopener" }
+  ([unsigned.io](https://unsigned.io/rnode_firmware/){ target="_blank" rel="noopener" }).
+- [RNode Recipes: LilyGO LoRa32 v2.1](https://github.com/markqvist/Reticulum/wiki/RNode-Recipes#lilygo-lora32-v21-rnode---simple-case){ target="_blank" rel="noopener" }
+- **Heltec V3 and V4** work as RNodes. `rnodeconf --autoinstall` offers the V4
+  even though older device lists only mention earlier Heltec boards.
+- [microReticulum Firmware](https://github.com/attermann/microReticulum_Firmware){ target="_blank" rel="noopener" }:
+  runs the Reticulum stack on the ESP32 / nRF52 board itself, with no Raspberry
+  Pi needed. This makes solar-powered Reticulum repeaters possible.
+
+## Radio Settings in YYC
+
+There is **no agreed YYC standard yet**. All RNodes must use the same settings to
+hear each other, so check with the local group before you pick. Settings
+currently in use around Calgary:
+
+| Setting | In use locally |
+|---|---|
+| Frequency | 915.6875 MHz (also seen: 915.000 MHz) |
+| Bandwidth | 125 kHz |
+| Spreading factor | 8 |
+| Coding rate | 5 |
+
+!!! example "Example: RNode over WiFi in `~/.reticulum/config`"
+
+    An RNode with WiFi enabled can be reached over your network instead of USB.
+    Replace the IP with the address your router gave the RNode.
+
+    ```ini
+    [[Local LAN]]
+      type = AutoInterface
+      interface_enabled = True
+
+    [[Heltec V3]]
+      type = RNodeInterface
+      interface_enabled = True
+      port = tcp://192.168.1.157
+      frequency = 915687500
+      bandwidth = 125000
+      txpower = 7
+      spreadingfactor = 8
+      codingrate = 5
+    ```
+
+    Check it with `rnstatus`. Both interfaces should show **Status: Up**.
+
+## Video Tutorials
+
+- [The Internet, Reinvented.](https://www.youtube.com/watch?v=XTnYVh7K6xQ){ target="_blank" rel="noopener" }: Data Slayer
+- [Reticulum Network: How it Works and Why it's SO GOOD](https://youtu.be/q8ltLt5SK6A){ target="_blank" rel="noopener" }: Linux in a Bit
+- [How to get started with Reticulum and RNode](https://youtu.be/aBt56UpaQ0E){ target="_blank" rel="noopener" }: Andy Kirby
+- [Getting started with RNodes](https://youtu.be/Qcq2mqZvmE8){ target="_blank" rel="noopener" }: rfnx
+- [Reticulum Network Stack (playlist)](https://youtube.com/playlist?list=PLLJCVvgWkWBB8NxT3NNTSSeaHisXRZXtr){ target="_blank" rel="noopener" }: Liam Cottle
+- [How to Create and Host a Simple Homepage on Reticulum NomadNet](https://youtu.be/8kuKqhP85qk){ target="_blank" rel="noopener" }: Simon Phillips
+- [Install Reticulum MeshChat on Raspberry Pi 4 Headless](https://youtu.be/Hzq_imh79DM){ target="_blank" rel="noopener" }: Simon Phillips
+- [Build a Small Reticulum MeshChat Node with Raspberry Pi Zero 2W and RAK4631](https://youtu.be/T1itQcdf5cc){ target="_blank" rel="noopener" }: Simon Phillips
+- [RNS Live Reticulum Node Map (short)](https://youtube.com/shorts/FcW732Hxz5c){ target="_blank" rel="noopener" }: Simon Phillips
+- [Reticulum Standalone: T-Deck & Cardputer Adv (LoRa)](https://youtu.be/F6I6fkMPxgI){ target="_blank" rel="noopener" }: Ratspeak
+
+## Tips & Troubleshooting
+
+- **MeshChat on Raspberry Pi:** if messages or announces misbehave, check
+  `sudo systemctl status reticulum-meshchat.service`. An error like
+  `TypeError: Object of type datetime is not JSON serializable` is a known bug;
+  see MeshChat issues
+  [#141](https://github.com/liamcottle/reticulum-meshchat/issues/141){ target="_blank" rel="noopener" },
+  [#144](https://github.com/liamcottle/reticulum-meshchat/issues/144){ target="_blank" rel="noopener" } and
+  [#146](https://github.com/liamcottle/reticulum-meshchat/issues/146){ target="_blank" rel="noopener" }
+  (the last one describes a fix).
+- **Run everything as the same user.** If `rnsd` runs as root and MeshChat runs
+  as your user, announces may arrive but messages fail to send. Run both under
+  the same user.
+- **Can't find a node?** Use `rnpath -r <destination hash>` to request a path.
+  Remember that nodes find each other through announces, not IP addresses.
+- **Mixed apps:** MeshChat, Sideband and NomadNet can all message each other
+  because they all use LXMF.
