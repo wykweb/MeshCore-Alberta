@@ -396,3 +396,18 @@ introduction, and [all posts](https://codemonkeybr.github.io/posts/){ target="_b
   Remember that nodes find each other through announces, not IP addresses.
 - **Mixed apps:** MeshChat, Sideband and NomadNet can all message each other
   because they all use LXMF.
+- **Check your interface modes with a second radio.** A local test: a uConsole
+  with a Heltec RNode on USB as its **only** interface kept picking up announces
+  relayed over the air from another node's LoRa interface (on a Raspberry Pi
+  that also had a TCP connection). Without `mode = internal` on your LoRa
+  interface and `mode = boundary` on your TCP interface, announces for contacts
+  and pages arriving over TCP get passed on to your LoRa radio. It doesn't flood
+  like it does over WiFi, but it keeps repeating. A spare LoRa-only test node is
+  an easy way to see what your gateway is really sending over the air. See
+  [Protect LoRa airtime with interface modes](#protect-lora-airtime-with-interface-modes).
+- **LXMF propagation node growing past its size limit?** A local operator found
+  that on an older version (0.9.6) the storage limit was not enforced: a node set
+  to 250 MB had grown to 650 MB. Keep your software up to date. Because of
+  dependencies, updating means upgrading the whole stack together, for example:
+  `pip install --upgrade rns lxmf nomadnet` (add `--break-system-packages` on a
+  Raspberry Pi or recent Debian), then restart `rnsd` and your other services.

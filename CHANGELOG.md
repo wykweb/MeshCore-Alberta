@@ -34,6 +34,8 @@ Newest changes are listed first.
   servers via the BackboneInterface, not I2P.
 - Video Tutorials: added a recommended video, "I am DONE with Reticulum" (The Tech
   Prepper), with his NomadNet page address.
+- Tips & Troubleshooting: added checking interface modes with a LoRa-only test
+  node, and the LXMF propagation size-limit bug in 0.9.6 (update the whole stack).
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
