@@ -54,6 +54,8 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [CartoLite · MeshCore Canada LIVE](https://carto.canadaverse.org/){ target="_blank" rel="noopener" } ([CartoLite · MeshCore Canada LIVE Terminal](https://carto.canadaverse.org/terminal/){ target="_blank" rel="noopener" })
 - [YYC Krabs Lagoon - MeshCore YYC network snapshot](https://krabsyyc.meshmonitoring.com){ target="_blank" rel="noopener" }
 - [YYC MeshCore Bearspaw Den](https://bearspaw.meshmonitoring.com/){ target="_blank" rel="noopener" }
+- [Beacon MeshCore YYC LIVE Map](https://live.meshcore.ca/?iata=YYC&tab=Map){ target="_blank" rel="noopener" }
+- [Beacon MeshCore Canada LIVE Map](https://live.meshcore.ca/?tab=Map){ target="_blank" rel="noopener" }
 
 ## YYC Meshtastic
 

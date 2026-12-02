@@ -19,6 +19,8 @@ Newest changes are listed first.
   Custom Mesh Firmware & Custom Mesh Dashboards; Canada Mesh also in Canadaverse.
 - YYC Meshtastic: added **MeshSense YYC** (https://meshsense.meshmonitoring.com/)
   next to MeshSense Global Map; both links kept.
+- YYC MeshCore: added **Beacon MeshCore YYC LIVE Map** and **Beacon MeshCore Canada
+  LIVE Map** (live.meshcore.ca).
 
 ## 2026-11-30
 
@@ -279,6 +281,8 @@ All links open in a new browser tab.
 - CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
+- Beacon MeshCore YYC LIVE Map: https://live.meshcore.ca/?iata=YYC&tab=Map
+- Beacon MeshCore Canada LIVE Map: https://live.meshcore.ca/?tab=Map
 
 ### YYC Meshtastic
 
