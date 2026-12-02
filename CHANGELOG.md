@@ -6,6 +6,11 @@ Newest changes are listed first.
 ## 2026-12-01
 
 ### New banners
+- Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
+  after the MeshMapper banner, linking to https://yycmesh.meshmonitoring.com/map
+  and showing the Custom LongModTurbo settings as chips: Use Preset OFF,
+  Bandwidth 500, Spread Factor 11, Coding Rate 8, Frequency 902.6875 MHz,
+  Channel Custom, Key AQ==. Stylesheet `v=19`, script `v=17`.
 - Added three live map banners on every page, after the LIVE Carto Map banner,
   in the same style: **LIVE Corescope Map** (green, animated radar sweep,
   https://corescopeyyc.meshmonitoring.com/#/live), **LIVE BEACON Map** (amber,
