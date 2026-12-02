@@ -737,6 +737,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Radio Settings in YYC">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#calgary-rnodes-on-rmapworld" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Calgary RNodes on rmap.world
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3233,6 +3250,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Radio Settings in YYC">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#calgary-rnodes-on-rmapworld" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Calgary RNodes on rmap.world
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3547,45 +3581,56 @@ currently in use around Calgary:</p>
 <table>
 <thead>
 <tr>
-<th>Setting</th>
-<th>Option A</th>
-<th>Option B</th>
-<th>Config value</th>
+<th>Profile</th>
+<th>Frequency</th>
+<th>Bandwidth</th>
+<th>SF</th>
+<th>CR</th>
+<th>Config <code>frequency</code></th>
+<th>Seen on</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Frequency</td>
+<td><strong>A</strong></td>
 <td>915.6875 MHz</td>
+<td>125 kHz</td>
+<td>8</td>
+<td>5</td>
+<td><code>915687500</code></td>
+<td>Local group</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
 <td>915.687 MHz</td>
-<td><code>915687500</code> (A) or <code>915687000</code> (B)</td>
-</tr>
-<tr>
-<td>Bandwidth</td>
 <td>125 kHz</td>
-<td>125 kHz</td>
-<td><code>125000</code></td>
+<td>8</td>
+<td>5</td>
+<td><code>915687000</code></td>
+<td>Deep SE node (rmap)</td>
 </tr>
 <tr>
-<td>Spreading factor</td>
-<td>8</td>
-<td>8</td>
-<td><code>8</code></td>
-</tr>
-<tr>
-<td>Coding rate</td>
+<td><strong>C</strong></td>
+<td>914.200 MHz</td>
+<td>500 kHz</td>
+<td>10</td>
 <td>5</td>
-<td>5</td>
-<td><code>5</code></td>
+<td><code>914200000</code></td>
+<td>Spot 0001 (rmap)</td>
 </tr>
 </tbody>
 </table>
+<p>Config values for bandwidth are <code>125000</code> (A and B) or <code>500000</code> (C). A coding rate
+of 5 means 4/5.</p>
 <div class="admonition warning">
 <p class="admonition-title">Frequency not decided yet</p>
-<p>Both frequencies above are being discussed locally, and the group hasn't
-settled on one yet. They're only 500 Hz apart, but RNodes must use <strong>exactly</strong>
-the same frequency to hear each other, so confirm with the local group before
-you set yours. (915.000 MHz has also been seen in use.)</p>
+<p>The local group hasn't settled on one set of settings yet. RNodes must use
+<strong>exactly</strong> the same frequency, bandwidth, spreading factor and coding rate
+to hear each other, so a node on profile C cannot hear nodes on A or B.</p>
+<p>rmap.world rounds frequencies to the nearest kHz, so profiles A and B may
+actually be the same setting (915.6875 MHz shows as 915.687 MHz on the map).
+Confirm the exact value with the node's operator before you set yours.
+(915.000 MHz has also been seen in use.)</p>
 </div>
 <div class="admonition example">
 <p class="admonition-title">Example: RNode over WiFi in <code>~/.reticulum/config</code></p>
@@ -3614,6 +3659,89 @@ transport gateway connected to public networks, add <code>mode = internal</code>
 interfaces above to protect your LoRa airtime. See
 <a href="#gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime</a>.</p>
 </div>
+<h3 id="calgary-rnodes-on-rmapworld">Calgary RNodes on rmap.world<a class="headerlink" href="#calgary-rnodes-on-rmapworld" title="Permanent link">&para;</a></h3>
+<p>These Calgary RNode LoRa nodes are currently visible on
+<a href="https://rmap.world" rel="noopener" target="_blank">rmap.world</a>. To reach one directly over LoRa, your
+RNode must match its radio settings exactly.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Calgary Deep SE RNode Entrypoint</th>
+<th>Spot 0001</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Area</td>
+<td>Deep SE Calgary</td>
+<td>West Calgary</td>
+</tr>
+<tr>
+<td>Frequency</td>
+<td>915.687 MHz</td>
+<td>914.200 MHz</td>
+</tr>
+<tr>
+<td>Bandwidth</td>
+<td>125 kHz</td>
+<td>500 kHz</td>
+</tr>
+<tr>
+<td>Spreading factor</td>
+<td>SF8</td>
+<td>SF10</td>
+</tr>
+<tr>
+<td>Coding rate</td>
+<td>4/5</td>
+<td>4/5</td>
+</tr>
+<tr>
+<td>Transport</td>
+<td>Enabled</td>
+<td>Enabled</td>
+</tr>
+<tr>
+<td>Hash</td>
+<td><code>09eb18c7cf58c75569dc3d87b04ca5ce</code></td>
+<td><code>b2c8c87c95c172f23f9e5c8b48b57682</code></td>
+</tr>
+<tr>
+<td>Transport ID</td>
+<td><code>1926cbaf4dd853f58303d09682912f9c</code></td>
+<td><code>f748cb7b4fc8506cab5859fd7c7c9a5e</code></td>
+</tr>
+</tbody>
+</table>
+<details class="example">
+<summary>rmap.world config for these nodes</summary>
+<p>Paste under <code>[interfaces]</code> in <code>~/.reticulum/config</code>, fill in your serial
+port and TX power, then restart Reticulum. Use only the block for the node
+you want to reach. One RNode can only be on one frequency at a time.</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Calgary Deep SE RNode Entrypoint</span>
+<span class="k">[[RNode LoRa Interface]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
+<span class="w">  </span><span class="na">enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span><span class="w">              </span><span class="c1"># e.g. /dev/ttyUSB0 (Linux) or COM3 (Windows)</span>
+<span class="w">  </span><span class="na">frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">915687000</span>
+<span class="w">  </span><span class="na">bandwidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">125000</span>
+<span class="w">  </span><span class="na">spreadingfactor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">8</span>
+<span class="w">  </span><span class="na">codingrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
+<span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span><span class="w">           </span><span class="c1"># set your own; not announced by the remote node</span>
+
+<span class="c1"># Spot 0001</span>
+<span class="k">[[RNode LoRa Interface]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
+<span class="w">  </span><span class="na">enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span>
+<span class="w">  </span><span class="na">frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">914200000</span>
+<span class="w">  </span><span class="na">bandwidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">500000</span>
+<span class="w">  </span><span class="na">spreadingfactor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span>
+<span class="w">  </span><span class="na">codingrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
+<span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span>
+</code></pre></div>
+</details>
 <h2 id="gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime<a class="headerlink" href="#gateway-setup-lora-airtime" title="Permanent link">&para;</a></h2>
 <p>Key takeaways from codemonkeybr's home Reticulum series
 (<a href="https://codemonkeybr.github.io/posts/reticulum-gateway-fundamentals/" rel="noopener" target="_blank">1</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-lora-gateway/" rel="noopener" target="_blank">2</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-interface-modes/" rel="noopener" target="_blank">3</a>). Read the posts for the full
