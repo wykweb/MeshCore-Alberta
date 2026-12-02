@@ -36,6 +36,9 @@ Newest changes are listed first.
   Prepper), with his NomadNet page address.
 - Tips & Troubleshooting: added checking interface modes with a LoRa-only test
   node, and the LXMF propagation size-limit bug in 0.9.6 (update the whole stack).
+- Added "What still works with internal and boundary" (LoRa users can still reach
+  internal NomadNet pages and the TCP uplink), and a note that two Calgary LoRa
+  gateways are visible on rmap.world.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

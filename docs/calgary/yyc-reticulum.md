@@ -267,6 +267,14 @@ network's announce chatter stops at the boundary instead of flooding your radio.
   target_port = 4242
 ```
 
+!!! success "What still works with internal and boundary"
+
+    Confirmed on a local Calgary gateway: with this setup, anything that reaches
+    the gateway over LoRa can still open the gateway's internal NomadNet pages,
+    and can still use the gateway's TCP interface to reach other servers on the
+    wider network. Modes only stop the public network's announce chatter from
+    flooding your radio. They don't cut LoRa users off from the internet side.
+
 !!! warning "Easy mistakes with modes"
 
     - `boundary` goes on the **internet uplink**, not on the LoRa radio, even
@@ -290,6 +298,9 @@ sign-up; nodes are found automatically from their announces.
    `[interfaces]`.
 4. Save the file and restart Reticulum. Your node appears on the map
    automatically.
+
+You can already see **two Calgary Reticulum LoRa gateways** on
+[rmap.world](https://rmap.world){ target="_blank" rel="noopener" }. Zoom in on Calgary to find them.
 
 !!! warning
 
