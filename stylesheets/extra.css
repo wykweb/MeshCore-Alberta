@@ -1491,3 +1491,66 @@
   font-size: 2.2rem;
   filter: drop-shadow(0 0 0.5rem rgb(255 92 205 / 70%));
 }
+
+/* YYC Meshtastic LIVE Map banner (YYCmesh.com) with radio-setting chips */
+.md-typeset a.carto-banner.map-banner--yycmesh {
+  border-color: rgb(20 220 190 / 60%);
+  background:
+    radial-gradient(circle at 12% 50%, rgb(20 220 190 / 22%), transparent 55%),
+    repeating-linear-gradient(0deg, rgb(20 220 190 / 5%) 0 1px, transparent 1px 22px),
+    repeating-linear-gradient(90deg, rgb(20 220 190 / 5%) 0 1px, transparent 1px 22px),
+    linear-gradient(135deg, #031615, #07302c 60%, #031615);
+  box-shadow: 0 0 1.1rem rgb(20 220 190 / 28%), inset 0 0 1.5rem rgb(20 220 190 / 8%);
+}
+.md-typeset a.carto-banner.map-banner--yycmesh:hover,
+.md-typeset a.carto-banner.map-banner--yycmesh:focus {
+  box-shadow: 0 0 1.8rem rgb(20 220 190 / 50%), inset 0 0 1.5rem rgb(20 220 190 / 12%);
+}
+.md-typeset .map-banner--yycmesh .carto-banner__title { text-shadow: 0 0 0.6rem rgb(20 220 190 / 60%); }
+.md-typeset .map-banner--yycmesh .carto-banner__sub { color: #9ff5e6; }
+.md-typeset .map-banner--yycmesh .carto-banner__cta { background: #14dcbe; color: #02201c; box-shadow: 0 0 0.8rem rgb(20 220 190 / 60%); }
+
+.md-typeset .map-banner__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-top: 0.25rem;
+}
+.md-typeset .map-banner__chips span {
+  padding: 0.12rem 0.5rem;
+  border: 1px solid rgb(20 220 190 / 55%);
+  border-radius: 1rem;
+  background: rgb(20 220 190 / 12%);
+  color: #d6fff7;
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.62rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .map-banner__chips { justify-content: center; }
+}
+
+.md-typeset .meshmap { width: 100%; height: 100%; filter: drop-shadow(0 0 0.4rem rgb(20 220 190 / 50%)); }
+.md-typeset .meshmap__land { fill: rgb(20 220 190 / 14%); stroke: #7ff5e0; stroke-width: 1.6; stroke-linejoin: round; }
+.md-typeset .meshmap__fold { fill: none; stroke: rgb(127 245 224 / 50%); stroke-width: 1.2; }
+.md-typeset .meshmap__link {
+  fill: none;
+  stroke: #39ff14;
+  stroke-width: 1.5;
+  stroke-dasharray: 3 3;
+  stroke-linejoin: round;
+  animation: carto-dash 1.6s linear infinite;
+}
+.md-typeset .meshmap__node { fill: #39ff14; animation: meshmap-pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.md-typeset .meshmap__node--2 { animation-delay: 0.5s; }
+.md-typeset .meshmap__node--3 { animation-delay: 1s; }
+.md-typeset .meshmap__node--4 { animation-delay: 1.5s; }
+@keyframes meshmap-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.6; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .meshmap__link,
+  .md-typeset .meshmap__node { animation: none; }
+}

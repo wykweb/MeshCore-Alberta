@@ -2,7 +2,7 @@
 //  00. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den), first.
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
-//      LIVE Corescope, LIVE BEACON and YYC.MeshMapper.net map banners.
+//      LIVE Corescope, LIVE BEACON, YYC.MeshMapper.net and YYC Meshtastic LIVE Map banners.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
 //  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
@@ -269,7 +269,7 @@
       '<span class="carto-banner__map" aria-hidden="true">' + o.icon + "</span>" +
       '<span class="carto-banner__text">' + o.badge +
       '<span class="carto-banner__title">' + o.title + "</span>" +
-      '<span class="carto-banner__sub">' + o.sub + "</span>" +
+      '<span class="carto-banner__sub">' + o.sub + "</span>" + (o.extra || "") +
       "</span>" +
       '<span class="carto-banner__cta">' + o.cta + "</span>";
     return a;
@@ -337,6 +337,33 @@
     });
   }
 
+  function yycMeshMapBanner() {
+    var chips = [
+      "Use Preset: OFF", "Bandwidth: 500", "Spread Factor: 11", "Coding Rate: 8",
+      "Frequency: 902.6875 MHz", "Channel: Custom", "Key: AQ=="
+    ];
+    return mapBanner({
+      theme: "map-banner--yycmesh",
+      href: "https://yycmesh.meshmonitoring.com/map",
+      badge: LIVE_BADGE,
+      title: "YYC Meshtastic LIVE Map",
+      sub: "YYCmesh.com: Custom LongModTurbo settings (Meshtastic App → Settings → LoRa)",
+      extra: '<span class="map-banner__chips">' +
+        chips.map(function (c) { return "<span>" + c + "</span>"; }).join("") + "</span>",
+      cta: "Open map →",
+      icon:
+        '<svg class="meshmap" viewBox="0 0 64 64">' +
+        '<path class="meshmap__land" d="M6 14l16-6 20 6 16-6v42l-16 6-20-6-16 6z"/>' +
+        '<path class="meshmap__fold" d="M22 8v42M42 14v42"/>' +
+        '<path class="meshmap__link" d="M14 40L28 24L46 30L36 46L14 40M28 24L36 46"/>' +
+        '<circle class="meshmap__node meshmap__node--1" cx="14" cy="40" r="3"/>' +
+        '<circle class="meshmap__node meshmap__node--2" cx="28" cy="24" r="3"/>' +
+        '<circle class="meshmap__node meshmap__node--3" cx="46" cy="30" r="3"/>' +
+        '<circle class="meshmap__node meshmap__node--4" cx="36" cy="46" r="3"/>' +
+        "</svg>"
+    });
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -363,8 +390,10 @@
     corescope.insertAdjacentElement("afterend", beacon);
     var meshMapper = meshMapperBanner();
     beacon.insertAdjacentElement("afterend", meshMapper);
+    var yycMeshMap = yycMeshMapBanner();
+    meshMapper.insertAdjacentElement("afterend", yycMeshMap);
     var krabs = krabsBanner();
-    meshMapper.insertAdjacentElement("afterend", krabs);
+    yycMeshMap.insertAdjacentElement("afterend", krabs);
     var calgaryMesh = calgaryMeshBanner(home);
     krabs.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = canadaMeshBanner(home);
