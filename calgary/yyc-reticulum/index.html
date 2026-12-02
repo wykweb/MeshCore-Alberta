@@ -3688,6 +3688,14 @@ network's announce chatter stops at the boundary instead of flooding your radio.
 <span class="w">  </span><span class="na">target_host</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">rmap.world</span>
 <span class="w">  </span><span class="na">target_port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">4242</span>
 </code></pre></div>
+<div class="admonition success">
+<p class="admonition-title">What still works with internal and boundary</p>
+<p>Confirmed on a local Calgary gateway: with this setup, anything that reaches
+the gateway over LoRa can still open the gateway's internal NomadNet pages,
+and can still use the gateway's TCP interface to reach other servers on the
+wider network. Modes only stop the public network's announce chatter from
+flooding your radio. They don't cut LoRa users off from the internet side.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Easy mistakes with modes</p>
 <ul>
@@ -3713,6 +3721,8 @@ sign-up; nodes are found automatically from their announces.</p>
 <li>Save the file and restart Reticulum. Your node appears on the map
    automatically.</li>
 </ol>
+<p>You can already see <strong>two Calgary Reticulum LoRa gateways</strong> on
+<a href="https://rmap.world" rel="noopener" target="_blank">rmap.world</a>. Zoom in on Calgary to find them.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Keep your announce rate reasonable: flooding can get a node blacklisted.
