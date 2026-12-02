@@ -52,6 +52,11 @@ Newest changes are listed first.
   a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
+- Added a **Join Meshtastic Canadaverse** banner (after Canada Mesh Lagoon) with the
+  Canadaverse artwork and MQTT settings: key AQ== (default public key), LongFast, region US, root
+  topic msh/CA/{province} (case sensitive), server mqtt.mt.gt, username meshdev,
+  password large4cats; links to https://wiki.mt.gt/. Image
+  `docs/assets/canadaverse-meshtastic.webp`. Stylesheet `v=20`, script `v=19`.
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
   after the MeshMapper banner, linking to https://yycmesh.meshmonitoring.com/map
   and showing the Custom LongModTurbo settings as chips: Use Preset OFF,

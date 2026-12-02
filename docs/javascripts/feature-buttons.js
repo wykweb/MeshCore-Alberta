@@ -4,7 +4,8 @@
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
 //      LIVE Corescope, LIVE BEACON, YYC.MeshMapper.net and YYC Meshtastic LIVE Map banners.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
-//  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners.
+//  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners,
+//      then the Join Meshtastic Canadaverse (MQTT settings) banner.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -364,6 +365,42 @@
     });
   }
 
+  // Joining Meshtastic Canadaverse: artwork + MQTT settings.
+  function canadaverseMqttBanner(home) {
+    var chips = [
+      ["Key", "AQ== (default public key)"],
+      ["Channel", "LongFast"],
+      ["Region", "US"],
+      ["MQTT root topic", "msh/CA/AB"],
+      ["MQTT server", "mqtt.mt.gt"],
+      ["Username", "meshdev"],
+      ["Password", "large4cats"]
+    ];
+    var a = document.createElement("a");
+    a.className = "cv-banner";
+    a.href = "https://wiki.mt.gt/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="cv-banner__aurora" aria-hidden="true"></span>' +
+      '<span class="cv-banner__art">' +
+      '<img src="' + home + 'assets/canadaverse-meshtastic.webp" alt="" width="180" height="180">' +
+      "</span>" +
+      '<span class="cv-banner__text">' +
+      '<span class="cv-banner__title">🍁 Join Meshtastic Canadaverse</span>' +
+      '<span class="cv-banner__sub">MQTT settings to put your Meshtastic node on the Canadaverse map</span>' +
+      '<span class="cv-banner__chips">' +
+      chips.map(function (c) {
+        return "<span><b>" + c[0] + ":</b> " + c[1] + "</span>";
+      }).join("") +
+      "</span>" +
+      '<span class="cv-banner__note">Root topic: use <code>msh/CA/</code> + your province code ' +
+      "(e.g. <code>msh/CA/AB</code>, <code>msh/CA/BC</code>, <code>msh/CA/ON</code>). Case sensitive.</span>" +
+      "</span>" +
+      '<span class="cv-banner__cta">Join guide →</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -398,13 +435,15 @@
     krabs.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = canadaMeshBanner(home);
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
+    var canadaverseMqtt = canadaverseMqttBanner(home);
+    canadaMesh.insertAdjacentElement("afterend", canadaverseMqtt);
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      canadaMesh.insertAdjacentElement("afterend", feature);
+      canadaverseMqtt.insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();

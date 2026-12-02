@@ -1554,3 +1554,110 @@
   .md-typeset .meshmap__link,
   .md-typeset .meshmap__node { animation: none; }
 }
+
+/* Join Meshtastic Canadaverse banner (MQTT settings) */
+.md-typeset a.cv-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.2rem 0.9rem 0.9rem;
+  overflow: hidden;
+  border: 1px solid rgb(230 57 70 / 60%);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(ellipse 60% 80% at 15% 0%, rgb(57 255 20 / 18%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 90% 10%, rgb(168 85 247 / 22%), transparent 70%),
+    linear-gradient(160deg, #0a1a2e, #0f2a3d 55%, #0b3a3a);
+  box-shadow: 0 0 1.2rem rgb(230 57 70 / 28%), inset 0 0 1.5rem rgb(57 255 20 / 8%);
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+.md-typeset a.cv-banner:hover,
+.md-typeset a.cv-banner:focus {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 0 2rem rgb(230 57 70 / 50%), inset 0 0 1.5rem rgb(57 255 20 / 12%);
+}
+.md-typeset .cv-banner__aurora {
+  position: absolute;
+  inset: -30% -10% 55% -10%;
+  background:
+    radial-gradient(ellipse 25% 60% at 30% 60%, rgb(57 255 20 / 30%), transparent 70%),
+    radial-gradient(ellipse 25% 60% at 70% 55%, rgb(168 85 247 / 28%), transparent 70%);
+  filter: blur(10px);
+  mix-blend-mode: screen;
+  animation: bearspaw-aurora 11s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+.md-typeset .cv-banner__art {
+  position: relative;
+  flex: 0 0 auto;
+  width: 8.5rem;
+  z-index: 1;
+}
+.md-typeset .cv-banner__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.7rem;
+  border: 1px solid rgb(255 255 255 / 25%);
+  box-shadow: 0 0.4rem 0.8rem rgb(0 0 0 / 50%), 0 0 0.7rem rgb(57 255 20 / 30%);
+}
+.md-typeset .cv-banner__text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1 1 auto;
+  z-index: 1;
+}
+.md-typeset .cv-banner__title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-shadow: 0 0 0.6rem rgb(230 57 70 / 55%);
+}
+.md-typeset .cv-banner__sub { font-size: 0.8rem; font-weight: 600; color: #b8ffd9; }
+.md-typeset .cv-banner__chips { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.md-typeset .cv-banner__chips span {
+  padding: 0.12rem 0.5rem;
+  border: 1px solid rgb(255 255 255 / 30%);
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 8%);
+  color: #f1fff7;
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.62rem;
+  white-space: nowrap;
+}
+.md-typeset .cv-banner__chips b { color: #ff8a92; font-weight: 700; }
+.md-typeset .cv-banner__note { font-size: 0.66rem; color: #d6e6ff; }
+.md-typeset .cv-banner__note code {
+  padding: 0 0.25em;
+  background: rgb(255 255 255 / 12%);
+  color: #fff;
+  font-size: 0.95em;
+}
+.md-typeset .cv-banner__cta {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  background: #e63946;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  box-shadow: 0 0 0.9rem rgb(230 57 70 / 60%);
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.cv-banner { flex-direction: column; text-align: center; }
+  .md-typeset .cv-banner__text { align-items: center; }
+  .md-typeset .cv-banner__chips { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .cv-banner__aurora { animation: none; }
+}
