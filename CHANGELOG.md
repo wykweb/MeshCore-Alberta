@@ -14,6 +14,11 @@ Newest changes are listed first.
 - Filled out the YYC Reticulum page from the local Reticulum discussion (no names):
   What is Reticulum?, Getting Started, Nomadnet tips, Apps & Tools, RNode Hardware
   & Flashing, Radio Settings in YYC, Video Tutorials, Tips & Troubleshooting.
+- Added a **Tutorials** section: Community Tutorials (Lisa Zhao's "Building a
+  Reticulum Mesh Network" series, Part 2 link and the POUTINE NODE copy), with
+  Video Tutorials moved under it.
+- Added the Maker Faire 2026 Reticulum and MeshCore presentation recap to
+  Community Tutorials.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

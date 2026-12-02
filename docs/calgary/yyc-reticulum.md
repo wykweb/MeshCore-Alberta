@@ -140,7 +140,34 @@ currently in use around Calgary:
 
     Check it with `rnstatus`. Both interfaces should show **Status: Up**.
 
-## Video Tutorials
+## Tutorials
+
+### Community Tutorials
+
+**Building a Reticulum Mesh Network** (Parts 1 to 3) by Lisa Zhao, a Calgary
+Reticulum user. A free, step-by-step series based on the official Reticulum
+manual and her own local setup:
+
+- **Part 1 and Part 3:** setting up Reticulum and an RNode, and running MeshChat
+  on a Raspberry Pi.
+- **Part 2:** [Building a Reticulum Mesh Network, Part 2](https://lisazhao.com/blog/building-a-reticulum-mesh-network-%E2%80%94-part-2){ target="_blank" rel="noopener" },
+  including setting up a MeshCore-to-Reticulum bridge.
+
+The full series is also hosted on the **POUTINE NODE** NomadNet page
+(`85cb90a94a65e85052e951be2a77ed09:/page/index.mu`), so you can read it over
+Reticulum itself.
+
+!!! note
+
+    The blog links may move. If one doesn't open, use the POUTINE NODE copy.
+
+**Maker Faire 2026: Reticulum and MeshCore presentation recap** by Lisa Zhao:
+[read the recap](https://lisazhao.com/projects/maker-faire-2026---reticulum-and-mesh-core-presentation-recap){ target="_blank" rel="noopener" }.
+It covers why internet infrastructure is fragile, MeshCore across Alberta and BC,
+running Reticulum over MeshCore for web pages and file transfers, and the
+POUTINE NODE.
+
+### Video Tutorials
 
 - [The Internet, Reinvented.](https://www.youtube.com/watch?v=XTnYVh7K6xQ){ target="_blank" rel="noopener" }: Data Slayer
 - [Reticulum Network: How it Works and Why it's SO GOOD](https://youtu.be/q8ltLt5SK6A){ target="_blank" rel="noopener" }: Linux in a Bit

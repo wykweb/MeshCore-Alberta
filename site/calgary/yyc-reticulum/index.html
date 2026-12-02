@@ -674,10 +674,87 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-is-reticulum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is Reticulum?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Started
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#yyc-nomadnet-websites" class="md-nav__link">
     <span class="md-ellipsis">
       
         YYC Nomadnet Websites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#apps-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Apps &amp; Tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rnode-hardware-flashing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RNode Hardware &amp; Flashing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#radio-settings-in-yyc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Radio Settings in YYC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#video-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Video Tutorials
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips &amp; Troubleshooting
       
     </span>
   </a>
@@ -2971,10 +3048,87 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#what-is-reticulum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is Reticulum?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Getting Started
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#yyc-nomadnet-websites" class="md-nav__link">
     <span class="md-ellipsis">
       
         YYC Nomadnet Websites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#apps-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Apps &amp; Tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rnode-hardware-flashing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RNode Hardware &amp; Flashing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#radio-settings-in-yyc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Radio Settings in YYC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#video-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Video Tutorials
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tips-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tips &amp; Troubleshooting
       
     </span>
   </a>
@@ -3002,10 +3156,44 @@
 
 
 <h1 id="yyc-reticulum">YYC Reticulum<a class="headerlink" href="#yyc-reticulum" title="Permanent link">&para;</a></h1>
-<p>Reticulum networking resources for the Calgary (YYC) area.</p>
+<p>Reticulum networking resources for the Calgary (YYC) area: what it is, how to get
+started, the apps and hardware people are using locally, and the NomadNet pages
+you can visit.</p>
+<h2 id="what-is-reticulum">What is Reticulum?<a class="headerlink" href="#what-is-reticulum" title="Permanent link">&para;</a></h2>
+<p>Reticulum is a networking stack, not a single radio product. Meshtastic and
+MeshCore are complete solutions for communicating over LoRa. Reticulum is a
+network protocol that does not care which hardware carries it: LoRa radios,
+WiFi, Ethernet, the internet, serial links or packet radio can all be mixed in
+one encrypted mesh.</p>
+<ul>
+<li><strong>RNode</strong>: a LoRa radio running the open-source RNode firmware. It is how
+  Reticulum talks over LoRa, so two RNodes can exchange messages with no internet.</li>
+<li><strong>LXMF</strong>: the messaging layer used by Reticulum apps such as MeshChat, Sideband
+  and NomadNet.</li>
+<li><strong>NomadNet</strong>: a Reticulum app for messaging and for hosting and browsing simple
+  "websites" (pages) over the mesh, even over very slow radio links.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Reticulum, Meshtastic and MeshCore do not talk to each other</p>
+<p>Reticulum uses the same kind of LoRa radios but a completely different
+protocol, so an RNode cannot message a Meshtastic or MeshCore radio directly.
+Some locals are experimenting with MeshCore-to-Reticulum bridges; these are
+early-stage and experimental.</p>
+</div>
+<h2 id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://reticulum.network/" rel="noopener" target="_blank">Reticulum Network: official site</a></li>
+<li><a href="https://reticulum.network/start.html" rel="noopener" target="_blank">Getting Started (start here)</a></li>
+<li><a href="https://reticulum.network/manual/gettingstartedfast.html" rel="noopener" target="_blank">Getting Started Fast: Reticulum manual</a></li>
+<li><a href="https://reticulum.network/manual/software.html" rel="noopener" target="_blank">Programs Using Reticulum</a></li>
+<li><a href="https://markqvist.github.io/Reticulum/manual/interfaces.html#rnode-lora-interface" rel="noopener" target="_blank">RNode LoRa interface: Reticulum manual</a></li>
+<li><a href="https://unsigned.io/donate.html" rel="noopener" target="_blank">Support Reticulum and RNode development</a></li>
+</ul>
 <h2 id="yyc-nomadnet-websites">YYC Nomadnet Websites<a class="headerlink" href="#yyc-nomadnet-websites" title="Permanent link">&para;</a></h2>
 <p>These pages live on the Reticulum network, not the regular web. Open them in a
-NomadNet client (such as NomadNet or Reticulum MeshChat) by entering the address.</p>
+NomadNet client (such as NomadNet or Reticulum MeshChat) by entering the address.
+In Reticulum MeshChat, go to <strong>Nomad Network → Open a NomadNet URL</strong>. The
+POUTINE NODE also hosts step-by-step Reticulum setup tutorials.</p>
 <table>
 <thead>
 <tr>
@@ -3047,6 +3235,142 @@ NomadNet client (such as NomadNet or Reticulum MeshChat) by entering the address
 </tr>
 </tbody>
 </table>
+<div class="admonition tip">
+<p class="admonition-title">Page won't load? (Could not establish link to destination)</p>
+<ul>
+<li>Reticulum has no IP addresses. A page can only be reached after your node
+  has heard an <strong>announce</strong> from it, so give it time.</li>
+<li>Set your own announce interval to <strong>15 minutes</strong> (many local pages do the
+  same) and wait for a few announces.</li>
+<li>To reach pages outside your own network, add at least one <strong>interface
+  connected to a server</strong> (for example a TCP interface). Public servers come
+  and go, so if one is down, try another.</li>
+<li>In MeshChat, the <strong>Announces</strong> tab fills up over time. Favourite the pages
+  you like.</li>
+</ul>
+</div>
+<h2 id="apps-tools">Apps &amp; Tools<a class="headerlink" href="#apps-tools" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://github.com/liamcottle/reticulum-meshchat" rel="noopener" target="_blank">Reticulum MeshChat</a>: messaging
+  app that works with MeshChat, Sideband and NomadNet users.</li>
+<li><a href="https://github.com/markqvist/Sideband" rel="noopener" target="_blank">Sideband</a>: LXMF messaging app with a
+  graphical interface (Linux, Android, macOS).</li>
+<li><a href="https://github.com/markqvist/NomadNet" rel="noopener" target="_blank">NomadNet</a>: private, resilient
+  messaging and page hosting with no sign-ups, no internet required, and
+  usable over links as slow as 300 bps.</li>
+<li><a href="https://git.quad4.io/RNS-Things/rns-page-node" rel="noopener" target="_blank">rns-page-node</a>: a simple way to
+  serve pages and files over Reticulum; a drop-in replacement for NomadNet nodes
+  that mainly serve pages (supports dynamic pages and form data).</li>
+<li><a href="https://git.quad4.io/RNS-Things" rel="noopener" target="_blank">RNS-Things</a>: a collection of Reticulum tools.</li>
+<li><a href="https://github.com/RFnexus/Retipedia" rel="noopener" target="_blank">Retipedia</a>: Wikipedia served over Reticulum.</li>
+<li><a href="https://github.com/FreeTAKTeam/Reticulum-Telemetry-Hub" rel="noopener" target="_blank">Reticulum Telemetry Hub</a>:
+  a service that shares messages and telemetry between Reticulum and LXMF apps
+  (including Sideband), with ATAK integration.</li>
+<li><a href="https://ratspeak.org/index.html" rel="noopener" target="_blank">Ratspeak</a> and
+  <a href="https://github.com/ratspeak/ratdeck" rel="noopener" target="_blank">Ratdeck</a>: standalone Reticulum on
+  handhelds such as the LilyGO T-Deck and M5Stack Cardputer.</li>
+</ul>
+<h2 id="rnode-hardware-flashing">RNode Hardware &amp; Flashing<a class="headerlink" href="#rnode-hardware-flashing" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://liamcottle.github.io/rnode-flasher/" rel="noopener" target="_blank">RNode Web Flasher</a>
+  (<a href="https://github.com/liamcottle/rnode-flasher" rel="noopener" target="_blank">source</a>): the easiest way to
+  flash RNode firmware. Runs in a Chrome-based browser on Linux, Mac and Windows.
+  On Firefox, install the
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/webserial-for-firefox" rel="noopener" target="_blank">WebSerial for Firefox</a>
+  extension.</li>
+<li><strong>Command line:</strong> with the Reticulum Python package installed, run
+  <code>rnodeconf --autoinstall</code> (or <code>rnodeconf -a</code>).</li>
+<li><a href="https://github.com/markqvist/RNode_Firmware" rel="noopener" target="_blank">RNode Firmware</a> and the
+  <a href="https://reticulum.network/manual/hardware.html#rnode" rel="noopener" target="_blank">list of supported devices</a>
+  (<a href="https://unsigned.io/rnode_firmware/" rel="noopener" target="_blank">unsigned.io</a>).</li>
+<li><a href="https://github.com/markqvist/Reticulum/wiki/RNode-Recipes#lilygo-lora32-v21-rnode---simple-case" rel="noopener" target="_blank">RNode Recipes: LilyGO LoRa32 v2.1</a></li>
+<li><strong>Heltec V3 and V4</strong> work as RNodes. <code>rnodeconf --autoinstall</code> offers the V4
+  even though older device lists only mention earlier Heltec boards.</li>
+<li><a href="https://github.com/attermann/microReticulum_Firmware" rel="noopener" target="_blank">microReticulum Firmware</a>:
+  runs the Reticulum stack on the ESP32 / nRF52 board itself, with no Raspberry
+  Pi needed. This makes solar-powered Reticulum repeaters possible.</li>
+</ul>
+<h2 id="radio-settings-in-yyc">Radio Settings in YYC<a class="headerlink" href="#radio-settings-in-yyc" title="Permanent link">&para;</a></h2>
+<p>There is <strong>no agreed YYC standard yet</strong>. All RNodes must use the same settings to
+hear each other, so check with the local group before you pick. Settings
+currently in use around Calgary:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>In use locally</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Frequency</td>
+<td>915.6875 MHz (also seen: 915.000 MHz)</td>
+</tr>
+<tr>
+<td>Bandwidth</td>
+<td>125 kHz</td>
+</tr>
+<tr>
+<td>Spreading factor</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Coding rate</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition example">
+<p class="admonition-title">Example: RNode over WiFi in <code>~/.reticulum/config</code></p>
+<p>An RNode with WiFi enabled can be reached over your network instead of USB.
+Replace the IP with the address your router gave the RNode.</p>
+<div class="highlight"><pre><span></span><code><span class="k">[[Local LAN]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">AutoInterface</span>
+<span class="w">  </span><span class="na">interface_enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+
+<span class="k">[[Heltec V3]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
+<span class="w">  </span><span class="na">interface_enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">tcp://192.168.1.157</span>
+<span class="w">  </span><span class="na">frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">915687500</span>
+<span class="w">  </span><span class="na">bandwidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">125000</span>
+<span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">7</span>
+<span class="w">  </span><span class="na">spreadingfactor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">8</span>
+<span class="w">  </span><span class="na">codingrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
+</code></pre></div>
+<p>Check it with <code>rnstatus</code>. Both interfaces should show <strong>Status: Up</strong>.</p>
+</div>
+<h2 id="video-tutorials">Video Tutorials<a class="headerlink" href="#video-tutorials" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=XTnYVh7K6xQ" rel="noopener" target="_blank">The Internet, Reinvented.</a>: Data Slayer</li>
+<li><a href="https://youtu.be/q8ltLt5SK6A" rel="noopener" target="_blank">Reticulum Network: How it Works and Why it's SO GOOD</a>: Linux in a Bit</li>
+<li><a href="https://youtu.be/aBt56UpaQ0E" rel="noopener" target="_blank">How to get started with Reticulum and RNode</a>: Andy Kirby</li>
+<li><a href="https://youtu.be/Qcq2mqZvmE8" rel="noopener" target="_blank">Getting started with RNodes</a>: rfnx</li>
+<li><a href="https://youtube.com/playlist?list=PLLJCVvgWkWBB8NxT3NNTSSeaHisXRZXtr" rel="noopener" target="_blank">Reticulum Network Stack (playlist)</a>: Liam Cottle</li>
+<li><a href="https://youtu.be/8kuKqhP85qk" rel="noopener" target="_blank">How to Create and Host a Simple Homepage on Reticulum NomadNet</a>: Simon Phillips</li>
+<li><a href="https://youtu.be/Hzq_imh79DM" rel="noopener" target="_blank">Install Reticulum MeshChat on Raspberry Pi 4 Headless</a>: Simon Phillips</li>
+<li><a href="https://youtu.be/T1itQcdf5cc" rel="noopener" target="_blank">Build a Small Reticulum MeshChat Node with Raspberry Pi Zero 2W and RAK4631</a>: Simon Phillips</li>
+<li><a href="https://youtube.com/shorts/FcW732Hxz5c" rel="noopener" target="_blank">RNS Live Reticulum Node Map (short)</a>: Simon Phillips</li>
+<li><a href="https://youtu.be/F6I6fkMPxgI" rel="noopener" target="_blank">Reticulum Standalone: T-Deck &amp; Cardputer Adv (LoRa)</a>: Ratspeak</li>
+</ul>
+<h2 id="tips-troubleshooting">Tips &amp; Troubleshooting<a class="headerlink" href="#tips-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>MeshChat on Raspberry Pi:</strong> if messages or announces misbehave, check
+  <code>sudo systemctl status reticulum-meshchat.service</code>. An error like
+  <code>TypeError: Object of type datetime is not JSON serializable</code> is a known bug;
+  see MeshChat issues
+  <a href="https://github.com/liamcottle/reticulum-meshchat/issues/141" rel="noopener" target="_blank">#141</a>,
+  <a href="https://github.com/liamcottle/reticulum-meshchat/issues/144" rel="noopener" target="_blank">#144</a> and
+  <a href="https://github.com/liamcottle/reticulum-meshchat/issues/146" rel="noopener" target="_blank">#146</a>
+  (the last one describes a fix).</li>
+<li><strong>Run everything as the same user.</strong> If <code>rnsd</code> runs as root and MeshChat runs
+  as your user, announces may arrive but messages fail to send. Run both under
+  the same user.</li>
+<li><strong>Can't find a node?</strong> Use <code>rnpath -r &lt;destination hash&gt;</code> to request a path.
+  Remember that nodes find each other through announces, not IP addresses.</li>
+<li><strong>Mixed apps:</strong> MeshChat, Sideband and NomadNet can all message each other
+  because they all use LXMF.</li>
+</ul>
 
 
 
