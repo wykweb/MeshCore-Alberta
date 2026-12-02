@@ -1,4 +1,4 @@
-# Alberta MeshCore
+# [Alberta MeshCore](calgary/configuration.md) | [Alberta Meshtastic](calgary/yyc-mesh-links.md) | [MeshMonitoring.com](https://meshmonitoring.com/){ target="_blank" rel="noopener" } { .home-title }
 
 [Mesh Links Dashboards and Mesh Monitors](calgary/yyc-mesh-links.md){ .md-button .md-button--neon }
 [🤖 MeshCore & Meshtastic Mesh Bots](calgary/yyc-mesh-bots.md){ .md-button .md-button--orange }

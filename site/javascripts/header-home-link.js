@@ -1,4 +1,4 @@
-// Make the "Alberta MeshCore" site name in the header link to the homepage.
+// Show "AlbertaMesh.ca & MeshcoreAlberta.ca" in the header and link it to the homepage.
 (function () {
   function linkHeaderTitle() {
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -10,8 +10,8 @@
     var link = document.createElement("a");
     link.href = logo.getAttribute("href");
     link.className = "md-header__home-link";
-    link.textContent = title.textContent.trim();
-    link.setAttribute("aria-label", "Alberta MeshCore homepage");
+    link.textContent = "AlbertaMesh.ca & MeshcoreAlberta.ca";
+    link.setAttribute("aria-label", "AlbertaMesh.ca homepage");
 
     title.textContent = "";
     title.appendChild(link);

@@ -52,6 +52,9 @@ Newest changes are listed first.
   a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
+- Welcome page title is now **Alberta MeshCore | Alberta Meshtastic |
+  MeshMonitoring.com**, linking to Calgary Configuration, YYC Mesh Links and
+  meshmonitoring.com (new tab).
 - Header title (top left) now reads **AlbertaMesh.ca & MeshcoreAlberta.ca** and
   still links to the homepage (`header-home-link.js?v=2`, stylesheet `v=23`). Browser tab titles
   keep the site name "Alberta MeshCore".
