@@ -740,6 +740,67 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#gateway-setup-lora-airtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gateway Setup &amp; LoRa Airtime
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Gateway Setup &amp; LoRa Airtime">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#one-gateway-for-the-whole-house" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        One gateway for the whole house
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connecting-outward" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connecting outward
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protect-lora-airtime-with-interface-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protect LoRa airtime with interface modes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#more-lora-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More LoRa tips
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tutorials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3142,6 +3203,67 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#gateway-setup-lora-airtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gateway Setup &amp; LoRa Airtime
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Gateway Setup &amp; LoRa Airtime">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#one-gateway-for-the-whole-house" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        One gateway for the whole house
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#connecting-outward" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connecting outward
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#protect-lora-airtime-with-interface-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Protect LoRa airtime with interface modes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#more-lora-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More LoRa tips
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tutorials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3325,6 +3447,11 @@ POUTINE NODE also hosts step-by-step Reticulum setup tutorials.</p>
 <li><a href="https://ratspeak.org/index.html" rel="noopener" target="_blank">Ratspeak</a> and
   <a href="https://github.com/ratspeak/ratdeck" rel="noopener" target="_blank">Ratdeck</a>: standalone Reticulum on
   handhelds such as the LilyGO T-Deck and M5Stack Cardputer.</li>
+<li><a href="https://github.com/torlando-tech/columba" rel="noopener" target="_blank">Columba</a>: a native mobile LXMF
+  messaging app (Android, with an iOS version) that supports Bluetooth LE, WiFi,
+  LoRa (RNode) and TCP.</li>
+<li><a href="https://git.quad4.io/RNS-Things/MeshChatX" rel="noopener" target="_blank">MeshChatX</a>: a feature-rich
+  desktop/web fork of Reticulum MeshChat (<a href="https://meshchatx.com" rel="noopener" target="_blank">meshchatx.com</a>).</li>
 </ul>
 <h2 id="rnode-hardware-flashing">RNode Hardware &amp; Flashing<a class="headerlink" href="#rnode-hardware-flashing" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3396,6 +3523,93 @@ Replace the IP with the address your router gave the RNode.</p>
 </code></pre></div>
 <p>Check it with <code>rnstatus</code>. Both interfaces should show <strong>Status: Up</strong>.</p>
 </div>
+<h2 id="gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime<a class="headerlink" href="#gateway-setup-lora-airtime" title="Permanent link">&para;</a></h2>
+<p>Key takeaways from codemonkeybr's home Reticulum series
+(<a href="https://codemonkeybr.github.io/posts/reticulum-gateway-fundamentals/" rel="noopener" target="_blank">1</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-lora-gateway/" rel="noopener" target="_blank">2</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-interface-modes/" rel="noopener" target="_blank">3</a>). Read the posts for the full
+walk-through.</p>
+<h3 id="one-gateway-for-the-whole-house">One gateway for the whole house<a class="headerlink" href="#one-gateway-for-the-whole-house" title="Permanent link">&para;</a></h3>
+<ul>
+<li>A fresh Reticulum install is a <strong>leaf node</strong>: it only sees peers on your local
+  network. Pick <strong>one</strong> always-on machine, give it your outside links (internet,
+  LoRa), and turn on <strong>transport</strong>. Every other device on your LAN then reaches
+  everything the gateway can, using just the default AutoInterface. No extra
+  setup is needed on phones or laptops.</li>
+<li>Install with <code>pip install rns</code> (on a Raspberry Pi or recent Debian, add
+  <code>--break-system-packages</code>). Check the gateway with <code>rnstatus</code>.</li>
+<li>One <strong>Raspberry Pi 4/5</strong> (or an old laptop, mini PC or VM) comfortably runs
+  <code>rnsd</code>, NomadNet and <code>lxmd</code> together. A Pi 3 struggles with all of them at once.</li>
+</ul>
+<div class="highlight"><pre><span></span><code><span class="k">[reticulum]</span>
+<span class="w">  </span><span class="na">enable_transport</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">True</span>
+<span class="w">  </span><span class="na">share_instance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">Yes</span>
+</code></pre></div>
+<h3 id="connecting-outward">Connecting outward<a class="headerlink" href="#connecting-outward" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Use a <code>TCPClientInterface</code> to a public entrypoint as a starting point. Find
+  currently active ones at
+  <a href="https://rmap.world" rel="noopener" target="_blank">rmap.world</a> and
+  <a href="https://directory.rns.recipes" rel="noopener" target="_blank">directory.rns.recipes</a>.</li>
+<li>Don't depend on a single entrypoint. Use more than one if you can, and let
+  Reticulum discover more peers over time.</li>
+<li>To <strong>be</strong> an entrypoint others connect to, use a <code>BackboneInterface</code> with
+  <code>mode = gateway</code> and turn on the <code>announce_rate_*</code> limits. Any interface open to
+  strangers needs rate limiting to avoid announce flooding.</li>
+</ul>
+<h3 id="protect-lora-airtime-with-interface-modes">Protect LoRa airtime with interface modes<a class="headerlink" href="#protect-lora-airtime-with-interface-modes" title="Permanent link">&para;</a></h3>
+<p>A transport node relays every announce it hears to every interface. Connect to a
+busy public network and its announces get rebroadcast over your LoRa radio,
+wasting precious airtime. The structural fix is two interface modes:</p>
+<ul>
+<li><code>internal</code> on the interfaces that are <strong>your</strong> network (your LAN and your LoRa
+  radio).</li>
+<li><code>boundary</code> on the link to <strong>everyone else's</strong> network (the public internet
+  uplink).</li>
+</ul>
+<p>Your own announces still go out, so you stay discoverable, but the public
+network's announce chatter stops at the boundary instead of flooding your radio.</p>
+<div class="highlight"><pre><span></span><code><span class="k">[[Local LAN]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">AutoInterface</span>
+<span class="w">  </span><span class="na">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">internal</span>
+
+<span class="k">[[Heltec V3]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
+<span class="w">  </span><span class="na">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">internal</span>
+<span class="w">  </span><span class="c1"># ...radio settings...</span>
+
+<span class="k">[[Public Uplink]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">TCPClientInterface</span>
+<span class="w">  </span><span class="na">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">boundary</span>
+<span class="w">  </span><span class="na">target_host</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">rmap.world</span>
+<span class="w">  </span><span class="na">target_port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">4242</span>
+</code></pre></div>
+<div class="admonition warning">
+<p class="admonition-title">Easy mistakes with modes</p>
+<ul>
+<li><code>boundary</code> goes on the <strong>internet uplink</strong>, not on the LoRa radio, even
+  though the radio feels like "the edge".</li>
+<li><code>gateway</code> mode belongs on the interface <strong>facing the clients</strong>, not the one
+  facing the wider network.</li>
+<li>Setting <code>discoverable = yes</code> without a <code>mode</code> quietly switches the interface
+  to <code>access_point</code> (radio interfaces) or <code>gateway</code> (everything else).</li>
+</ul>
+</div>
+<h3 id="more-lora-tips">More LoRa tips<a class="headerlink" href="#more-lora-tips" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Airtime caps as a safety net:</strong> <code>RNodeInterface</code> supports
+  <code>airtime_limit_short</code> (rolling ~15 s window) and <code>airtime_limit_long</code> (rolling
+  60 min window), as a percentage of airtime. They're off by default; turning them
+  on limits how much damage a noisy interface can do.</li>
+<li><strong>Use a legal frequency.</strong> In Canada and the US the LoRa ISM band is commonly
+  902 to 928 MHz. Check the rules before transmitting.</li>
+<li><strong>RNode over WiFi</strong> lets you put the radio wherever the antenna works best
+  (a window, attic or outdoors) instead of next to the computer.</li>
+<li><strong>Don't guess, test:</strong> trigger a manual "announce now" from a client and watch
+  the interface's traffic counter in <code>rnstatus</code>. If it ticks up, the link works.</li>
+<li><strong>Hardware notes from local testing:</strong> the ClockworkPi uConsole's built-in LoRa
+  module is a bare radio chip and can't run Reticulum yet (a Heltec V3 plugged in
+  over USB works instead), and RNode firmware on a RAK4631 crash-looped in one
+  local test.</li>
+</ul>
 <h2 id="tutorials">Tutorials<a class="headerlink" href="#tutorials" title="Permanent link">&para;</a></h2>
 <h3 id="community-tutorials">Community Tutorials<a class="headerlink" href="#community-tutorials" title="Permanent link">&para;</a></h3>
 <p><strong>Building a Reticulum Mesh Network</strong> (Parts 1 to 3) by Lisa Zhao, a Calgary

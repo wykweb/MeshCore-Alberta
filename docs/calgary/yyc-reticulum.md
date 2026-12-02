@@ -145,6 +145,13 @@ currently in use around Calgary:
 
     Check it with `rnstatus`. Both interfaces should show **Status: Up**.
 
+!!! note "Interface mode"
+
+    This example uses the default interface mode. If your node runs as a
+    transport gateway connected to public networks, add `mode = internal` to both
+    interfaces above to protect your LoRa airtime. See
+    [Gateway Setup & LoRa Airtime](#gateway-setup-lora-airtime).
+
 ## Gateway Setup & LoRa Airtime
 
 Key takeaways from codemonkeybr's home Reticulum series

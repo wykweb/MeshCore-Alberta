@@ -24,6 +24,7 @@ Newest changes are listed first.
 - Added a **Gateway Setup & LoRa Airtime** section summarizing the codemonkeybr
   series (gateway/transport, public entrypoints, internal/boundary interface
   modes, airtime caps, testing tips); added Columba and MeshChatX to Apps & Tools.
+- Added a note to the Radio Settings example config about using `mode = internal`.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
