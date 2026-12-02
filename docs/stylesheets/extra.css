@@ -1759,3 +1759,14 @@
   .md-typeset .cv-banner--reticulum .rns-web__lines path,
   .md-typeset .cv-banner--reticulum .rns-web__dots circle { animation: none; }
 }
+
+/* Longer header title: shrink it on phones so both domains fit */
+@media screen and (max-width: 44.9375em) {
+  .md-header__title .md-header__home-link {
+    font-size: 0.68rem;
+    letter-spacing: -0.01em;
+  }
+}
+@media screen and (max-width: 23.75em) {
+  .md-header__title .md-header__home-link { font-size: 0.6rem; }
+}

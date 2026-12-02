@@ -52,6 +52,9 @@ Newest changes are listed first.
   a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
+- Header title (top left) now reads **AlbertaMesh.ca & MeshcoreAlberta.ca** and
+  still links to the homepage (`header-home-link.js?v=2`, stylesheet `v=23`). Browser tab titles
+  keep the site name "Alberta MeshCore".
 - Added a **Join the YYC Reticulum Network** banner (after Join YYC MeshCore) with
   the RNS logo over an animated node web; chips for encryption, LXMF, NomadNet,
   RNode LoRa and transports; links to the YYC Reticulum page. Image
