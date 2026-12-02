@@ -3654,6 +3654,13 @@ original config. It keeps announces from this wider network off your local
 LoRa radio (see the next section). Leave it out if your node has no LoRa
 interface.</p>
 </div>
+<div class="admonition tip">
+<p class="admonition-title">Local experience</p>
+<p>A Calgary Reticulum user has switched their Raspberry Pi node over to the
+Canadian servers using the <strong>BackboneInterface</strong> (TCP) connection above, not
+the I2P one. If you're just starting out, the BackboneInterface is the simpler
+choice, since I2P also needs the I2P router running on your system.</p>
+</div>
 <h3 id="protect-lora-airtime-with-interface-modes">Protect LoRa airtime with interface modes<a class="headerlink" href="#protect-lora-airtime-with-interface-modes" title="Permanent link">&para;</a></h3>
 <p>A transport node relays every announce it hears to every interface. Connect to a
 busy public network and its announces get rebroadcast over your LoRa radio,
