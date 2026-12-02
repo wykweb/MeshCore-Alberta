@@ -1661,3 +1661,31 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .cv-banner__aurora { animation: none; }
 }
+
+/* Join YYC MeshCore banner (theme for cv-banner) */
+.md-typeset a.cv-banner.cv-banner--meshcore {
+  border-color: rgb(57 255 20 / 60%);
+  background:
+    radial-gradient(ellipse 60% 80% at 15% 0%, rgb(57 255 20 / 22%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 90% 100%, rgb(20 220 190 / 22%), transparent 70%),
+    linear-gradient(160deg, #06160c, #0b2a1a 55%, #073a35);
+  box-shadow: 0 0 1.2rem rgb(57 255 20 / 28%), inset 0 0 1.5rem rgb(57 255 20 / 8%);
+}
+.md-typeset a.cv-banner.cv-banner--meshcore:hover,
+.md-typeset a.cv-banner.cv-banner--meshcore:focus {
+  box-shadow: 0 0 2rem rgb(57 255 20 / 50%), inset 0 0 1.5rem rgb(57 255 20 / 12%);
+}
+.md-typeset .cv-banner--meshcore .cv-banner__art { animation: bearspaw-float 4.5s ease-in-out infinite; }
+.md-typeset .cv-banner--meshcore .cv-banner__art img {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 0.4rem 0.6rem rgb(0 0 0 / 55%)) drop-shadow(0 0 0.5rem rgb(57 255 20 / 35%));
+}
+.md-typeset .cv-banner--meshcore .cv-banner__title { text-shadow: 0 0 0.6rem rgb(57 255 20 / 60%); }
+.md-typeset .cv-banner--meshcore .cv-banner__sub { color: #b8ffa6; }
+.md-typeset .cv-banner--meshcore .cv-banner__chips b { color: #7dff5e; }
+.md-typeset .cv-banner--meshcore .cv-banner__cta { background: #39ff14; color: #0b1a05; box-shadow: 0 0 0.9rem rgb(57 255 20 / 65%); }
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .cv-banner--meshcore .cv-banner__art { animation: none; }
+}
