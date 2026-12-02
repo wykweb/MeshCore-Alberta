@@ -19,6 +19,8 @@ Newest changes are listed first.
   Video Tutorials moved under it.
 - Added the Maker Faire 2026 Reticulum and MeshCore presentation recap to
   Community Tutorials.
+- Added the codemonkeybr home Reticulum network series (gateway, Heltec V3 LoRa
+  gateway over WiFi, interface modes) plus the blog welcome post and post list.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

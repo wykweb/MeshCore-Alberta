@@ -167,6 +167,23 @@ It covers why internet infrastructure is fragile, MeshCore across Alberta and BC
 running Reticulum over MeshCore for web pages and file transfers, and the
 POUTINE NODE.
 
+**Home Reticulum network series** by
+[codemonkeybr](https://codemonkeybr.github.io/posts/){ target="_blank" rel="noopener" }, a Calgary Reticulum
+user. Read in this order:
+
+1. [Standing Up a Reticulum Gateway](https://codemonkeybr.github.io/posts/reticulum-gateway-fundamentals/){ target="_blank" rel="noopener" }:
+   building a home Reticulum network with a gateway node, a LoRa radio and a
+   NomadNet page server.
+2. [Adding a Heltec V3 LoRa Gateway Over WiFi](https://codemonkeybr.github.io/posts/reticulum-lora-gateway/){ target="_blank" rel="noopener" }:
+   flashing RNode firmware onto a Heltec V3 for infrastructure-free LoRa reach,
+   and a problem to watch for after enabling it.
+3. [Interface Modes: Keeping LoRa Airtime Sacred](https://codemonkeybr.github.io/posts/reticulum-interface-modes/){ target="_blank" rel="noopener" }:
+   using interface modes to limit announce traffic automatically and protect LoRa
+   airtime.
+
+Also: [Welcome](https://codemonkeybr.github.io/posts/welcome/){ target="_blank" rel="noopener" }, the blog's
+introduction, and [all posts](https://codemonkeybr.github.io/posts/){ target="_blank" rel="noopener" }.
+
 ### Video Tutorials
 
 - [The Internet, Reinvented.](https://www.youtube.com/watch?v=XTnYVh7K6xQ){ target="_blank" rel="noopener" }: Data Slayer
