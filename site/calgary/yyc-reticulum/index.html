@@ -823,6 +823,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#reticulum-over-meshcore-yyc-bridge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reticulum over MeshCore (YYC Bridge)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tutorials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3308,6 +3319,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#reticulum-over-meshcore-yyc-bridge" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reticulum over MeshCore (YYC Bridge)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#tutorials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3399,8 +3421,9 @@ one encrypted mesh.</p>
 <p class="admonition-title">Reticulum, Meshtastic and MeshCore do not talk to each other</p>
 <p>Reticulum uses the same kind of LoRa radios but a completely different
 protocol, so an RNode cannot message a Meshtastic or MeshCore radio directly.
-Some locals are experimenting with MeshCore-to-Reticulum bridges; these are
-early-stage and experimental.</p>
+The one exception in Calgary is the
+<a href="#reticulum-over-meshcore-yyc-bridge">Reticulum over MeshCore bridge</a>, which
+tunnels Reticulum through a MeshCore channel.</p>
 </div>
 <h2 id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h2>
 <ul>
@@ -3747,6 +3770,66 @@ mode (see <strong>Easy mistakes with modes</strong> above).</p>
   over USB works instead), and RNode firmware on a RAK4631 crash-looped in one
   local test.</li>
 </ul>
+<h2 id="reticulum-over-meshcore-yyc-bridge">Reticulum over MeshCore (YYC Bridge)<a class="headerlink" href="#reticulum-over-meshcore-yyc-bridge" title="Permanent link">&para;</a></h2>
+<div class="admonition success">
+<p class="admonition-title">New in YYC: a working Reticulum over MeshCore bridge</p>
+<p>Calgary now has a <strong>Reticulum over MeshCore bridge</strong>. You can use the
+existing YYC <strong>MeshCore</strong> infrastructure, with a regular MeshCore companion
+radio, to connect to the Reticulum network. The Reticulum data is tunnelled
+through an encrypted MeshCore channel. NomadNet pages have already been
+loaded across MeshCore this way. It's slower than Reticulum over its own LoRa
+link, but it works. Come try it and help test it on the YYC MeshCore network.</p>
+</div>
+<p><strong>Full setup guide:</strong>
+<a href="https://gist.github.com/codemonkeybr/e133c1406e7d080a0fe4b2b7d4c40117" rel="noopener" target="_blank">Reticulum over MeshCore: YYC Bridge setup guide</a> by codemonkeybr.</p>
+<p><strong>What you need</strong></p>
+<ul>
+<li>A MeshCore <strong>companion</strong>-capable LoRa board (for example a RAK4631, Heltec or
+  T-Echo) plugged into a PC or Raspberry Pi over USB that stays running. The
+  phone app on its own isn't enough.</li>
+<li>Python 3.8+ with the <code>rns</code>, <code>lxmf</code> and <code>meshcore</code> packages (<code>nomadnet</code> is
+  optional), plus the RNS_Over_MeshCore interface from GitHub (see the guide).</li>
+</ul>
+<p><strong>Setup in short</strong> (see the guide for exact commands)</p>
+<ol>
+<li>Install the Python packages (<code>--break-system-packages</code> only on Debian or
+   Raspberry Pi OS).</li>
+<li>Clone the interface into <code>~/.reticulum/interfaces</code> and create the
+   <code>MeshCoreInterface.py</code> symlink.</li>
+<li>
+<p>Add the interface to <code>~/.reticulum/config</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="k">[[MeshCore]]</span>
+<span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">MeshCoreInterface</span>
+<span class="w">  </span><span class="na">interface_enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">true</span>
+<span class="w">  </span><span class="na">transport</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">serial</span>
+<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">/dev/ttyACM0</span>
+<span class="w">  </span><span class="na">baudrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">115200</span>
+<span class="w">  </span><span class="na">channel_name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">yyc-reticulum-tunnel</span>
+<span class="w">  </span><span class="na">channel_secret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">PASTE_SECRET_HERE</span>
+</code></pre></div>
+</li>
+<li>
+<p>Run <code>rnsd</code>, then check <code>rnstatus</code> for <code>MeshCoreInterface[MeshCore]</code> with
+   <strong>Status: Up</strong>. The interface sets up the channel on your companion radio by
+   itself, so there's nothing to configure in the MeshCore app.</p>
+</li>
+</ol>
+<div class="admonition info">
+<p class="admonition-title">Getting the channel secret</p>
+<p>The tunnel uses a shared channel secret. Ask for it in the
+<a href="https://t.me/meshtcalgary" rel="noopener" target="_blank">Mesh Calgary Telegram group</a>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Gotchas</p>
+<ul>
+<li>The symlink name is <strong>case-sensitive</strong>. If it's wrong, the interface fails
+  to load with no visible error.</li>
+<li>Your serial port may differ (for example <code>/dev/ttyUSB0</code>). Check with
+  <code>ls /dev/tty*</code>.</li>
+<li>The bridge only helps while the YYC gateway is reachable over MeshCore.</li>
+<li>Announces from other nodes can take a few minutes to appear.</li>
+</ul>
+</div>
 <h2 id="tutorials">Tutorials<a class="headerlink" href="#tutorials" title="Permanent link">&para;</a></h2>
 <h3 id="community-tutorials">Community Tutorials<a class="headerlink" href="#community-tutorials" title="Permanent link">&para;</a></h3>
 <p><strong>Building a Reticulum Mesh Network</strong> (Parts 1 to 3) by Lisa Zhao, a Calgary

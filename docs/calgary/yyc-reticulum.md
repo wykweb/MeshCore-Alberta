@@ -377,6 +377,19 @@ You can already see **two Calgary Reticulum LoRa gateways** on
     The tunnel uses a shared channel secret. Ask for it in the
     [Mesh Calgary Telegram group](https://t.me/meshtcalgary){ target="_blank" rel="noopener" }.
 
+!!! tip "How to test the bridge"
+
+    The bridge gateway deliberately passes contact and NomadNet announcements from
+    its TCP side onto the MeshCore tunnel channel, so **the channel always has
+    some traffic**. Once you're set up, the easiest test is simply to watch for
+    incoming announces. If you hear them, your side is working.
+
+    **What to expect for speed:** it's a narrow pipe. In a local test, a 3 KB
+    image took about **3 minutes** to arrive over the MeshCore infrastructure.
+    Text pages and messages are much quicker. If you watch the MeshCore channel
+    while a page loads, you'll see your client's request go out, then the tunnel
+    sending the page content back.
+
 !!! warning "Gotchas"
 
     - The symlink name is **case-sensitive**. If it's wrong, the interface fails

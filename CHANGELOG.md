@@ -43,6 +43,8 @@ Newest changes are listed first.
   guide, requirements, short setup with config (secret left as a placeholder,
   ask in Mesh Calgary Telegram) and gotchas. Updated the "do not talk to each
   other" note to point to the bridge.
+- Bridge: added "How to test the bridge" (the channel always carries announces;
+  a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
