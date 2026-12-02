@@ -1332,3 +1332,40 @@
   .md-typeset .bearspaw-banner__den,
   .md-typeset .bearspaw-banner__glow { animation: none; }
 }
+
+/* Artwork banner themes (reuse the Bearspaw banner layout) */
+.md-typeset a.bearspaw-banner.art-banner--canada {
+  border-color: rgb(255 80 80 / 60%);
+  box-shadow: 0 0 1.2rem rgb(255 80 80 / 30%), inset 0 0 1.5rem rgb(0 255 200 / 10%);
+}
+.md-typeset a.bearspaw-banner.art-banner--canada:hover,
+.md-typeset a.bearspaw-banner.art-banner--canada:focus {
+  box-shadow: 0 0 2rem rgb(255 80 80 / 50%), inset 0 0 1.5rem rgb(0 255 200 / 14%);
+}
+.md-typeset .art-banner--canada .bearspaw-banner__title {
+  text-shadow: 0 0 0.7rem rgb(255 80 80 / 70%), 0 0.1rem 0.3rem rgb(0 0 0 / 80%);
+}
+.md-typeset .art-banner--canada .bearspaw-banner__sub { color: #9ff5e6; }
+.md-typeset .art-banner--canada .bearspaw-banner__cta {
+  background: #e63946;
+  color: #fff;
+  box-shadow: 0 0 0.9rem rgb(230 57 70 / 65%);
+}
+
+.md-typeset a.bearspaw-banner.art-banner--calgary {
+  border-color: rgb(255 176 59 / 60%);
+  box-shadow: 0 0 1.2rem rgb(255 176 59 / 28%), inset 0 0 1.5rem rgb(57 255 20 / 10%);
+}
+.md-typeset a.bearspaw-banner.art-banner--calgary:hover,
+.md-typeset a.bearspaw-banner.art-banner--calgary:focus {
+  box-shadow: 0 0 2rem rgb(255 176 59 / 50%), inset 0 0 1.5rem rgb(57 255 20 / 14%);
+}
+.md-typeset .art-banner--calgary .bearspaw-banner__title {
+  text-shadow: 0 0 0.7rem rgb(255 176 59 / 70%), 0 0.1rem 0.3rem rgb(0 0 0 / 80%);
+}
+.md-typeset .art-banner--calgary .bearspaw-banner__sub { color: #ffd89a; }
+.md-typeset .art-banner--calgary .bearspaw-banner__cta {
+  background: #ffb03b;
+  color: #1f1300;
+  box-shadow: 0 0 0.9rem rgb(255 176 59 / 65%);
+}

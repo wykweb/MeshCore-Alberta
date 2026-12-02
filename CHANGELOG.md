@@ -17,6 +17,8 @@ Newest changes are listed first.
 - Added **Calgary Mesh - Custom YYC Meshtastic Lagoon** and **Canada Mesh Lagoon -
   Canadaverse Meshtastic** to Mesh & Various Custom Dashboards, YYC Meshtastic and
   Custom Mesh Firmware & Custom Mesh Dashboards; Canada Mesh also in Canadaverse.
+- YYC Meshtastic: added **MeshSense YYC** (https://meshsense.meshmonitoring.com/)
+  next to MeshSense Global Map; both links kept.
 
 ## 2026-11-30
 
@@ -286,7 +288,7 @@ All links open in a new browser tab.
 - MeshView - Calgary: https://yycmesh.meshmonitoring.com/chat (also: YYC Mesh - Observer Zapp Mobile: https://yycmesh.meshmonitoring.com/)
 - MeshView YYC - Calgary: https://yyc.meshmonitoring.com/chat (also: YYC Mesh - Observer WYK0 bot: https://yyc.meshmonitoring.com/)
 - MeshView World: https://meshview.world/static/instances.html
-- MeshSense Global Map: https://meshsense.affirmatech.com/
+- MeshSense Global Map: https://meshsense.affirmatech.com/ (also: MeshSense YYC: https://meshsense.meshmonitoring.com/)
 - YYC MeshMonitor: https://yycmeshmonitor.meshmonitoring.com
 - Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/

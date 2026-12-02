@@ -3,6 +3,7 @@
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
+//  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
@@ -209,6 +210,53 @@
     return a;
   }
 
+  // Reusable artwork banner (background painting + foreground artwork),
+  // styled by the bearspaw-banner rules plus a colour theme class.
+  function artBanner(home, o) {
+    var a = document.createElement("a");
+    a.className = "bearspaw-banner " + o.theme;
+    a.href = o.href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.style.setProperty("--bearspaw-bg", "url('" + home + "assets/" + o.bg + "')");
+    a.innerHTML =
+      '<span class="bearspaw-banner__aurora" aria-hidden="true"></span>' +
+      '<span class="bearspaw-banner__stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>' +
+      '<span class="bearspaw-banner__den">' +
+      '<img src="' + home + "assets/" + o.fg + '" alt="" width="180" height="180">' +
+      "</span>" +
+      '<span class="bearspaw-banner__text">' +
+      '<span class="bearspaw-banner__title">' + o.title + "</span>" +
+      '<span class="bearspaw-banner__sub">' + o.sub + "</span>" +
+      "</span>" +
+      '<span class="bearspaw-banner__cta">' + o.cta + "</span>";
+    return a;
+  }
+
+  function canadaMeshBanner(home) {
+    return artBanner(home, {
+      theme: "art-banner--canada",
+      href: "https://canadamesh.meshmonitoring.com",
+      bg: "canadamesh-bg.webp",
+      fg: "canadamesh-island.webp",
+      title: "🍁 Canada Mesh Lagoon",
+      sub: "Canadaverse Meshtastic: one island per province",
+      cta: "Explore Canada →"
+    });
+  }
+
+  function calgaryMeshBanner(home) {
+    return artBanner(home, {
+      theme: "art-banner--calgary",
+      href: "https://bearclawyyc.meshmonitoring.com/",
+      bg: "calgarymesh-bg.webp",
+      fg: "calgarymesh-bear.webp",
+      title: "🐻 Calgary Mesh",
+      sub: "The custom YYC Meshtastic Lagoon",
+      cta: "Explore YYC →"
+    });
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -231,13 +279,17 @@
     bar.insertAdjacentElement("afterend", carto);
     var krabs = krabsBanner();
     carto.insertAdjacentElement("afterend", krabs);
+    var calgaryMesh = calgaryMeshBanner(home);
+    krabs.insertAdjacentElement("afterend", calgaryMesh);
+    var canadaMesh = canadaMeshBanner(home);
+    calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {
       feature = feature.closest("p") || feature;
     } else {
       feature = featureButtons(home);
-      krabs.insertAdjacentElement("afterend", feature);
+      canadaMesh.insertAdjacentElement("afterend", feature);
     }
 
     var community = communityButtons();
