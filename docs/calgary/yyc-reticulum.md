@@ -229,6 +229,13 @@ networks together without routing through American nodes.
     LoRa radio (see the next section). Leave it out if your node has no LoRa
     interface.
 
+!!! tip "Local experience"
+
+    A Calgary Reticulum user has switched their Raspberry Pi node over to the
+    Canadian servers using the **BackboneInterface** (TCP) connection above, not
+    the I2P one. If you're just starting out, the BackboneInterface is the simpler
+    choice, since I2P also needs the I2P router running on your system.
+
 ### Protect LoRa airtime with interface modes
 
 A transport node relays every announce it hears to every interface. Connect to a

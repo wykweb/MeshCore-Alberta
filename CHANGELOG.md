@@ -30,6 +30,8 @@ Newest changes are listed first.
 - Added **Put your node on the map (rmap.world)**: how to list a node on rmap.world.
 - Added **Canadian gateway: ECCE Collective** (Greater Toronto Area): NomadNet
   address and TCP (rns.eccecipher.ca:4242) and I2P config, with `mode = boundary`.
+- Added a "Local experience" tip: a Calgary user connected to the Canadian
+  servers via the BackboneInterface, not I2P.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)
