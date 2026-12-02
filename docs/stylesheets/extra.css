@@ -1689,3 +1689,73 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .cv-banner--meshcore .cv-banner__art { animation: none; }
 }
+
+/* Join the YYC Reticulum Network banner (theme for cv-banner) */
+.md-typeset a.cv-banner.cv-banner--reticulum {
+  border-color: rgb(0 229 255 / 55%);
+  background:
+    radial-gradient(ellipse 55% 80% at 12% 10%, rgb(0 229 255 / 20%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 92% 100%, rgb(170 90 255 / 26%), transparent 70%),
+    linear-gradient(155deg, #050a1c, #0d1240 55%, #1c0b3a);
+  box-shadow: 0 0 1.2rem rgb(0 229 255 / 25%), inset 0 0 1.5rem rgb(0 229 255 / 8%);
+}
+.md-typeset a.cv-banner.cv-banner--reticulum:hover,
+.md-typeset a.cv-banner.cv-banner--reticulum:focus {
+  box-shadow: 0 0 2rem rgb(0 229 255 / 48%), inset 0 0 1.5rem rgb(0 229 255 / 12%);
+}
+.md-typeset .cv-banner--reticulum .rns-web {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.55;
+}
+.md-typeset .cv-banner--reticulum .rns-web__lines path {
+  fill: none;
+  stroke: rgb(0 229 255 / 55%);
+  stroke-width: 0.8;
+  stroke-dasharray: 6 8;
+  animation: rns-flow 6s linear infinite;
+}
+.md-typeset .cv-banner--reticulum .rns-web__lines path:nth-child(2) {
+  stroke: rgb(190 120 255 / 55%);
+  animation-duration: 9s;
+  animation-direction: reverse;
+}
+.md-typeset .cv-banner--reticulum .rns-web__dots circle {
+  fill: #7ff3ff;
+  animation: rns-pulse 2.4s ease-in-out infinite;
+}
+.md-typeset .cv-banner--reticulum .rns-web__dots circle:nth-child(2n) { animation-delay: 0.8s; fill: #d6a8ff; }
+.md-typeset .cv-banner--reticulum .rns-web__dots circle:nth-child(3n) { animation-delay: 1.6s; }
+@keyframes rns-flow { to { stroke-dashoffset: -140; } }
+@keyframes rns-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+.md-typeset .cv-banner--reticulum .cv-banner__art,
+.md-typeset .cv-banner--reticulum .cv-banner__text,
+.md-typeset .cv-banner--reticulum .cv-banner__cta { position: relative; z-index: 1; }
+.md-typeset .cv-banner--reticulum .cv-banner__art { animation: rns-spin-glow 6s ease-in-out infinite; }
+.md-typeset .cv-banner--reticulum .cv-banner__art img {
+  border: 0;
+  border-radius: 50%;
+  box-shadow: none;
+  background: transparent;
+  filter: drop-shadow(0 0 0.15rem #aef7ff) drop-shadow(0 0 0.7rem rgb(0 229 255 / 70%));
+}
+@keyframes rns-spin-glow {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-0.3rem) rotate(3deg); }
+}
+.md-typeset .cv-banner--reticulum .cv-banner__title { text-shadow: 0 0 0.6rem rgb(0 229 255 / 65%); }
+.md-typeset .cv-banner--reticulum .cv-banner__sub { color: #bfefff; }
+.md-typeset .cv-banner--reticulum .cv-banner__chips b { color: #7ff3ff; }
+.md-typeset .cv-banner--reticulum .cv-banner__cta {
+  background: linear-gradient(90deg, #00e5ff, #b46bff);
+  color: #07081a;
+  box-shadow: 0 0 0.9rem rgb(0 229 255 / 60%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .cv-banner--reticulum .cv-banner__art,
+  .md-typeset .cv-banner--reticulum .rns-web__lines path,
+  .md-typeset .cv-banner--reticulum .rns-web__dots circle { animation: none; }
+}

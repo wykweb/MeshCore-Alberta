@@ -431,6 +431,49 @@
     return a;
   }
 
+  // Join the YYC Reticulum Network: RNS logo over an animated node web.
+  function joinYycReticulumBanner(home) {
+    var chips = [
+      ["Encrypted", "end to end"],
+      ["Messaging", "LXMF"],
+      ["Sites", "NomadNet"],
+      ["Radio", "RNode LoRa"],
+      ["Links", "LoRa, TCP, I2P"]
+    ];
+    var web =
+      '<svg class="rns-web" viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
+      '<g class="rns-web__lines">' +
+      '<path d="M10 90 L80 30 L150 70 L230 20 L300 80 L390 35"/>' +
+      '<path d="M40 15 L110 100 L190 55 L260 105 L340 50"/>' +
+      "</g>" +
+      '<g class="rns-web__dots">' +
+      '<circle cx="80" cy="30" r="3"/><circle cx="150" cy="70" r="3"/>' +
+      '<circle cx="230" cy="20" r="3"/><circle cx="300" cy="80" r="3"/>' +
+      '<circle cx="110" cy="100" r="3"/><circle cx="190" cy="55" r="3"/>' +
+      '<circle cx="260" cy="105" r="3"/><circle cx="340" cy="50" r="3"/>' +
+      "</g>" +
+      "</svg>";
+    var a = document.createElement("a");
+    a.className = "cv-banner cv-banner--reticulum";
+    a.href = home + "calgary/yyc-reticulum/";
+    a.innerHTML =
+      '<span class="cv-banner__aurora" aria-hidden="true"></span>' + web +
+      '<span class="cv-banner__art">' +
+      '<img src="' + home + 'assets/yyc-reticulum-rns.webp" alt="Reticulum Network Stack logo" width="180" height="180">' +
+      "</span>" +
+      '<span class="cv-banner__text">' +
+      '<span class="cv-banner__title">🕸️ Join the YYC Reticulum Network</span>' +
+      '<span class="cv-banner__sub">Encrypted, serverless mesh networking in Calgary: RNodes, NomadNet sites, LXMF messaging and radio settings</span>' +
+      '<span class="cv-banner__chips">' +
+      chips.map(function (c) {
+        return "<span><b>" + c[0] + ":</b> " + c[1] + "</span>";
+      }).join("") +
+      "</span>" +
+      "</span>" +
+      '<span class="cv-banner__cta">Get started →</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -463,8 +506,10 @@
     yycMeshMap.insertAdjacentElement("afterend", krabs);
     var joinMeshCore = joinYycMeshCoreBanner(home);
     krabs.insertAdjacentElement("afterend", joinMeshCore);
+    var joinReticulum = joinYycReticulumBanner(home);
+    joinMeshCore.insertAdjacentElement("afterend", joinReticulum);
     var calgaryMesh = calgaryMeshBanner(home);
-    joinMeshCore.insertAdjacentElement("afterend", calgaryMesh);
+    joinReticulum.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = canadaMeshBanner(home);
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
     var canadaverseMqtt = canadaverseMqttBanner(home);

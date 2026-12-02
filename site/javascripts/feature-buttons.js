@@ -3,7 +3,7 @@
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
 //      LIVE Corescope, LIVE BEACON, YYC.MeshMapper.net and YYC Meshtastic LIVE Map banners.
-//  1c. The YYC Krabs Lagoon banner, with a walking red crab.
+//  1c. The YYC Krabs Lagoon banner, with a walking red crab, then Join YYC MeshCore.
 //  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners,
 //      then the Join Meshtastic Canadaverse (MQTT settings) banner.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
@@ -401,6 +401,36 @@
     return a;
   }
 
+  // Join YYC MeshCore: artwork + Calgary MeshCore radio defaults.
+  function joinYycMeshCoreBanner(home) {
+    var chips = [
+      ["Frequency", "910.525 MHz"],
+      ["Bandwidth", "62.5 kHz"],
+      ["Spreading Factor", "SF7"],
+      ["Coding Rate", "4/5"],
+      ["TX Power", "22 dBm"]
+    ];
+    var a = document.createElement("a");
+    a.className = "cv-banner cv-banner--meshcore";
+    a.href = home + "calgary/configuration/#meshcore-radio-defaults";
+    a.innerHTML =
+      '<span class="cv-banner__aurora" aria-hidden="true"></span>' +
+      '<span class="cv-banner__art">' +
+      '<img src="' + home + 'assets/yyc-meshcore-island.webp" alt="" width="180" height="180">' +
+      "</span>" +
+      '<span class="cv-banner__text">' +
+      '<span class="cv-banner__title">🐾 Join YYC MeshCore</span>' +
+      '<span class="cv-banner__sub">MeshCore radio defaults: match these settings to join the Calgary MeshCore network</span>' +
+      '<span class="cv-banner__chips">' +
+      chips.map(function (c) {
+        return "<span><b>" + c[0] + ":</b> " + c[1] + "</span>";
+      }).join("") +
+      "</span>" +
+      "</span>" +
+      '<span class="cv-banner__cta">Calgary setup →</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -431,8 +461,10 @@
     meshMapper.insertAdjacentElement("afterend", yycMeshMap);
     var krabs = krabsBanner();
     yycMeshMap.insertAdjacentElement("afterend", krabs);
+    var joinMeshCore = joinYycMeshCoreBanner(home);
+    krabs.insertAdjacentElement("afterend", joinMeshCore);
     var calgaryMesh = calgaryMeshBanner(home);
-    krabs.insertAdjacentElement("afterend", calgaryMesh);
+    joinMeshCore.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = canadaMeshBanner(home);
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
     var canadaverseMqtt = canadaverseMqttBanner(home);

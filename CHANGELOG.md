@@ -52,6 +52,10 @@ Newest changes are listed first.
   a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
+- Added a **Join the YYC Reticulum Network** banner (after Join YYC MeshCore) with
+  the RNS logo over an animated node web; chips for encryption, LXMF, NomadNet,
+  RNode LoRa and transports; links to the YYC Reticulum page. Image
+  `docs/assets/yyc-reticulum-rns.webp`. Stylesheet `v=22`, script `v=21`.
 - Added a **Join YYC MeshCore** banner (after Krabs Lagoon) with the Bear Den Island
   artwork and the Calgary MeshCore radio defaults: 910.525 MHz, 62.5 kHz, SF7,
   CR 4/5, 22 dBm; links to the Calgary Configuration page (MeshCore Radio
