@@ -3819,6 +3819,18 @@ link, but it works. Come try it and help test it on the YYC MeshCore network.</p
 <p>The tunnel uses a shared channel secret. Ask for it in the
 <a href="https://t.me/meshtcalgary" rel="noopener" target="_blank">Mesh Calgary Telegram group</a>.</p>
 </div>
+<div class="admonition tip">
+<p class="admonition-title">How to test the bridge</p>
+<p>The bridge gateway deliberately passes contact and NomadNet announcements from
+its TCP side onto the MeshCore tunnel channel, so <strong>the channel always has
+some traffic</strong>. Once you're set up, the easiest test is simply to watch for
+incoming announces. If you hear them, your side is working.</p>
+<p><strong>What to expect for speed:</strong> it's a narrow pipe. In a local test, a 3 KB
+image took about <strong>3 minutes</strong> to arrive over the MeshCore infrastructure.
+Text pages and messages are much quicker. If you watch the MeshCore channel
+while a page loads, you'll see your client's request go out, then the tunnel
+sending the page content back.</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">Gotchas</p>
 <ul>
