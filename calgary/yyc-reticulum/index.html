@@ -3673,9 +3673,44 @@ RNode must match its radio settings exactly.</p>
 </thead>
 <tbody>
 <tr>
-<td>Area</td>
-<td>Deep SE Calgary</td>
-<td>West Calgary</td>
+<td>Type</td>
+<td>RNode LoRa</td>
+<td>RNode LoRa</td>
+</tr>
+<tr>
+<td>Hash</td>
+<td><code>09eb18c7cf58c75569dc3d87b04ca5ce</code></td>
+<td><code>b2c8c87c95c172f23f9e5c8b48b57682</code></td>
+</tr>
+<tr>
+<td>Transport ID</td>
+<td><code>1926cbaf4dd853f58303d09682912f9c</code></td>
+<td><code>f748cb7b4fc8506cab5859fd7c7c9a5e</code></td>
+</tr>
+<tr>
+<td>Transport</td>
+<td>Enabled</td>
+<td>Enabled</td>
+</tr>
+<tr>
+<td><strong>Location</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Coordinates</td>
+<td>50.90466, -113.94229</td>
+<td>51.07067, -114.18280</td>
+</tr>
+<tr>
+<td>Altitude</td>
+<td>10 m</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Radio</strong></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
 <td>Frequency</td>
@@ -3684,8 +3719,8 @@ RNode must match its radio settings exactly.</p>
 </tr>
 <tr>
 <td>Bandwidth</td>
-<td>125 kHz</td>
-<td>500 kHz</td>
+<td>125.0 kHz</td>
+<td>500.0 kHz</td>
 </tr>
 <tr>
 <td>Spreading factor</td>
@@ -3698,48 +3733,99 @@ RNode must match its radio settings exactly.</p>
 <td>4/5</td>
 </tr>
 <tr>
-<td>Transport</td>
-<td>Enabled</td>
-<td>Enabled</td>
+<td>Running</td>
+<td>—</td>
+<td>RNS 1.5.7</td>
 </tr>
 <tr>
-<td>Hash</td>
-<td><code>09eb18c7cf58c75569dc3d87b04ca5ce</code></td>
-<td><code>b2c8c87c95c172f23f9e5c8b48b57682</code></td>
+<td><strong>All parameters</strong></td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td>Transport ID</td>
-<td><code>1926cbaf4dd853f58303d09682912f9c</code></td>
-<td><code>f748cb7b4fc8506cab5859fd7c7c9a5e</code></td>
+<td>Interface type</td>
+<td>RNodeInterface</td>
+<td>RNodeInterface</td>
+</tr>
+<tr>
+<td>Path via</td>
+<td><code>bceb10a72210ef9afcd10c9647c7665d</code></td>
+<td><code>1185b1d3c0c343875d3124c0ee3cee85</code></td>
+</tr>
+<tr>
+<td><strong>Discovery</strong> (as of Dec 1, 2026)</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>First seen</td>
+<td>106 days ago</td>
+<td>28 days ago</td>
+</tr>
+<tr>
+<td>Last seen</td>
+<td>22 min ago</td>
+<td>40 min ago</td>
+</tr>
+<tr>
+<td>Announces</td>
+<td>2153</td>
+<td>112</td>
+</tr>
+<tr>
+<td>Announce rate</td>
+<td>0.879/h (every 1.1 h), healthy</td>
+<td>0.155/h (every 6.4 h), healthy</td>
+</tr>
+<tr>
+<td>Hops from rmap</td>
+<td>8 hops</td>
+<td>18 hops</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Auto-Discovery ✓</td>
+<td>Auto-Discovery ✓</td>
 </tr>
 </tbody>
 </table>
+<p>Discovery numbers change constantly. Check <a href="https://rmap.world" t="t">rmap.world</a>
+for live values.</p>
 <details class="example">
 <summary>rmap.world config for these nodes</summary>
-<p>Paste under <code>[interfaces]</code> in <code>~/.reticulum/config</code>, fill in your serial
-port and TX power, then restart Reticulum. Use only the block for the node
-you want to reach. One RNode can only be on one frequency at a time.</p>
-<div class="highlight"><pre><span></span><code><span class="c1"># Calgary Deep SE RNode Entrypoint</span>
-<span class="k">[[RNode LoRa Interface]]</span>
+<p>As published on rmap.world. Instructions: 1. Open your Reticulum config
+file. 2. Paste this configuration under the <code>[interfaces]</code> section. 3. Save
+the file and restart Reticulum. Use only the block for the node you want to
+reach. One RNode can only be on one frequency at a time.</p>
+<p><strong>Calgary Deep SE RNode Entrypoint</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">[[RNode LoRa Interface]]</span>
 <span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
 <span class="w">  </span><span class="na">enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">yes</span>
-<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span><span class="w">              </span><span class="c1"># e.g. /dev/ttyUSB0 (Linux) or COM3 (Windows)</span>
+<span class="w">  </span><span class="c1"># your serial port (Windows: COMx, Linux: /dev/ttyUSBx)</span>
+<span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span>
 <span class="w">  </span><span class="na">frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">915687000</span>
 <span class="w">  </span><span class="na">bandwidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">125000</span>
 <span class="w">  </span><span class="na">spreadingfactor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">8</span>
 <span class="w">  </span><span class="na">codingrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
-<span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span><span class="w">           </span><span class="c1"># set your own; not announced by the remote node</span>
-
-<span class="c1"># Spot 0001</span>
-<span class="k">[[RNode LoRa Interface]]</span>
+<span class="w">  </span><span class="c1"># TX power is not announced by the remote node, set your own</span>
+<span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span>
+<span class="w">  </span><span class="c1"># Radio parameters as published on RMAP, rounded to the nearest kHz.</span>
+<span class="w">  </span><span class="c1"># They have to match the node you want to reach.</span>
+</code></pre></div>
+<p><strong>Spot 0001</strong></p>
+<div class="highlight"><pre><span></span><code><span class="k">[[RNode LoRa Interface]]</span>
 <span class="w">  </span><span class="na">type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">RNodeInterface</span>
 <span class="w">  </span><span class="na">enabled</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">yes</span>
+<span class="w">  </span><span class="c1"># your serial port (Windows: COMx, Linux: /dev/ttyUSBx)</span>
 <span class="w">  </span><span class="na">port</span><span class="w"> </span><span class="o">=</span>
 <span class="w">  </span><span class="na">frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">914200000</span>
 <span class="w">  </span><span class="na">bandwidth</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">500000</span>
 <span class="w">  </span><span class="na">spreadingfactor</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">10</span>
 <span class="w">  </span><span class="na">codingrate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">5</span>
+<span class="w">  </span><span class="c1"># TX power is not announced by the remote node, set your own</span>
 <span class="w">  </span><span class="na">txpower</span><span class="w"> </span><span class="o">=</span>
+<span class="w">  </span><span class="c1"># Radio parameters as published on RMAP, rounded to the nearest kHz.</span>
+<span class="w">  </span><span class="c1"># They have to match the node you want to reach.</span>
 </code></pre></div>
 </details>
 <h2 id="gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime<a class="headerlink" href="#gateway-setup-lora-airtime" title="Permanent link">&para;</a></h2>
