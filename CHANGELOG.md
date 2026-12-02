@@ -25,6 +25,11 @@ Newest changes are listed first.
   series (gateway/transport, public entrypoints, internal/boundary interface
   modes, airtime caps, testing tips); added Columba and MeshChatX to Apps & Tools.
 - Added a note to the Radio Settings example config about using `mode = internal`.
+- Radio Settings: both candidate frequencies listed side by side (915.6875 MHz /
+  `915687500` and 915.687 MHz / `915687000`) with a "not decided yet" warning.
+- Added **Put your node on the map (rmap.world)**: how to list a node on rmap.world.
+- Added **Canadian gateway: ECCE Collective** (Greater Toronto Area): NomadNet
+  address and TCP (rns.eccecipher.ca:4242) and I2P config, with `mode = boundary`.
 
 ### New banners
 - Added a **YYC Meshtastic LIVE Map** banner (YYCmesh.com, teal, animated mesh map)

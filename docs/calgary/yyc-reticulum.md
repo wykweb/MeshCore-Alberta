@@ -115,12 +115,19 @@ There is **no agreed YYC standard yet**. All RNodes must use the same settings t
 hear each other, so check with the local group before you pick. Settings
 currently in use around Calgary:
 
-| Setting | In use locally |
-|---|---|
-| Frequency | 915.6875 MHz (also seen: 915.000 MHz) |
-| Bandwidth | 125 kHz |
-| Spreading factor | 8 |
-| Coding rate | 5 |
+| Setting | Option A | Option B | Config value |
+|---|---|---|---|
+| Frequency | 915.6875 MHz | 915.687 MHz | `915687500` (A) or `915687000` (B) |
+| Bandwidth | 125 kHz | 125 kHz | `125000` |
+| Spreading factor | 8 | 8 | `8` |
+| Coding rate | 5 | 5 | `5` |
+
+!!! warning "Frequency not decided yet"
+
+    Both frequencies above are being discussed locally, and the group hasn't
+    settled on one yet. They're only 500 Hz apart, but RNodes must use **exactly**
+    the same frequency to hear each other, so confirm with the local group before
+    you set yours. (915.000 MHz has also been seen in use.)
 
 !!! example "Example: RNode over WiFi in `~/.reticulum/config`"
 
@@ -136,7 +143,7 @@ currently in use around Calgary:
       type = RNodeInterface
       interface_enabled = True
       port = tcp://192.168.1.157
-      frequency = 915687500
+      frequency = 915687500   # or 915687000; see above
       bandwidth = 125000
       txpower = 7
       spreadingfactor = 8
@@ -188,6 +195,40 @@ walk-through.
   `mode = gateway` and turn on the `announce_rate_*` limits. Any interface open to
   strangers needs rate limiting to avoid announce flooding.
 
+### Canadian gateway: ECCE Collective
+
+The **ECCE Collective** runs a Reticulum gateway node in the Greater Toronto Area
+(with a LoRa mesh on the way) and invites Canadian nodes to connect to it
+directly. That lowers latency for Canadian Reticulum users and links Canadian
+networks together without routing through American nodes.
+
+- **NomadNet site:** `325b47effe43db0040d7216f76760f84:/page/index.mu`
+- **TCP and I2P config** to paste under `[interfaces]` in `~/.reticulum/config`:
+
+```ini
+[[___ecce_collective_gateway__]]
+  type = BackboneInterface
+  enabled = yes
+  remote = rns.eccecipher.ca
+  target_port = 4242
+  transport_identity = ce7b54f58e0dc6c93c060714e676093c
+  mode = boundary
+
+[[___ecce_collective_i2p_gateway__]]
+  type = I2PInterface
+  enabled = yes
+  peer = yfkzqqe43e6uhe546fachvawpgf4woasmlgs2lj43id5se7gmorq
+  mode = boundary
+  # Note: I2P must be running on your system
+```
+
+!!! note
+
+    `mode = boundary` is our addition, not part of the ECCE Collective's
+    original config. It keeps announces from this wider network off your local
+    LoRa radio (see the next section). Leave it out if your node has no LoRa
+    interface.
+
 ### Protect LoRa airtime with interface modes
 
 A transport node relays every announce it hears to every interface. Connect to a
@@ -227,6 +268,28 @@ network's announce chatter stops at the boundary instead of flooding your radio.
       facing the wider network.
     - Setting `discoverable = yes` without a `mode` quietly switches the interface
       to `access_point` (radio interfaces) or `gateway` (everything else).
+
+### Put your node on the map (rmap.world)
+
+Once your Reticulum node is up, add it to
+[rmap.world](https://rmap.world){ target="_blank" rel="noopener" }, a live map of Reticulum nodes (backbones,
+RNode LoRa radios, NomadNet pages, propagation nodes and more). There is no
+sign-up; nodes are found automatically from their announces.
+
+1. In `~/.reticulum/config`, add `static_transport_identity = yes` under
+   `[reticulum]`.
+2. Add `discoverable = yes` to the interface you want listed.
+3. On rmap.world, use **Copy Configuration** and paste that snippet under
+   `[interfaces]`.
+4. Save the file and restart Reticulum. Your node appears on the map
+   automatically.
+
+!!! warning
+
+    Keep your announce rate reasonable: flooding can get a node blacklisted.
+    rmap.world only accepts the official Python version of Reticulum. Also note
+    that `discoverable = yes` without an explicit `mode` changes the interface's
+    mode (see **Easy mistakes with modes** above).
 
 ### More LoRa tips
 

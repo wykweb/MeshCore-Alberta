@@ -3523,6 +3523,13 @@ Replace the IP with the address your router gave the RNode.</p>
 </code></pre></div>
 <p>Check it with <code>rnstatus</code>. Both interfaces should show <strong>Status: Up</strong>.</p>
 </div>
+<div class="admonition note">
+<p class="admonition-title">Interface mode</p>
+<p>This example uses the default interface mode. If your node runs as a
+transport gateway connected to public networks, add <code>mode = internal</code> to both
+interfaces above to protect your LoRa airtime. See
+<a href="#gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime</a>.</p>
+</div>
 <h2 id="gateway-setup-lora-airtime">Gateway Setup &amp; LoRa Airtime<a class="headerlink" href="#gateway-setup-lora-airtime" title="Permanent link">&para;</a></h2>
 <p>Key takeaways from codemonkeybr's home Reticulum series
 (<a href="https://codemonkeybr.github.io/posts/reticulum-gateway-fundamentals/" rel="noopener" target="_blank">1</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-lora-gateway/" rel="noopener" target="_blank">2</a>, <a href="https://codemonkeybr.github.io/posts/reticulum-interface-modes/" rel="noopener" target="_blank">3</a>). Read the posts for the full
