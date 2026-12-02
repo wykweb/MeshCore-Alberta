@@ -1,7 +1,8 @@
 // Adds the buttons shown at the top of every page, under the page title:
 //  00. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den), first.
 //  0. The MeshMonitoring.com banner with its logo.
-//  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar.
+//  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
+//      LIVE Corescope, LIVE BEACON and YYC.MeshMapper.net map banners.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab.
 //  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners.
 //  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
@@ -257,6 +258,85 @@
     });
   }
 
+  // Live map banners in the same style as the Carto banner, with their own icon and colours.
+  function mapBanner(o) {
+    var a = document.createElement("a");
+    a.className = "carto-banner " + o.theme;
+    a.href = o.href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="carto-banner__map" aria-hidden="true">' + o.icon + "</span>" +
+      '<span class="carto-banner__text">' + o.badge +
+      '<span class="carto-banner__title">' + o.title + "</span>" +
+      '<span class="carto-banner__sub">' + o.sub + "</span>" +
+      "</span>" +
+      '<span class="carto-banner__cta">' + o.cta + "</span>";
+    return a;
+  }
+
+  var LIVE_BADGE = '<span class="carto-banner__live"><span class="carto-banner__dot"></span>LIVE</span>';
+
+  function corescopeBanner() {
+    return mapBanner({
+      theme: "map-banner--corescope",
+      href: "https://corescopeyyc.meshmonitoring.com/#/live",
+      badge: LIVE_BADGE,
+      title: "LIVE Corescope Map",
+      sub: "MeshCore YYC Network: live traffic on the Corescope map",
+      cta: "Open Corescope →",
+      icon:
+        '<svg class="radar" viewBox="0 0 64 64">' +
+        '<circle class="radar__ring" cx="32" cy="32" r="28"/>' +
+        '<circle class="radar__ring" cx="32" cy="32" r="19"/>' +
+        '<circle class="radar__ring" cx="32" cy="32" r="10"/>' +
+        '<path class="radar__cross" d="M32 4V60M4 32H60"/>' +
+        '<g class="radar__sweep"><path d="M32 32L32 4A28 28 0 0 1 56.2 18Z"/></g>' +
+        '<circle class="radar__blip radar__blip--1" cx="44" cy="20" r="2.4"/>' +
+        '<circle class="radar__blip radar__blip--2" cx="20" cy="40" r="2.4"/>' +
+        '<circle class="radar__blip radar__blip--3" cx="41" cy="44" r="2.4"/>' +
+        '<circle class="radar__core" cx="32" cy="32" r="2.2"/>' +
+        "</svg>"
+    });
+  }
+
+  function beaconBanner() {
+    return mapBanner({
+      theme: "map-banner--beacon",
+      href: "https://live.meshcore.ca/?iata=YYC&tab=Map",
+      badge: LIVE_BADGE,
+      title: "LIVE BEACON Map",
+      sub: "MeshCore YYC Network: live traffic on the BEACON map",
+      cta: "Open BEACON →",
+      icon:
+        '<svg class="lighthouse" viewBox="0 0 64 64">' +
+        '<g class="lighthouse__beam"><path d="M32 22L2 14V30Z"/><path d="M32 22L62 14V30Z"/></g>' +
+        '<path class="lighthouse__roof" d="M26.5 18L32 12L37.5 18Z"/>' +
+        '<rect class="lighthouse__lamp" x="27.5" y="18" width="9" height="7" rx="1"/>' +
+        '<path class="lighthouse__tower" d="M27 56L29 26H35L37 56Z"/>' +
+        '<path class="lighthouse__stripe" d="M28.2 38H35.8L36.3 45H27.7Z"/>' +
+        '<path class="lighthouse__sea" d="M6 58Q12 54 18 58T30 58T42 58T54 58T62 58"/>' +
+        "</svg>"
+    });
+  }
+
+  function meshMapperBanner() {
+    return mapBanner({
+      theme: "map-banner--meshmapper",
+      href: "https://yyc.meshmapper.net/?preset=all&m=std&l=rep.rcov.nz&cm=std&lat=51.06003&lon=-114.10402&zoom=10.40",
+      badge: '<span class="carto-banner__live map-banner__tag">#wardriving</span>',
+      title: "YYC.MeshMapper.net",
+      sub: "YYC MeshCore Wardriving Map: repeater coverage around Calgary",
+      cta: "Open MeshMapper →",
+      icon:
+        '<span class="mm-logo">' +
+        '<span class="mm-logo__ring"></span><span class="mm-logo__ring mm-logo__ring--2"></span>' +
+        '<img src="https://yyc.meshmapper.net/img/mm-rm-small.png" alt="" width="64" height="64" ' +
+        'onerror="this.parentNode.classList.add(\'mm-logo--fallback\');this.remove()">' +
+        "</span>"
+    });
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -277,8 +357,14 @@
     banner.insertAdjacentElement("afterend", bar);
     var carto = cartoBanner();
     bar.insertAdjacentElement("afterend", carto);
+    var corescope = corescopeBanner();
+    carto.insertAdjacentElement("afterend", corescope);
+    var beacon = beaconBanner();
+    corescope.insertAdjacentElement("afterend", beacon);
+    var meshMapper = meshMapperBanner();
+    beacon.insertAdjacentElement("afterend", meshMapper);
     var krabs = krabsBanner();
-    carto.insertAdjacentElement("afterend", krabs);
+    meshMapper.insertAdjacentElement("afterend", krabs);
     var calgaryMesh = calgaryMeshBanner(home);
     krabs.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = canadaMeshBanner(home);
