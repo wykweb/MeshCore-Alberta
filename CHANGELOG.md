@@ -52,6 +52,11 @@ Newest changes are listed first.
   a 3 KB image took about 3 minutes in a local test).
 
 ### New banners
+- Added a **Join YYC MeshCore** banner (after Krabs Lagoon) with the Bear Den Island
+  artwork and the Calgary MeshCore radio defaults: 910.525 MHz, 62.5 kHz, SF7,
+  CR 4/5, 22 dBm; links to the Calgary Configuration page (MeshCore Radio
+  Defaults). Image `docs/assets/yyc-meshcore-island.webp`. Stylesheet `v=21`,
+  script `v=20`.
 - Added a **Join Meshtastic Canadaverse** banner (after Canada Mesh Lagoon) with the
   Canadaverse artwork and MQTT settings: key AQ== (default public key), LongFast, region US, root
   topic msh/CA/{province} (case sensitive), server mqtt.mt.gt, username meshdev,
