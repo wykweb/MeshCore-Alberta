@@ -474,6 +474,42 @@
     return a;
   }
 
+  // MeshMonitoring.com Lagoon Chat Rooms: crab radio operator, rising bubbles.
+  function lagoonChatBanner(home) {
+    var rooms = [
+      "Meshtastic YYC Channels",
+      "Meshtastic Canadaverse Channels",
+      "Meshtastic USA Channels",
+      "MeshCore YYC & Canada Channels"
+    ];
+    var bubbles = "";
+    for (var i = 0; i < 10; i++) {
+      bubbles += '<i style="--x:' + (6 + i * 9.5) + '%;--d:' + (5 + (i % 4) * 1.6) +
+        's;--w:' + (5 + (i % 3) * 4) + 'px;--t:' + (i * 0.7) + 's"></i>';
+    }
+    var a = document.createElement("a");
+    a.className = "lc-banner";
+    a.href = "https://lagoonchat.meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="lc-banner__waves" aria-hidden="true"></span>' +
+      '<span class="lc-banner__bubbles" aria-hidden="true">' + bubbles + "</span>" +
+      '<span class="lc-banner__art">' +
+      '<img src="' + home + 'assets/lagoon-chat-logo.webp" alt="Krabs Lagoon Chat Room logo" width="160" height="181">' +
+      "</span>" +
+      '<span class="lc-banner__text">' +
+      '<span class="lc-banner__live"><span class="lc-banner__dot"></span>LIVE CHAT</span>' +
+      '<span class="lc-banner__title">MeshMonitoring.com Lagoon Chat Rooms</span>' +
+      '<span class="lc-banner__sub">Read live mesh channel chatter from Calgary, Canada and the USA in one lagoon</span>' +
+      '<span class="lc-banner__rooms">' +
+      rooms.map(function (r) { return "<span>🦀 " + r + "</span>"; }).join("") +
+      "</span>" +
+      "</span>" +
+      '<span class="lc-banner__cta">Dive in ↗</span>';
+    return a;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -486,7 +522,9 @@
     var bar = liveBar();
 
     if (title) {
-      title.insertAdjacentElement("afterend", bearspaw);
+      var lagoonChat = lagoonChatBanner(home);
+    title.insertAdjacentElement("afterend", lagoonChat);
+    lagoonChat.insertAdjacentElement("afterend", bearspaw);
     } else {
       article.insertBefore(bearspaw, article.firstChild);
     }
