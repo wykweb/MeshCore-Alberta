@@ -3,6 +3,15 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-12-02
+
+### YYC Mesh Links
+- Added **MeshMonitoring.com Krabs Lagoon Chat Room** (Meshtastic YYC, Meshtastic
+  Canadaverse, Meshtastic USA & MeshCore YYC, https://lagoonchat.meshmonitoring.com/)
+  to every section of the YYC Mesh Links page: Mesh & Various Custom Dashboards,
+  YYC MeshCore, YYC Meshtastic, Canadaverse, and Custom Mesh Firmware & Custom
+  Mesh Dashboards. Opens in a new tab.
+
 ## 2026-12-01
 
 ### New page: YYC Reticulum
@@ -302,7 +311,7 @@ Newest changes are listed first.
 - Fixed the custom domain in `.github/workflows/deploy.yml`
   (was `meshcore.ca`, now `albertamesh.ca`).
 
-## YYC Mesh Links page: full link list (as of 2026-12-01)
+## YYC Mesh Links page: full link list (as of 2026-12-02)
 
 Every link on https://albertamesh.ca/calgary/yyc-mesh-links/ by section.
 All links open in a new browser tab.
@@ -310,26 +319,35 @@ All links open in a new browser tab.
 ### Mesh & Various Custom Dashboards
 
 - MeshMonitoring.com: https://meshmonitoring.com/
-- MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic
+- MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels
+- MeshcoreCanada.ca: https://meshcore.ca/
 - Canadian NEWS Dashboard: https://cannewsdash.com/
 - MeshMonitor - Monitoring the Mesh: https://meshmonitor.meshmonitoring.com
-- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes
+- Canadaverse Potato Mesh: https://potato.meshradionetworks.com/
+- Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation
 - MeshView.world - MeshViewWorld Instances: https://meshview.world/static/instances.html
 - MeshView MeshMonitoring.com (Canada & USA): https://meshview2.meshmonitoring.com
 - MeshView Canadaverse (Canada): https://ca.meshmonitoring.com
 - MeshView Calgary-YYCmesh Zapp Mobile (Canada): https://yycmesh.meshmonitoring.com
 - MeshView YYC-Calgary, AB WYK0 (Canada): https://yyc.meshmonitoring.com
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
-- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
+- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
 - MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
-- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/
+- CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
 - Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
 - Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
+- MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC: https://lagoonchat.meshmonitoring.com/
 
 ### YYC MeshCore
 
@@ -353,11 +371,20 @@ All links open in a new browser tab.
 - YYC Meshtastic & YYC MeshCore MeshMonitor: https://yycmeshview.meshmonitoring.com
 - YYC MeshCore Corescope LIVE Channels: https://corescopeyyc.meshmonitoring.com/#/channels/%23bot
 - MeshCore YYC Corescope LIVE Map (backup): https://corescope.meshmonitoring.com/#/live
-- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
-- MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes
+- Canadaverse Potato Mesh: https://potato.meshradionetworks.com/
+- Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic
+- MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels
+- MeshcoreCanada.ca: https://meshcore.ca/
 - Carto LIVE MeshCore YYC Map - Visit MeshCore YYC Carto: https://cartoyyc.meshmonitoring.com/
-- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/
+- CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
+- MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC: https://lagoonchat.meshmonitoring.com/
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
 - Beacon MeshCore YYC LIVE Map: https://live.meshcore.ca/?iata=YYC&tab=Map
 - Beacon MeshCore Canada LIVE Map: https://live.meshcore.ca/?tab=Map
@@ -367,39 +394,66 @@ All links open in a new browser tab.
 - YYCmesh.com - Custom YYC Meshtastic Network: https://yycmesh.com/about
 - MeshView - MeshMonitoring.com (USA): https://meshview2.meshmonitoring.com/chat
 - MeshView - Canadaverse (Canada): https://ca.meshmonitoring.com/chat
-- MeshView - Calgary: https://yycmesh.meshmonitoring.com/chat (also: YYC Mesh - Observer Zapp Mobile: https://yycmesh.meshmonitoring.com/)
-- MeshView YYC - Calgary: https://yyc.meshmonitoring.com/chat (also: YYC Mesh - Observer WYK0 bot: https://yyc.meshmonitoring.com/)
+- MeshView - Calgary: https://yycmesh.meshmonitoring.com/chat
+- YYC Mesh - Observer Zapp Mobile: https://yycmesh.meshmonitoring.com/
+- MeshView YYC - Calgary: https://yyc.meshmonitoring.com/chat
+- YYC Mesh - Observer WYK0 bot: https://yyc.meshmonitoring.com/
 - MeshView World: https://meshview.world/static/instances.html
-- MeshSense Global Map: https://meshsense.affirmatech.com/ (also: MeshSense YYC: https://meshsense.meshmonitoring.com/)
+- MeshSense Global Map: https://meshsense.affirmatech.com/
+- MeshSense YYC: https://meshsense.meshmonitoring.com/
 - YYC MeshMonitor: https://yycmeshmonitor.meshmonitoring.com
-- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now (login: guest / guest)
+- Grafana Meshtastic Metrics Exporter - YYCmesh: https://mme.meshmonitoring.com/d/edqkge9mf7v28g/main-dashboard?orgId=1&refresh=5s&from=now-24h&to=now
 - Canadaverse Meshtastic MeshSense - WYK1: https://meshsense.meshmonitoring.com/
-- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes
+- Canadaverse Potato Mesh: https://potato.meshradionetworks.com/
+- Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
-- MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic
+- MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels
+- MeshcoreCanada.ca: https://meshcore.ca/
 - Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
 - Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
 - Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
+- MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC: https://lagoonchat.meshmonitoring.com/
 
 ### Canadaverse
 
 - Canadaverse - Meshtastic: https://wiki.mt.gt/
 - Canadaverse - MeshCore: https://canadaverse.org/
-- MeshCore Canada: https://meshcore.ca/ (also: Live Map - YYC: https://live.meshcore.ca/?iata=YYC&tab=Map)
+- MeshCore Canada: https://meshcore.ca/
+- Live Map - YYC: https://live.meshcore.ca/?iata=YYC&tab=Map
 - Canadaverse Meshtastic & MeshCore MeshMonitor: https://meshmonitor.meshmonitoring.com
-- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes (also: Canadaverse Potato Mesh: https://potato.meshradionetworks.com/) (also: Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation)
+- Potato Mesh Federation Dashboard: https://potato.meshradionetworks.com/nodes
+- Canadaverse Potato Mesh: https://potato.meshradionetworks.com/
+- Potato Mesh Networks Federation Dashboard: https://potatomesh.net/federation
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
-- MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic
+- MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels
+- MeshcoreCanada.ca: https://meshcore.ca/
 - Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels: https://interlinkradio.weebly.com/
-- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/ (also: CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/)
+- CartoLite · MeshCore Canada LIVE: https://carto.canadaverse.org/
+- CartoLite · MeshCore Canada LIVE Terminal: https://carto.canadaverse.org/terminal/
 - Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
+- MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC: https://lagoonchat.meshmonitoring.com/
 
 ### Custom Mesh Firmware & Custom Mesh Dashboards
 
 - Mesh RF - MQTT decoding, filtering, queuing and private Meshtastic RF delivery: https://meshrf.meshmonitoring.com/history
 - WYKWEB GitHub: https://github.com/wykweb
-- MeshDash: https://meshdash.meshmonitoring.com/ (also: Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic) (also: Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic) (also: MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels) (also: MeshcoreCanada.ca: https://meshcore.ca/)
+- MeshDash: https://meshdash.meshmonitoring.com/
+- Meshtastic YYC: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic Canadaverse: https://meshdash.meshmonitoring.com/#traffic
+- Meshtastic USA: https://meshdash.meshmonitoring.com/#traffic
+- MeshCore YYC + MeshCore Canada: https://meshdash.meshmonitoring.com/#mc-channels
+- MeshcoreCanada.ca: https://meshcore.ca/
 - YYC Krabs Lagoon - MeshCore YYC network snapshot: https://krabsyyc.meshmonitoring.com
 - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/
 - Calgary Mesh - Custom YYC Meshtastic Lagoon: https://bearclawyyc.meshmonitoring.com/
 - Canada Mesh Lagoon - Canadaverse Meshtastic: https://canadamesh.meshmonitoring.com
+- MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC: https://lagoonchat.meshmonitoring.com/
