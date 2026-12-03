@@ -1774,3 +1774,92 @@
 /* Welcome page title: three linked names */
 .md-typeset h1.home-title a { color: inherit; text-decoration: none; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
 .md-typeset h1.home-title a:hover, .md-typeset h1.home-title a:focus { color: var(--md-accent-fg-color); border-bottom-color: currentColor; }
+
+/* MeshMonitoring.com Lagoon Chat Rooms banner (top of every page) */
+.md-typeset a.lc-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 0 0 1rem;
+  padding: 0.9rem 1.2rem 0.9rem 0.9rem;
+  overflow: hidden;
+  border: 2px solid #c8963e;
+  border-radius: 1rem;
+  color: #fff;
+  text-decoration: none;
+  background:
+    radial-gradient(ellipse 60% 90% at 20% 0%, rgb(80 240 230 / 35%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 95% 110%, rgb(255 90 60 / 28%), transparent 70%),
+    linear-gradient(180deg, #0b6f7a 0%, #08485f 55%, #062a3f 100%);
+  box-shadow: 0 0 0 3px rgb(200 150 62 / 25%), 0 0 1.4rem rgb(64 224 208 / 35%);
+  transition: transform .25s, box-shadow .25s;
+}
+.md-typeset a.lc-banner:hover,
+.md-typeset a.lc-banner:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 3px rgb(200 150 62 / 45%), 0 0 2.2rem rgb(64 224 208 / 60%);
+}
+.lc-banner__waves {
+  position: absolute; inset: -40% -10% auto; height: 120%;
+  background:
+    repeating-radial-gradient(circle at 30% 0%, rgb(255 255 255 / 7%) 0 2px, transparent 2px 22px);
+  animation: lc-caustics 12s linear infinite;
+  pointer-events: none;
+}
+@keyframes lc-caustics { to { transform: translateX(8%) translateY(4%); } }
+.lc-banner__bubbles { position: absolute; inset: 0; pointer-events: none; }
+.lc-banner__bubbles i {
+  position: absolute; bottom: -12px; left: var(--x);
+  width: var(--w); height: var(--w); border-radius: 50%;
+  border: 1px solid rgb(200 255 255 / 70%);
+  background: radial-gradient(circle at 30% 30%, rgb(255 255 255 / 70%), rgb(140 240 255 / 15%) 60%);
+  animation: lc-bubble var(--d) ease-in infinite; animation-delay: var(--t);
+  opacity: 0;
+}
+@keyframes lc-bubble {
+  0% { transform: translate(0, 0); opacity: 0; }
+  15% { opacity: .9; }
+  50% { transform: translate(6px, -70px); }
+  100% { transform: translate(-4px, -170px); opacity: 0; }
+}
+.lc-banner__art, .lc-banner__text, .lc-banner__cta { position: relative; z-index: 1; }
+.lc-banner__art { flex: 0 0 auto; animation: lc-bob 4s ease-in-out infinite; }
+.lc-banner__art img {
+  display: block; width: 8rem; height: auto;
+  filter: drop-shadow(0 0.4rem 0.6rem rgb(0 0 0 / 50%)) drop-shadow(0 0 0.6rem rgb(64 224 208 / 45%));
+}
+@keyframes lc-bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-0.35rem) rotate(2deg); } }
+.lc-banner__text { flex: 1 1 auto; display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.lc-banner__live {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: .35rem;
+  padding: .1rem .55rem; border-radius: 999px; font-size: .6rem; font-weight: 800; letter-spacing: .08em;
+  background: rgb(255 70 50 / 85%); color: #fff;
+}
+.lc-banner__dot { width: .45rem; height: .45rem; border-radius: 50%; background: #fff; animation: lc-blink 1.2s ease-in-out infinite; }
+@keyframes lc-blink { 50% { opacity: .2; } }
+.lc-banner__title {
+  font-size: 1.05rem; font-weight: 800; line-height: 1.25;
+  color: #fff7d6; text-shadow: 0 2px 0 #7a4a12, 0 0 .8rem rgb(255 200 90 / 55%);
+}
+.lc-banner__sub { font-size: .72rem; color: #c9fbff; }
+.lc-banner__rooms { display: flex; flex-wrap: wrap; gap: .35rem; }
+.lc-banner__rooms span {
+  padding: .15rem .55rem; border-radius: 999px; font-size: .64rem; font-weight: 600;
+  background: rgb(0 30 45 / 55%); border: 1px solid rgb(200 150 62 / 70%); color: #fff;
+}
+.lc-banner__cta {
+  flex: 0 0 auto; padding: .55rem 1rem; border-radius: 999px; font-weight: 800; font-size: .78rem;
+  background: linear-gradient(180deg, #ff6a4d, #e2412b); color: #fff;
+  border: 2px solid #c8963e; box-shadow: 0 0 .9rem rgb(255 100 70 / 55%);
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset a.lc-banner { flex-direction: column; text-align: center; padding: 1rem .9rem; }
+  .lc-banner__live { align-self: center; }
+  .lc-banner__rooms { justify-content: center; }
+  .lc-banner__art img { width: 7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lc-banner__waves, .lc-banner__bubbles i, .lc-banner__art, .lc-banner__dot { animation: none; }
+  .lc-banner__bubbles { display: none; }
+}

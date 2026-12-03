@@ -5,6 +5,14 @@ Newest changes are listed first.
 
 ## 2026-12-02
 
+### New banner: Lagoon Chat Rooms
+- Added a **MeshMonitoring.com Lagoon Chat Rooms** banner at the very top of every
+  page (above Bearspaw Den) with the Krabs radio-operator logo, rising bubbles and a
+  LIVE CHAT badge. Rooms: Meshtastic YYC Channels, Meshtastic Canadaverse Channels,
+  Meshtastic USA Channels, MeshCore YYC & Canada Channels. Opens
+  https://lagoonchat.meshmonitoring.com/ in a new tab. Image
+  `docs/assets/lagoon-chat-logo.webp`. Stylesheet `v=25`, script `v=22`.
+
 ### YYC Mesh Links
 - Added **MeshMonitoring.com Krabs Lagoon Chat Room** (Meshtastic YYC, Meshtastic
   Canadaverse, Meshtastic USA & MeshCore YYC, https://lagoonchat.meshmonitoring.com/)
