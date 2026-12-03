@@ -5,6 +5,12 @@ Newest changes are listed first.
 
 ## 2026-12-03
 
+### New banner: YYC MeshMonitor
+- Added a **YYC MeshMonitor** banner ("One dashboard. Every mesh.") after Potato
+  Mesh YYC, with an animated dashboard icon; opens
+  https://meshmonitor.meshmonitoring.com/unified/messages in a new tab.
+  Stylesheet `v=27`, script `v=24`.
+
 ### New banner: Potato Mesh YYC
 - Added a **Potato Mesh YYC** banner on every page (after the YYC Meshtastic LIVE
   Map banner) with the Potato Mesh logo (`docs/assets/potatomesh-logo.svg`). The
