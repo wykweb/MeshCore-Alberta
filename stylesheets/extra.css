@@ -1905,3 +1905,34 @@
 @media (prefers-reduced-motion: reduce) {
   .md-typeset .potato-logo img, .md-typeset .potato-logo__sprout { animation: none; }
 }
+
+/* YYC MeshMonitor banner (carto-banner theme) */
+.md-typeset a.carto-banner.map-banner--meshmonitor {
+  border-color: rgb(77 163 255 / 60%);
+  background:
+    radial-gradient(ellipse 55% 85% at 10% 10%, rgb(77 163 255 / 25%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 95% 110%, rgb(0 230 180 / 20%), transparent 70%),
+    linear-gradient(160deg, #060d1f, #0c1b3a 55%, #08303a);
+  box-shadow: 0 0 1.1rem rgb(77 163 255 / 25%);
+}
+.md-typeset a.carto-banner.map-banner--meshmonitor:hover,
+.md-typeset a.carto-banner.map-banner--meshmonitor:focus { box-shadow: 0 0 1.9rem rgb(77 163 255 / 50%); }
+.md-typeset .map-banner--meshmonitor .carto-banner__live { background: rgb(77 163 255 / 22%); color: #bfe0ff; border: 1px solid rgb(77 163 255 / 60%); }
+.md-typeset .map-banner--meshmonitor .carto-banner__title { text-shadow: 0 0 0.6rem rgb(77 163 255 / 60%); }
+.md-typeset .map-banner--meshmonitor .carto-banner__sub { color: #bfe0ff; }
+.md-typeset .map-banner--meshmonitor .carto-banner__cta { background: linear-gradient(90deg, #4da3ff, #00e6b4); color: #061226; box-shadow: 0 0 0.8rem rgb(77 163 255 / 60%); }
+.md-typeset .mmon__frame { fill: #0a1630; stroke: #4da3ff; stroke-width: 2; }
+.md-typeset .mmon__panel { fill: rgb(77 163 255 / 35%); animation: mmon-blink 3s ease-in-out infinite; }
+.md-typeset .mmon__panel--2 { animation-delay: .7s; fill: rgb(0 230 180 / 40%); }
+.md-typeset .mmon__panel--3 { animation-delay: 1.4s; }
+.md-typeset .mmon__wave {
+  fill: none; stroke: #00e6b4; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round;
+  stroke-dasharray: 70; animation: mmon-trace 2.4s linear infinite;
+}
+.md-typeset .mmon__stand { fill: none; stroke: #4da3ff; stroke-width: 2; stroke-linejoin: round; }
+.md-typeset .mmon__led { fill: #39ff14; animation: mmon-blink 1.2s ease-in-out infinite; }
+@keyframes mmon-trace { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+@keyframes mmon-blink { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .mmon__panel, .md-typeset .mmon__wave, .md-typeset .mmon__led { animation: none; }
+}
