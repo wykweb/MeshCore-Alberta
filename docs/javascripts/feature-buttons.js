@@ -510,6 +510,34 @@
     return a;
   }
 
+  // Potato Mesh YYC: main banner links to the site, plus a separate Nodes pill.
+  function potatoMeshBanner(home) {
+    var wrap = document.createElement("div");
+    wrap.className = "potato-wrap";
+    var banner = mapBanner({
+      theme: "map-banner--potato",
+      href: "https://potato.meshradionetworks.com/",
+      badge: LIVE_BADGE,
+      title: "Potato Mesh YYC",
+      sub: "Live Meshtastic nodes, chat and map for Calgary and Canadaverse",
+      cta: "Open Potato Mesh →",
+      icon:
+        '<span class="potato-logo">' +
+        '<span class="potato-logo__sprout"></span>' +
+        '<img src="' + home + 'assets/potatomesh-logo.svg" alt="Potato Mesh logo" width="72" height="72">' +
+        "</span>"
+    });
+    var nodes = document.createElement("a");
+    nodes.className = "potato-wrap__nodes";
+    nodes.href = "https://potato.meshradionetworks.com/nodes";
+    nodes.target = "_blank";
+    nodes.rel = "noopener";
+    nodes.textContent = "🥔 Nodes ↗";
+    wrap.appendChild(banner);
+    wrap.appendChild(nodes);
+    return wrap;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -540,8 +568,10 @@
     beacon.insertAdjacentElement("afterend", meshMapper);
     var yycMeshMap = yycMeshMapBanner();
     meshMapper.insertAdjacentElement("afterend", yycMeshMap);
+    var potato = potatoMeshBanner(home);
+    yycMeshMap.insertAdjacentElement("afterend", potato);
     var krabs = krabsBanner();
-    yycMeshMap.insertAdjacentElement("afterend", krabs);
+    potato.insertAdjacentElement("afterend", krabs);
     var joinMeshCore = joinYycMeshCoreBanner(home);
     krabs.insertAdjacentElement("afterend", joinMeshCore);
     var joinReticulum = joinYycReticulumBanner(home);

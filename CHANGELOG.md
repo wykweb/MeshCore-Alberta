@@ -3,6 +3,15 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-12-03
+
+### New banner: Potato Mesh YYC
+- Added a **Potato Mesh YYC** banner on every page (after the YYC Meshtastic LIVE
+  Map banner) with the Potato Mesh logo (`docs/assets/potatomesh-logo.svg`). The
+  banner opens https://potato.meshradionetworks.com/ and a small **Nodes** pill
+  opens https://potato.meshradionetworks.com/nodes, both in a new tab.
+  Stylesheet `v=26`, script `v=23`.
+
 ## 2026-12-02
 
 ### New banner: Lagoon Chat Rooms

@@ -1863,3 +1863,45 @@
   .lc-banner__waves, .lc-banner__bubbles i, .lc-banner__art, .lc-banner__dot { animation: none; }
   .lc-banner__bubbles { display: none; }
 }
+
+/* Potato Mesh YYC banner (carto-banner theme + Nodes pill) */
+.md-typeset .potato-wrap { position: relative; }
+.md-typeset a.carto-banner.map-banner--potato {
+  border-color: rgb(134 223 160 / 60%);
+  background:
+    radial-gradient(ellipse 55% 85% at 10% 10%, rgb(134 223 160 / 25%), transparent 70%),
+    radial-gradient(ellipse 50% 70% at 95% 110%, rgb(240 211 151 / 22%), transparent 70%),
+    linear-gradient(160deg, #10231a, #1b3a28 55%, #3a2c18);
+  box-shadow: 0 0 1.1rem rgb(134 223 160 / 25%);
+}
+.md-typeset a.carto-banner.map-banner--potato:hover,
+.md-typeset a.carto-banner.map-banner--potato:focus { box-shadow: 0 0 1.9rem rgb(134 223 160 / 50%); }
+.md-typeset .map-banner--potato .carto-banner__title { color: #f9ecc6; text-shadow: 0 0 0.6rem rgb(134 223 160 / 55%); }
+.md-typeset .map-banner--potato .carto-banner__sub { color: #c9f2d4; }
+.md-typeset .map-banner--potato .carto-banner__cta { background: #86dfa0; color: #10231a; box-shadow: 0 0 0.8rem rgb(134 223 160 / 60%); }
+.md-typeset .potato-logo { position: relative; display: block; width: 100%; height: 100%; }
+.md-typeset .potato-logo img {
+  display: block; width: 100%; height: 100%; object-fit: contain;
+  filter: drop-shadow(0 0.25rem 0.35rem rgb(0 0 0 / 45%)) drop-shadow(0 0 0.4rem rgb(134 223 160 / 45%));
+  animation: potato-wobble 3.6s ease-in-out infinite; transform-origin: 50% 85%;
+}
+@keyframes potato-wobble {
+  0%, 100% { transform: rotate(-4deg) translateY(0); }
+  50% { transform: rotate(4deg) translateY(-3px); }
+}
+.md-typeset .potato-logo__sprout {
+  position: absolute; inset: -12%; border-radius: 50%;
+  border: 2px solid rgb(134 223 160 / 55%);
+  animation: potato-ping 2.6s ease-out infinite;
+}
+@keyframes potato-ping { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(1.25); opacity: 0; } }
+.md-typeset a.potato-wrap__nodes {
+  position: absolute; top: .55rem; right: .7rem; z-index: 2;
+  padding: .12rem .6rem; border-radius: 999px; font-size: .62rem; font-weight: 700;
+  color: #10231a; background: #f9ecc6; border: 1px solid #348454; text-decoration: none;
+  box-shadow: 0 0 .5rem rgb(249 236 198 / 45%);
+}
+.md-typeset a.potato-wrap__nodes:hover, .md-typeset a.potato-wrap__nodes:focus { background: #86dfa0; }
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .potato-logo img, .md-typeset .potato-logo__sprout { animation: none; }
+}
