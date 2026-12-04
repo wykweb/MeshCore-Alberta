@@ -5,6 +5,13 @@ Newest changes are listed first.
 
 ## 2026-12-04
 
+### Mesh Monitoring Hub banner: MQTT brokers health
+- Added a second button, **Show MQTT brokers health**, next to Show live signal map.
+  It loads https://hub.meshmonitoring.com/embed/brokers.html (470px tall) under the
+  banner on first click. Opening one panel closes the other. Both buttons now sit
+  in a row just below the banner. Stylesheet `v=30`,
+  script `v=26`.
+
 ### YYC Mesh Links: live Carto map
 - Embedded the live **YYC MeshCore Carto** map (https://cartoyyc.meshmonitoring.com/,
   640px tall, full-screen allowed) at the top of the **YYC MeshCore** section, with
