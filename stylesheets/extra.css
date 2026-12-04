@@ -2006,3 +2006,14 @@
 @media (prefers-reduced-motion: reduce) {
   .hub-banner__glow, .hub-icon__ring, .hub-icon__spoke, .hub-icon__node, .hub-icon__pulse { animation: none; }
 }
+
+/* Embedded views under banners (Show ... buttons) */
+.md-typeset .embed-wrap { margin: 0 0 1rem; }
+.md-typeset .embed-wrap > :first-child { margin-bottom: 0 !important; }
+.md-typeset .embed-panel { margin-top: .6rem; }
+.md-typeset .embed-panel iframe { display: block; width: 100%; height: 640px; border: 0; border-radius: 12px; }
+.md-typeset .embed-panel--600 iframe { height: 600px; }
+.md-typeset .embed-panel__open { margin: .45rem 0 0; text-align: center; font-size: .72rem; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .embed-panel iframe { height: 520px; }
+}
