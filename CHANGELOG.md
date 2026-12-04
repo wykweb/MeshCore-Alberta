@@ -5,6 +5,11 @@ Newest changes are listed first.
 
 ## 2026-12-04
 
+### YYC Mesh Links: live Carto map
+- Embedded the live **YYC MeshCore Carto** map (https://cartoyyc.meshmonitoring.com/,
+  640px tall, full-screen allowed) at the top of the **YYC MeshCore** section, with
+  an "Open YYC MeshCore Carto full screen" link below it (new tab).
+
 ### New banner: Mesh Monitoring Hub
 - Added a **Mesh Monitoring Hub** banner at the very top of every page (above the
   Lagoon Chat Rooms banner) with an animated hub-and-spokes icon; opens
