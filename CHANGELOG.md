@@ -5,6 +5,18 @@ Newest changes are listed first.
 
 ## 2026-12-04
 
+### Embedded views on six banners
+- Added a **Show ...** button under six banners (banners themselves unchanged).
+  Each loads its live site in an embedded frame on first click, with an
+  "Open ... full screen" link underneath (new tab):
+  - LIVE Carto Map: https://cartoyyc.meshmonitoring.com/ (640px)
+  - Calgary Mesh: https://bearclawyyc.meshmonitoring.com/ (640px)
+  - Canada Mesh Lagoon: https://canadamesh.meshmonitoring.com/ (640px)
+  - YYC Krabs Lagoon: https://krabsyyc.meshmonitoring.com/ (640px)
+  - YYC MeshCore Bearspaw Den: https://bearspaw.meshmonitoring.com/ (640px)
+  - MeshMonitoring.com Lagoon Chat Rooms: https://lagoonchat.meshmonitoring.com/ (600px)
+- Embeds are 520px tall on phones. Stylesheet `v=31`, script `v=27`.
+
 ### Mesh Monitoring Hub banner: MQTT brokers health
 - Added a second button, **Show MQTT brokers health**, next to Show live signal map.
   It loads https://hub.meshmonitoring.com/embed/brokers.html (470px tall) under the

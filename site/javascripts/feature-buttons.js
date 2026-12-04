@@ -591,30 +591,49 @@
       '<span class="hub-banner__sub">Every mesh dashboard, live map and chat room in one place</span>' +
       "</span>" +
       '<span class="hub-banner__cta">Open the Hub ↗</span>';
-    var toggle = document.createElement("button");
-    toggle.type = "button";
-    toggle.className = "hub-wrap__toggle";
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.textContent = "🗺️ Show live signal map";
-    var panel = document.createElement("div");
-    panel.className = "hub-wrap__map";
-    panel.hidden = true;
-    toggle.addEventListener("click", function () {
-      var open = panel.hidden;
-      if (open && !panel.firstChild) {
+    // Each toggle loads its embed only on first open; only one panel open at a time.
+    var bar = document.createElement("div");
+    bar.className = "hub-wrap__toggles";
+    var embeds = [
+      { show: "🗺️ Show live signal map", hide: "✕ Hide live signal map",
+        src: "https://hub.meshmonitoring.com/embed/map.html", title: "Mesh Monitoring signal map", cls: "hub-wrap__map--map" },
+      { show: "📡 Show MQTT brokers health", hide: "✕ Hide MQTT brokers health",
+        src: "https://hub.meshmonitoring.com/embed/brokers.html", title: "MQTT broker health", cls: "hub-wrap__map--brokers" }
+    ];
+    var items = embeds.map(function (cfg) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "hub-wrap__toggle";
+      btn.setAttribute("aria-expanded", "false");
+      btn.textContent = cfg.show;
+      var panel = document.createElement("div");
+      panel.className = "hub-wrap__map " + cfg.cls;
+      panel.hidden = true;
+      return { cfg: cfg, btn: btn, panel: panel };
+    });
+    function setOpen(item, open) {
+      if (open && !item.panel.firstChild) {
         var f = document.createElement("iframe");
-        f.src = "https://hub.meshmonitoring.com/embed/map.html";
-        f.title = "Mesh Monitoring signal map";
+        f.src = item.cfg.src;
+        f.title = item.cfg.title;
         f.loading = "lazy";
-        panel.appendChild(f);
+        item.panel.appendChild(f);
       }
-      panel.hidden = !open;
-      toggle.setAttribute("aria-expanded", String(open));
-      toggle.textContent = open ? "✕ Hide live signal map" : "🗺️ Show live signal map";
+      item.panel.hidden = !open;
+      item.btn.setAttribute("aria-expanded", String(open));
+      item.btn.textContent = open ? item.cfg.hide : item.cfg.show;
+    }
+    items.forEach(function (item) {
+      item.btn.addEventListener("click", function () {
+        var open = item.panel.hidden;
+        items.forEach(function (other) { if (other !== item) setOpen(other, false); });
+        setOpen(item, open);
+      });
+      bar.appendChild(item.btn);
     });
     wrap.appendChild(a);
-    wrap.appendChild(toggle);
-    wrap.appendChild(panel);
+    wrap.appendChild(bar);
+    items.forEach(function (item) { wrap.appendChild(item.panel); });
     return wrap;
   }
 

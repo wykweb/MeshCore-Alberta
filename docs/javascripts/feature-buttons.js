@@ -637,6 +637,51 @@
     return wrap;
   }
 
+  // Wrap a banner with a "Show ..." button that loads an embedded view on first click,
+  // plus an "Open ... full screen" link under it. The banner itself stays unchanged.
+  function withEmbed(banner, cfg) {
+    var wrap = document.createElement("div");
+    wrap.className = "embed-wrap";
+    var bar = document.createElement("div");
+    bar.className = "hub-wrap__toggles";
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "hub-wrap__toggle embed-wrap__toggle";
+    btn.setAttribute("aria-expanded", "false");
+    btn.textContent = cfg.icon + " Show " + cfg.name;
+    var panel = document.createElement("div");
+    panel.className = "embed-panel" + (cfg.height === 600 ? " embed-panel--600" : "");
+    panel.hidden = true;
+    btn.addEventListener("click", function () {
+      var open = panel.hidden;
+      if (open && !panel.firstChild) {
+        var f = document.createElement("iframe");
+        f.src = cfg.src;
+        f.title = cfg.title;
+        f.loading = "lazy";
+        f.setAttribute("allow", "fullscreen");
+        var p = document.createElement("p");
+        p.className = "embed-panel__open";
+        var link = document.createElement("a");
+        link.href = cfg.src;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = "Open " + cfg.title + " full screen";
+        p.appendChild(link);
+        panel.appendChild(f);
+        panel.appendChild(p);
+      }
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "✕ Hide " + cfg.name : cfg.icon + " Show " + cfg.name;
+    });
+    bar.appendChild(btn);
+    wrap.appendChild(banner);
+    wrap.appendChild(bar);
+    wrap.appendChild(panel);
+    return wrap;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -644,12 +689,12 @@
 
     var home = logo.getAttribute("href").replace(/\/?$/, "/");
     var title = article.querySelector("h1");
-    var bearspaw = bearspawBanner(home);
+    var bearspaw = withEmbed(bearspawBanner(home), { icon: "\uD83D\uDC3B", name: "Bearspaw Den Mesh", title: "Bearspaw Den Mesh", src: "https://bearspaw.meshmonitoring.com/", height: 640 });
     var banner = meshMonitoringBanner(home);
     var bar = liveBar();
 
     if (title) {
-      var lagoonChat = lagoonChatBanner(home);
+    var lagoonChat = withEmbed(lagoonChatBanner(home), { icon: "\uD83E\uDD80", name: "Lagoon Chat Room", title: "Lagoon Chat Room", src: "https://lagoonchat.meshmonitoring.com/", height: 600 });
     var hub = hubBanner();
     title.insertAdjacentElement("afterend", hub);
     hub.insertAdjacentElement("afterend", lagoonChat);
@@ -659,7 +704,7 @@
     }
     bearspaw.insertAdjacentElement("afterend", banner);
     banner.insertAdjacentElement("afterend", bar);
-    var carto = cartoBanner();
+    var carto = withEmbed(cartoBanner(), { icon: "\uD83D\uDDFA\uFE0F", name: "LIVE Carto Map", title: "YYC MeshCore Carto", src: "https://cartoyyc.meshmonitoring.com/", height: 640 });
     bar.insertAdjacentElement("afterend", carto);
     var corescope = corescopeBanner();
     carto.insertAdjacentElement("afterend", corescope);
@@ -673,15 +718,15 @@
     yycMeshMap.insertAdjacentElement("afterend", potato);
     var meshMonitor = meshMonitorBanner();
     potato.insertAdjacentElement("afterend", meshMonitor);
-    var krabs = krabsBanner();
+    var krabs = withEmbed(krabsBanner(), { icon: "\uD83E\uDD80", name: "YYC Krabs Lagoon", title: "YYC Krabs Lagoon", src: "https://krabsyyc.meshmonitoring.com/", height: 640 });
     meshMonitor.insertAdjacentElement("afterend", krabs);
     var joinMeshCore = joinYycMeshCoreBanner(home);
     krabs.insertAdjacentElement("afterend", joinMeshCore);
     var joinReticulum = joinYycReticulumBanner(home);
     joinMeshCore.insertAdjacentElement("afterend", joinReticulum);
-    var calgaryMesh = calgaryMeshBanner(home);
+    var calgaryMesh = withEmbed(calgaryMeshBanner(home), { icon: "\uD83C\uDFD4\uFE0F", name: "Calgary Mesh", title: "Calgary Mesh", src: "https://bearclawyyc.meshmonitoring.com/", height: 640 });
     joinReticulum.insertAdjacentElement("afterend", calgaryMesh);
-    var canadaMesh = canadaMeshBanner(home);
+    var canadaMesh = withEmbed(canadaMeshBanner(home), { icon: "\uD83C\uDF41", name: "Canada Mesh", title: "Canada Mesh", src: "https://canadamesh.meshmonitoring.com/", height: 640 });
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
     var canadaverseMqtt = canadaverseMqttBanner(home);
     canadaMesh.insertAdjacentElement("afterend", canadaverseMqtt);
