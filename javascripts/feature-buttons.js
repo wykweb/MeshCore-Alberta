@@ -560,6 +560,64 @@
     });
   }
 
+  // Mesh Monitoring Hub: top banner + a toggle that loads the live signal map.
+  function hubBanner() {
+    var wrap = document.createElement("div");
+    wrap.className = "hub-wrap";
+    var spokes = "";
+    var pts = [[32, 6], [55, 18], [57, 44], [34, 58], [9, 46], [8, 19]];
+    pts.forEach(function (pt, i) {
+      spokes += '<line class="hub-icon__spoke" x1="32" y1="32" x2="' + pt[0] + '" y2="' + pt[1] +
+        '" style="animation-delay:' + (i * 0.35) + 's"/>' +
+        '<circle class="hub-icon__node" cx="' + pt[0] + '" cy="' + pt[1] + '" r="3.2" style="animation-delay:' +
+        (i * 0.35) + 's"/>';
+    });
+    var a = document.createElement("a");
+    a.className = "hub-banner";
+    a.href = "https://hub.meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.innerHTML =
+      '<span class="hub-banner__glow" aria-hidden="true"></span>' +
+      '<span class="hub-banner__icon" aria-hidden="true">' +
+      '<svg class="hub-icon" viewBox="0 0 64 64">' +
+      '<circle class="hub-icon__ring" cx="32" cy="32" r="29"/>' + spokes +
+      '<circle class="hub-icon__core" cx="32" cy="32" r="7"/>' +
+      '<circle class="hub-icon__pulse" cx="32" cy="32" r="7"/>' +
+      "</svg></span>" +
+      '<span class="hub-banner__text">' +
+      '<span class="hub-banner__tag">MeshMonitoring.com</span>' +
+      '<span class="hub-banner__title">Mesh Monitoring Hub</span>' +
+      '<span class="hub-banner__sub">Every mesh dashboard, live map and chat room in one place</span>' +
+      "</span>" +
+      '<span class="hub-banner__cta">Open the Hub ↗</span>';
+    var toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "hub-wrap__toggle";
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.textContent = "🗺️ Show live signal map";
+    var panel = document.createElement("div");
+    panel.className = "hub-wrap__map";
+    panel.hidden = true;
+    toggle.addEventListener("click", function () {
+      var open = panel.hidden;
+      if (open && !panel.firstChild) {
+        var f = document.createElement("iframe");
+        f.src = "https://hub.meshmonitoring.com/embed/map.html";
+        f.title = "Mesh Monitoring signal map";
+        f.loading = "lazy";
+        panel.appendChild(f);
+      }
+      panel.hidden = !open;
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.textContent = open ? "✕ Hide live signal map" : "🗺️ Show live signal map";
+    });
+    wrap.appendChild(a);
+    wrap.appendChild(toggle);
+    wrap.appendChild(panel);
+    return wrap;
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -573,7 +631,9 @@
 
     if (title) {
       var lagoonChat = lagoonChatBanner(home);
-    title.insertAdjacentElement("afterend", lagoonChat);
+    var hub = hubBanner();
+    title.insertAdjacentElement("afterend", hub);
+    hub.insertAdjacentElement("afterend", lagoonChat);
     lagoonChat.insertAdjacentElement("afterend", bearspaw);
     } else {
       article.insertBefore(bearspaw, article.firstChild);
