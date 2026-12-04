@@ -538,6 +538,28 @@
     return wrap;
   }
 
+  // YYC MeshMonitor: one dashboard, every mesh (unified messages).
+  function meshMonitorBanner() {
+    return mapBanner({
+      theme: "map-banner--meshmonitor",
+      href: "https://meshmonitor.meshmonitoring.com/unified/messages",
+      badge: '<span class="carto-banner__live map-banner__tag">One dashboard. Every mesh.</span>',
+      title: "YYC MeshMonitor",
+      sub: "Unified messages from every mesh in one live dashboard",
+      cta: "Open MeshMonitor →",
+      icon:
+        '<svg class="mmon" viewBox="0 0 64 64" aria-hidden="true">' +
+        '<rect class="mmon__frame" x="4" y="8" width="56" height="44" rx="5"/>' +
+        '<rect class="mmon__panel mmon__panel--1" x="9" y="13" width="20" height="14" rx="2"/>' +
+        '<rect class="mmon__panel mmon__panel--2" x="33" y="13" width="22" height="6" rx="2"/>' +
+        '<rect class="mmon__panel mmon__panel--3" x="33" y="22" width="16" height="5" rx="2"/>' +
+        '<polyline class="mmon__wave" points="9,40 15,40 18,33 22,46 26,36 30,42 34,40 38,40 41,34 45,45 49,38 55,40"/>' +
+        '<path class="mmon__stand" d="M26 52 L24 58 H40 L38 52"/>' +
+        '<circle class="mmon__led" cx="54" cy="14" r="1.8"/>' +
+        "</svg>"
+    });
+  }
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -570,8 +592,10 @@
     meshMapper.insertAdjacentElement("afterend", yycMeshMap);
     var potato = potatoMeshBanner(home);
     yycMeshMap.insertAdjacentElement("afterend", potato);
+    var meshMonitor = meshMonitorBanner();
+    potato.insertAdjacentElement("afterend", meshMonitor);
     var krabs = krabsBanner();
-    potato.insertAdjacentElement("afterend", krabs);
+    meshMonitor.insertAdjacentElement("afterend", krabs);
     var joinMeshCore = joinYycMeshCoreBanner(home);
     krabs.insertAdjacentElement("afterend", joinMeshCore);
     var joinReticulum = joinYycReticulumBanner(home);

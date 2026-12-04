@@ -3,6 +3,16 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-12-04
+
+### New banner: Mesh Monitoring Hub
+- Added a **Mesh Monitoring Hub** banner at the very top of every page (above the
+  Lagoon Chat Rooms banner) with an animated hub-and-spokes icon; opens
+  https://hub.meshmonitoring.com/ in a new tab.
+- A **Show live signal map** button on the banner loads the Hub's embedded map
+  (https://hub.meshmonitoring.com/embed/map.html, 600px tall, 420px on phones) only
+  when clicked, so pages stay fast. Stylesheet `v=28`, script `v=25`.
+
 ## 2026-12-03
 
 ### New banner: YYC MeshMonitor
