@@ -5,6 +5,20 @@ Newest changes are listed first.
 
 ## 2026-12-05
 
+### Embeddable banners
+- Every homepage banner can now be embedded on other websites with an iframe:
+  `https://albertamesh.ca/embed/banner.html?id=<id>` (or `?id=all` for every banner).
+  Banners look and work the same as on the site (Show buttons, animations); links
+  open in a new tab.
+- `docs/embed/resize.js` (optional) lets host pages resize each banner frame to fit.
+- Gallery with live previews and copy-ready codes: https://albertamesh.ca/embed/
+- `feature-buttons.js` now exposes `window.AlbertaMeshBanners` (build by id) and keeps
+  the Show-panel settings in one `EMBEDS` list. Script `v=28`, stylesheet `v=32`.
+- Banner ids: hub, lagoon-chat, bearspaw, meshmonitoring, live-bar, carto, corescope,
+  beacon, meshmapper, yyc-meshtastic-map, potato, meshmonitor, krabs, join-meshcore,
+  join-reticulum, calgary-mesh, canada-mesh, canadaverse-mqtt, mesh-buttons,
+  community, channels.
+
 ### Analytics and search indexing
 - Added the custom analytics script `https://t.meshmonitoring.com/mw.js` to
   `extra_javascript` in `mkdocs.yml` (loads on every page).

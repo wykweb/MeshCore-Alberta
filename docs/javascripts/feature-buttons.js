@@ -682,6 +682,51 @@
     return wrap;
   }
 
+  var EMBEDS = {
+    bearspaw: { icon: "\uD83D\uDC3B", name: "Bearspaw Den Mesh", title: "Bearspaw Den Mesh", src: "https://bearspaw.meshmonitoring.com/", height: 640 },
+    lagoonChat: { icon: "\uD83E\uDD80", name: "Lagoon Chat Room", title: "Lagoon Chat Room", src: "https://lagoonchat.meshmonitoring.com/", height: 600 },
+    carto: { icon: "\uD83D\uDDFA\uFE0F", name: "LIVE Carto Map", title: "YYC MeshCore Carto", src: "https://cartoyyc.meshmonitoring.com/", height: 640 },
+    krabs: { icon: "\uD83E\uDD80", name: "YYC Krabs Lagoon", title: "YYC Krabs Lagoon", src: "https://krabsyyc.meshmonitoring.com/", height: 640 },
+    calgaryMesh: { icon: "\uD83C\uDFD4\uFE0F", name: "Calgary Mesh", title: "Calgary Mesh", src: "https://bearclawyyc.meshmonitoring.com/", height: 640 },
+    canadaMesh: { icon: "\uD83C\uDF41", name: "Canada Mesh", title: "Canada Mesh", src: "https://canadamesh.meshmonitoring.com/", height: 640 }
+  };
+
+  // Every banner by id, in the same order as on the site. Used by addTopButtons()
+  // and by the embeddable banner page (docs/embed/banner.html).
+  function buildBanner(id, home) {
+    switch (id) {
+      case "hub": return hubBanner();
+      case "lagoon-chat": return withEmbed(lagoonChatBanner(home), EMBEDS.lagoonChat);
+      case "bearspaw": return withEmbed(bearspawBanner(home), EMBEDS.bearspaw);
+      case "meshmonitoring": return meshMonitoringBanner(home);
+      case "live-bar": return liveBar();
+      case "carto": return withEmbed(cartoBanner(), EMBEDS.carto);
+      case "corescope": return corescopeBanner();
+      case "beacon": return beaconBanner();
+      case "meshmapper": return meshMapperBanner();
+      case "yyc-meshtastic-map": return yycMeshMapBanner();
+      case "potato": return potatoMeshBanner(home);
+      case "meshmonitor": return meshMonitorBanner();
+      case "krabs": return withEmbed(krabsBanner(), EMBEDS.krabs);
+      case "join-meshcore": return joinYycMeshCoreBanner(home);
+      case "join-reticulum": return joinYycReticulumBanner(home);
+      case "calgary-mesh": return withEmbed(calgaryMeshBanner(home), EMBEDS.calgaryMesh);
+      case "canada-mesh": return withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh);
+      case "canadaverse-mqtt": return canadaverseMqttBanner(home);
+      case "mesh-buttons": return featureButtons(home);
+      case "community": return communityButtons();
+      case "channels": return channelsBanner(home);
+    }
+    return null;
+  }
+  window.AlbertaMeshBanners = {
+    build: buildBanner,
+    ids: ["hub", "lagoon-chat", "bearspaw", "meshmonitoring", "live-bar", "carto", "corescope",
+      "beacon", "meshmapper", "yyc-meshtastic-map", "potato", "meshmonitor", "krabs",
+      "join-meshcore", "join-reticulum", "calgary-mesh", "canada-mesh", "canadaverse-mqtt",
+      "mesh-buttons", "community", "channels"]
+  };
+
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
@@ -689,12 +734,12 @@
 
     var home = logo.getAttribute("href").replace(/\/?$/, "/");
     var title = article.querySelector("h1");
-    var bearspaw = withEmbed(bearspawBanner(home), { icon: "\uD83D\uDC3B", name: "Bearspaw Den Mesh", title: "Bearspaw Den Mesh", src: "https://bearspaw.meshmonitoring.com/", height: 640 });
+    var bearspaw = withEmbed(bearspawBanner(home), EMBEDS.bearspaw);
     var banner = meshMonitoringBanner(home);
     var bar = liveBar();
 
     if (title) {
-    var lagoonChat = withEmbed(lagoonChatBanner(home), { icon: "\uD83E\uDD80", name: "Lagoon Chat Room", title: "Lagoon Chat Room", src: "https://lagoonchat.meshmonitoring.com/", height: 600 });
+    var lagoonChat = withEmbed(lagoonChatBanner(home), EMBEDS.lagoonChat);
     var hub = hubBanner();
     title.insertAdjacentElement("afterend", hub);
     hub.insertAdjacentElement("afterend", lagoonChat);
@@ -704,7 +749,7 @@
     }
     bearspaw.insertAdjacentElement("afterend", banner);
     banner.insertAdjacentElement("afterend", bar);
-    var carto = withEmbed(cartoBanner(), { icon: "\uD83D\uDDFA\uFE0F", name: "LIVE Carto Map", title: "YYC MeshCore Carto", src: "https://cartoyyc.meshmonitoring.com/", height: 640 });
+    var carto = withEmbed(cartoBanner(), EMBEDS.carto);
     bar.insertAdjacentElement("afterend", carto);
     var corescope = corescopeBanner();
     carto.insertAdjacentElement("afterend", corescope);
@@ -718,15 +763,15 @@
     yycMeshMap.insertAdjacentElement("afterend", potato);
     var meshMonitor = meshMonitorBanner();
     potato.insertAdjacentElement("afterend", meshMonitor);
-    var krabs = withEmbed(krabsBanner(), { icon: "\uD83E\uDD80", name: "YYC Krabs Lagoon", title: "YYC Krabs Lagoon", src: "https://krabsyyc.meshmonitoring.com/", height: 640 });
+    var krabs = withEmbed(krabsBanner(), EMBEDS.krabs);
     meshMonitor.insertAdjacentElement("afterend", krabs);
     var joinMeshCore = joinYycMeshCoreBanner(home);
     krabs.insertAdjacentElement("afterend", joinMeshCore);
     var joinReticulum = joinYycReticulumBanner(home);
     joinMeshCore.insertAdjacentElement("afterend", joinReticulum);
-    var calgaryMesh = withEmbed(calgaryMeshBanner(home), { icon: "\uD83C\uDFD4\uFE0F", name: "Calgary Mesh", title: "Calgary Mesh", src: "https://bearclawyyc.meshmonitoring.com/", height: 640 });
+    var calgaryMesh = withEmbed(calgaryMeshBanner(home), EMBEDS.calgaryMesh);
     joinReticulum.insertAdjacentElement("afterend", calgaryMesh);
-    var canadaMesh = withEmbed(canadaMeshBanner(home), { icon: "\uD83C\uDF41", name: "Canada Mesh", title: "Canada Mesh", src: "https://canadamesh.meshmonitoring.com/", height: 640 });
+    var canadaMesh = withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh);
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
     var canadaverseMqtt = canadaverseMqttBanner(home);
     canadaMesh.insertAdjacentElement("afterend", canadaverseMqtt);

@@ -19,14 +19,14 @@ theme:
     - toc.follow
 
 extra_css:
-  - stylesheets/extra.css?v=31
+  - stylesheets/extra.css?v=32
   - assets/regions/regions.css
 
 extra_javascript:
   - assets/regions/regions.js
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=2
-  - javascripts/feature-buttons.js?v=27
+  - javascripts/feature-buttons.js?v=28
   - https://t.meshmonitoring.com/mw.js
 
 plugins:
