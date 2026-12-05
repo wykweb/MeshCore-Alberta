@@ -27,6 +27,7 @@ extra_javascript:
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=2
   - javascripts/feature-buttons.js?v=27
+  - https://t.meshmonitoring.com/mw.js
 
 plugins:
   - search
