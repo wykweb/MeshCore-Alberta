@@ -2017,22 +2017,3 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset .embed-panel iframe { height: 520px; }
 }
-
-/* USA Mesh Lagoon artwork banner */
-.md-typeset a.bearspaw-banner.art-banner--usa {
-  border-color: rgb(120 150 255 / 60%);
-  box-shadow: 0 0 1.2rem rgb(214 40 57 / 28%), inset 0 0 1.5rem rgb(90 130 255 / 14%);
-}
-.md-typeset a.bearspaw-banner.art-banner--usa:hover,
-.md-typeset a.bearspaw-banner.art-banner--usa:focus {
-  box-shadow: 0 0 2rem rgb(214 40 57 / 48%), inset 0 0 1.5rem rgb(90 130 255 / 18%);
-}
-.md-typeset .art-banner--usa .bearspaw-banner__title {
-  text-shadow: 0 0 0.7rem rgb(90 130 255 / 75%), 0 0.1rem 0.3rem rgb(0 0 0 / 80%);
-}
-.md-typeset .art-banner--usa .bearspaw-banner__sub { color: #c9d8ff; }
-.md-typeset .art-banner--usa .bearspaw-banner__cta {
-  background: linear-gradient(90deg, #d62839, #1f3a93);
-  color: #fff;
-  box-shadow: 0 0 0.9rem rgb(214 40 57 / 60%);
-}
