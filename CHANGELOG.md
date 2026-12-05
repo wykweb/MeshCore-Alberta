@@ -5,6 +5,13 @@ Newest changes are listed first.
 
 ## 2026-12-05
 
+### USA Mesh Lagoon banner restyled
+- The USA Mesh Lagoon banner now uses the **Bearspaw Den** look (same background,
+  aurora, stars and glow), since the lagoon was built from Bearspaw Den, with the new
+  crab ranger artwork `docs/assets/usamesh-crab.webp`. The earlier drawn artwork
+  (`usamesh-bg.svg`, `usamesh-island.svg`) is no longer used. Stylesheet `v=34`,
+  script `v=30`.
+
 ### New banner: USA Mesh Lagoon
 - Added a **USA Mesh Lagoon** artwork banner on every page (after Canada Mesh Lagoon)
   linking to https://usamesh.meshmonitoring.com/ (new tab), with a **Show USA Mesh

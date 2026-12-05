@@ -247,16 +247,28 @@
     });
   }
 
+  // USA Mesh Lagoon: same look as the Bearspaw Den banner (it was built from it),
+  // with the crab ranger artwork.
   function usaMeshBanner(home) {
-    return artBanner(home, {
-      theme: "art-banner--usa",
-      href: "https://usamesh.meshmonitoring.com/",
-      bg: "usamesh-bg.svg",
-      fg: "usamesh-island.svg",
-      title: "\uD83C\uDDFA\uD83C\uDDF8 USA Mesh Lagoon",
-      sub: "Meshtastic across the USA, lagoon style",
-      cta: "Explore the USA \u2192"
-    });
+    var a = document.createElement("a");
+    a.className = "bearspaw-banner bearspaw-banner--usa";
+    a.href = "https://usamesh.meshmonitoring.com/";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.style.setProperty("--bearspaw-bg", "url('" + home + "assets/bearspaw-bg.webp')");
+    a.innerHTML =
+      '<span class="bearspaw-banner__aurora" aria-hidden="true"></span>' +
+      '<span class="bearspaw-banner__stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>' +
+      '<span class="bearspaw-banner__den">' +
+      '<img src="' + home + 'assets/usamesh-crab.webp" alt="USA Mesh Lagoon crab ranger" width="180" height="175">' +
+      '<span class="bearspaw-banner__glow" aria-hidden="true"></span>' +
+      "</span>" +
+      '<span class="bearspaw-banner__text">' +
+      '<span class="bearspaw-banner__title">🇺🇸 USA Mesh Lagoon</span>' +
+      '<span class="bearspaw-banner__sub">Meshtastic across the USA, lagoon style</span>' +
+      "</span>" +
+      '<span class="bearspaw-banner__cta">Explore the USA →</span>';
+    return a;
   }
 
   function calgaryMeshBanner(home) {
