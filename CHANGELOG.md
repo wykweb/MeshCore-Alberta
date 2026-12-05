@@ -5,6 +5,16 @@ Newest changes are listed first.
 
 ## 2026-12-05
 
+### New banner: USA Mesh Lagoon
+- Added a **USA Mesh Lagoon** artwork banner on every page (after Canada Mesh Lagoon)
+  linking to https://usamesh.meshmonitoring.com/ (new tab), with a **Show USA Mesh
+  Lagoon** button that opens the live site embedded (640px). Original artwork:
+  `docs/assets/usamesh-bg.svg` and `docs/assets/usamesh-island.svg`.
+- Embeddable as `https://albertamesh.ca/embed/banner.html?id=usa-mesh` and listed in
+  the embed gallery.
+- Added the USA Mesh Lagoon link next to Canada Mesh Lagoon in every section of the
+  YYC Mesh Links page. Stylesheet `v=33`, script `v=29`.
+
 ### Embeddable banners
 - Every homepage banner can now be embedded on other websites with an iframe:
   `https://albertamesh.ca/embed/banner.html?id=<id>` (or `?id=all` for every banner).

@@ -247,6 +247,18 @@
     });
   }
 
+  function usaMeshBanner(home) {
+    return artBanner(home, {
+      theme: "art-banner--usa",
+      href: "https://usamesh.meshmonitoring.com/",
+      bg: "usamesh-bg.svg",
+      fg: "usamesh-island.svg",
+      title: "\uD83C\uDDFA\uD83C\uDDF8 USA Mesh Lagoon",
+      sub: "Meshtastic across the USA, lagoon style",
+      cta: "Explore the USA \u2192"
+    });
+  }
+
   function calgaryMeshBanner(home) {
     return artBanner(home, {
       theme: "art-banner--calgary",
@@ -688,6 +700,7 @@
     carto: { icon: "\uD83D\uDDFA\uFE0F", name: "LIVE Carto Map", title: "YYC MeshCore Carto", src: "https://cartoyyc.meshmonitoring.com/", height: 640 },
     krabs: { icon: "\uD83E\uDD80", name: "YYC Krabs Lagoon", title: "YYC Krabs Lagoon", src: "https://krabsyyc.meshmonitoring.com/", height: 640 },
     calgaryMesh: { icon: "\uD83C\uDFD4\uFE0F", name: "Calgary Mesh", title: "Calgary Mesh", src: "https://bearclawyyc.meshmonitoring.com/", height: 640 },
+    usaMesh: { icon: "\uD83C\uDDFA\uD83C\uDDF8", name: "USA Mesh Lagoon", title: "USA Mesh Lagoon", src: "https://usamesh.meshmonitoring.com/", height: 640 },
     canadaMesh: { icon: "\uD83C\uDF41", name: "Canada Mesh", title: "Canada Mesh", src: "https://canadamesh.meshmonitoring.com/", height: 640 }
   };
 
@@ -712,6 +725,7 @@
       case "join-reticulum": return joinYycReticulumBanner(home);
       case "calgary-mesh": return withEmbed(calgaryMeshBanner(home), EMBEDS.calgaryMesh);
       case "canada-mesh": return withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh);
+      case "usa-mesh": return withEmbed(usaMeshBanner(home), EMBEDS.usaMesh);
       case "canadaverse-mqtt": return canadaverseMqttBanner(home);
       case "mesh-buttons": return featureButtons(home);
       case "community": return communityButtons();
@@ -723,7 +737,7 @@
     build: buildBanner,
     ids: ["hub", "lagoon-chat", "bearspaw", "meshmonitoring", "live-bar", "carto", "corescope",
       "beacon", "meshmapper", "yyc-meshtastic-map", "potato", "meshmonitor", "krabs",
-      "join-meshcore", "join-reticulum", "calgary-mesh", "canada-mesh", "canadaverse-mqtt",
+      "join-meshcore", "join-reticulum", "calgary-mesh", "canada-mesh", "usa-mesh", "canadaverse-mqtt",
       "mesh-buttons", "community", "channels"]
   };
 
@@ -773,8 +787,10 @@
     joinReticulum.insertAdjacentElement("afterend", calgaryMesh);
     var canadaMesh = withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh);
     calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
+    var usaMesh = withEmbed(usaMeshBanner(home), EMBEDS.usaMesh);
+    canadaMesh.insertAdjacentElement("afterend", usaMesh);
     var canadaverseMqtt = canadaverseMqttBanner(home);
-    canadaMesh.insertAdjacentElement("afterend", canadaverseMqtt);
+    usaMesh.insertAdjacentElement("afterend", canadaverseMqtt);
 
     var feature = article.querySelector(".md-button--neon");
     if (feature) {

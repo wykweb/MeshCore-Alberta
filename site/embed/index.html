@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banner embed codes · AlbertaMesh.ca</title>
+  <meta name="description" content="Embed codes for the AlbertaMesh.ca mesh network banners: copy and paste them into your own website.">
+  <link rel="icon" href="../assets/MeshCore-Canada-Favicon.png">
+  <style>
+    body { margin: 0; background: #0b1020; color: #e6ebff; font: 16px/1.55 Roboto, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    a { color: #7ff3ff; }
+    .intro { color: #c3cbea; }
+    code { background: #161d38; padding: 1px 5px; border-radius: 4px; }
+    section { margin-top: 34px; padding-top: 18px; border-top: 1px solid #24305a; }
+    h2 { font-size: 19px; margin: 0 0 12px; }
+    iframe { display: block; width: 100%; border: 0; overflow: hidden; }
+    textarea { width: 100%; box-sizing: border-box; height: 92px; margin-top: 10px; padding: 10px; resize: vertical;
+      border: 1px solid #2c3a6b; border-radius: 8px; background: #0f1530; color: #cfe3ff; font: 13px/1.45 ui-monospace, Menlo, Consolas, monospace; }
+    button { margin-top: 6px; padding: 7px 16px; border: 0; border-radius: 999px; cursor: pointer; font-weight: 700;
+      background: linear-gradient(90deg, #00e5ff, #b46bff); color: #07081a; }
+    .back { display: inline-block; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">&larr; AlbertaMesh.ca</a>
+  <h1>Banner embed codes</h1>
+  <p class="intro">Copy any code below into your own web page. Each banner looks and works as it does on AlbertaMesh.ca, including its <em>Show</em> buttons and animations, and its links open in a new tab.
+  The <code>resize.js</code> line makes the frame fit the banner on phones and when a <em>Show</em> panel opens. Add it once per page, even with several banners.</p>
+  <div id="list"></div>
+</main>
+<script>
+  var ITEMS = [{"id": "hub", "name": "Mesh Monitoring Hub", "h": 205}, {"id": "lagoon-chat", "name": "MeshMonitoring.com Lagoon Chat Rooms", "h": 351}, {"id": "bearspaw", "name": "YYC MeshCore Bearspaw Den", "h": 258}, {"id": "meshmonitoring", "name": "MeshMonitoring.com", "h": 142}, {"id": "live-bar", "name": "LIVE Telegram & Discord bar", "h": 101}, {"id": "carto", "name": "LIVE Carto Map", "h": 198}, {"id": "corescope", "name": "LIVE Corescope Map", "h": 177}, {"id": "beacon", "name": "LIVE BEACON Map", "h": 151}, {"id": "meshmapper", "name": "YYC.MeshMapper.net", "h": 177}, {"id": "yyc-meshtastic-map", "name": "YYC Meshtastic LIVE Map", "h": 279}, {"id": "potato", "name": "Potato Mesh YYC", "h": 197}, {"id": "meshmonitor", "name": "YYC MeshMonitor", "h": 179}, {"id": "krabs", "name": "YYC Krabs Lagoon", "h": 204}, {"id": "join-meshcore", "name": "Join YYC MeshCore", "h": 249}, {"id": "join-reticulum", "name": "Join the YYC Reticulum Network", "h": 318}, {"id": "calgary-mesh", "name": "Calgary Mesh", "h": 266}, {"id": "canada-mesh", "name": "Canada Mesh Lagoon", "h": 263}, {"id": "canadaverse-mqtt", "name": "Join Meshtastic Canadaverse MQTT", "h": 373}, {"id": "mesh-buttons", "name": "Mesh Links & Mesh Bots buttons", "h": 83}, {"id": "community", "name": "Community buttons (Telegram, YYCMesh, Interlink)", "h": 163}, {"id": "channels", "name": "Mesh Channels", "h": 153}, {"id": "all", "name": "Every banner in one frame", "h": 4655}];
+  var list = document.getElementById("list");
+  ITEMS.forEach(function (it) {
+    var code = '<iframe src="https://albertamesh.ca/embed/banner.html?id=' + it.id + '" title="' + it.name.replace(/"/g, "&quot;") + ' - AlbertaMesh.ca"\n' +
+      '  style="width:100%;height:' + it.h + 'px;border:0;overflow:hidden" scrolling="no" loading="lazy"></iframe>\n' +
+      '<script src="https://albertamesh.ca/embed/resize.js" async><\/script>';
+    var s = document.createElement("section");
+    s.innerHTML = '<h2></h2><iframe loading="lazy" scrolling="no"></iframe><textarea readonly></textarea><button type="button">Copy code</button>';
+    s.querySelector("h2").textContent = it.name;
+    var f = s.querySelector("iframe");
+    f.src = "banner.html?id=" + it.id;
+    f.title = it.name;
+    f.style.height = it.h + "px";
+    s.querySelector("textarea").value = code;
+    s.querySelector("button").addEventListener("click", function () {
+      var ta = s.querySelector("textarea"), btn = this;
+      ta.select();
+      (navigator.clipboard ? navigator.clipboard.writeText(code) : Promise.reject()).catch(function () { document.execCommand("copy"); })
+        .then(function () { btn.textContent = "Copied!"; setTimeout(function () { btn.textContent = "Copy code"; }, 1500); });
+    });
+    list.appendChild(s);
+  });
+  // Fit each preview to its banner.
+  window.addEventListener("message", function (e) {
+    if (!e.data || e.data.type !== "albertamesh-banner-height") return;
+    document.querySelectorAll("iframe").forEach(function (f) {
+      if (f.contentWindow === e.source) f.style.height = Math.max(40, e.data.height) + "px";
+    });
+  });
+</script>
+</body>
+</html>

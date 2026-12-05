@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AlbertaMesh.ca banner</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i&display=fallback">
+  <link rel="stylesheet" href="../stylesheets/extra.css?v=32">
+  <style>
+    /* Embeddable copy of one AlbertaMesh.ca banner: https://albertamesh.ca/embed/banner.html?id=hub */
+    html { font-size: 125%; background: transparent !important; }
+    body { margin: 0; padding: 2px; background: transparent !important; color: #fff;
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased; }
+    .md-typeset { font-size: .8rem; line-height: 1.6; }
+    .md-typeset > :last-child, .md-typeset .embed-wrap, .md-typeset .hub-wrap { margin-bottom: 0 !important; }
+    /* Fallback button look until the site theme stylesheet loads */
+    .md-typeset .md-button { display: inline-block; padding: .625em 2em; border: .1rem solid currentColor;
+      border-radius: .1rem; font-weight: 700; text-decoration: none; }
+    .embed-missing { font: 14px sans-serif; color: #c00; }
+  </style>
+</head>
+<body data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="blue">
+  <div class="md-typeset" id="banner"></div>
+  <script src="../javascripts/feature-buttons.js?v=28"></script>
+  <script>
+  (function () {
+    var HOME = "https://albertamesh.ca/";
+    var root = document.getElementById("banner");
+    var id = new URLSearchParams(location.search).get("id") || "hub";
+    var api = window.AlbertaMeshBanners;
+    var ids = id === "all" ? (api ? api.ids : []) : [id];
+    ids.forEach(function (one) {
+      var el = api && api.build(one, HOME);
+      if (el) root.appendChild(el);
+    });
+    if (!root.firstChild) {
+      root.innerHTML = '<p class="embed-missing">Unknown banner id "' + id.replace(/[^\w-]/g, "") + '".</p>';
+    }
+
+    // Load the site's theme stylesheets (button styles, colours) from the homepage.
+    fetch("../").then(function (r) { return r.text(); }).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, "text/html");
+      doc.querySelectorAll('link[rel="stylesheet"][href*="assets/stylesheets/"]').forEach(function (l) {
+        var link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = new URL(l.getAttribute("href"), HOME).href;
+        document.head.insertBefore(link, document.head.querySelector('link[href*="extra.css"]'));
+      });
+    }).catch(function () {});
+
+    // Links open in a new tab so the host page stays put.
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]");
+      if (a) { a.target = "_blank"; a.rel = "noopener"; }
+    }, true);
+
+    // Tell the host page our height (used by embed/resize.js to fit the iframe).
+    function send() {
+      var h = Math.ceil(root.getBoundingClientRect().bottom + window.scrollY + 2);
+      parent.postMessage({ type: "albertamesh-banner-height", id: id, height: h }, "*");
+    }
+    if (window.ResizeObserver) new ResizeObserver(send).observe(root);
+    window.addEventListener("load", send);
+    send();
+  })();
+  </script>
+</body>
+</html>

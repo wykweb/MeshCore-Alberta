@@ -25,6 +25,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [YYC MeshCore Bearspaw Den](https://bearspaw.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Calgary Mesh - Custom YYC Meshtastic Lagoon](https://bearclawyyc.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canada Mesh Lagoon - Canadaverse Meshtastic](https://canadamesh.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [USA Mesh Lagoon - USA Meshtastic](https://usamesh.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC](https://lagoonchat.meshmonitoring.com/){ target="_blank" rel="noopener" }
 
 ## YYC MeshCore
@@ -82,6 +83,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
 - [Calgary Mesh - Custom YYC Meshtastic Lagoon](https://bearclawyyc.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canada Mesh Lagoon - Canadaverse Meshtastic](https://canadamesh.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [USA Mesh Lagoon - USA Meshtastic](https://usamesh.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC](https://lagoonchat.meshmonitoring.com/){ target="_blank" rel="noopener" }
 
 ## Canadaverse
@@ -96,6 +98,7 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/){ target="_blank" rel="noopener" }
 - [CartoLite · MeshCore Canada LIVE](https://carto.canadaverse.org/){ target="_blank" rel="noopener" } ([CartoLite · MeshCore Canada LIVE Terminal](https://carto.canadaverse.org/terminal/){ target="_blank" rel="noopener" })
 - [Canada Mesh Lagoon - Canadaverse Meshtastic](https://canadamesh.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [USA Mesh Lagoon - USA Meshtastic](https://usamesh.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC](https://lagoonchat.meshmonitoring.com/){ target="_blank" rel="noopener" }
 
 ## Custom Mesh Firmware & Custom Mesh Dashboards
@@ -107,4 +110,5 @@ Maps, live activity, monitoring tools and community resources for the Calgary (Y
 - [YYC MeshCore Bearspaw Den](https://bearspaw.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Calgary Mesh - Custom YYC Meshtastic Lagoon](https://bearclawyyc.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [Canada Mesh Lagoon - Canadaverse Meshtastic](https://canadamesh.meshmonitoring.com){ target="_blank" rel="noopener" }
+- [USA Mesh Lagoon - USA Meshtastic](https://usamesh.meshmonitoring.com/){ target="_blank" rel="noopener" }
 - [MeshMonitoring.com Krabs Lagoon Chat Room - Meshtastic YYC, Meshtastic Canadaverse, Meshtastic USA & MeshCore YYC](https://lagoonchat.meshmonitoring.com/){ target="_blank" rel="noopener" }
