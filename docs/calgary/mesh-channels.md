@@ -106,6 +106,8 @@ Channels used on the YYC Meshtastic network, with the key (PSK) to enter for eac
 | **Calgary** | `CA==` | |
 | **Test** | `BQ==` | |
 | **TUSW1** | `AQ==` | Tuscany |
+| **TUSW2** | PRIVATE | Private |
+| **TMNT** | PRIVATE | Private |
 
 ## MeshCore Channels
 

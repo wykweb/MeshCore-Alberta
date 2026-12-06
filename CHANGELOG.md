@@ -3,6 +3,12 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+## 2026-12-06
+
+### Mesh Channels page
+- Added two Meshtastic channels below TUSW1: **TUSW2** and **TMNT**, both with key
+  PRIVATE and note Private.
+
 ## 2026-12-05
 
 ### USA Mesh Lagoon banner restyled
