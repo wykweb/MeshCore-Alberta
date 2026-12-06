@@ -166,3 +166,10 @@ on your interests.
 - `#wardriving`
 - `#test`
 - `#testing`
+
+#### Private Encrypted
+
+These channels are private and encrypted. Their keys are not shared publicly.
+
+- `TUSW` (Private Encrypted)
+- `INFO` (Private Encrypted)

@@ -8,6 +8,8 @@ Newest changes are listed first.
 ### Mesh Channels page
 - Added two Meshtastic channels below TUSW1: **TUSW2** and **TMNT**, both with key
   PRIVATE and note Private.
+- Added a **Private Encrypted** group to the MeshCore channels list with `TUSW`
+  and `INFO`.
 
 ## 2026-12-05
 
