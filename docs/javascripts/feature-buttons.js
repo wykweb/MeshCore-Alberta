@@ -1,4 +1,5 @@
-// Adds the buttons shown at the top of every page, under the page title:
+// Adds the banners shown at the bottom of every page, below the page text
+// (the numbered list below is their order, top to bottom):
 //  00. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den), first.
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
@@ -753,68 +754,48 @@
       "mesh-buttons", "community", "channels"]
   };
 
+  // All banners go in one block at the bottom of every page, below the page text,
+  // in the same order as before.
   function addTopButtons() {
     var article = document.querySelector(".md-content__inner");
     var logo = document.querySelector("a.md-header__button.md-logo");
     if (!article || !logo || article.querySelector(".live-bar")) return;
 
     var home = logo.getAttribute("href").replace(/\/?$/, "/");
-    var title = article.querySelector("h1");
-    var bearspaw = withEmbed(bearspawBanner(home), EMBEDS.bearspaw);
-    var banner = meshMonitoringBanner(home);
-    var bar = liveBar();
+    var items = [
+      hubBanner(),
+      withEmbed(lagoonChatBanner(home), EMBEDS.lagoonChat),
+      withEmbed(bearspawBanner(home), EMBEDS.bearspaw),
+      meshMonitoringBanner(home),
+      liveBar(),
+      withEmbed(cartoBanner(), EMBEDS.carto),
+      corescopeBanner(),
+      beaconBanner(),
+      meshMapperBanner(),
+      yycMeshMapBanner(),
+      potatoMeshBanner(home),
+      meshMonitorBanner(),
+      withEmbed(krabsBanner(), EMBEDS.krabs),
+      joinYycMeshCoreBanner(home),
+      joinYycReticulumBanner(home),
+      withEmbed(calgaryMeshBanner(home), EMBEDS.calgaryMesh),
+      withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh),
+      withEmbed(usaMeshBanner(home), EMBEDS.usaMesh),
+      canadaverseMqttBanner(home)
+    ];
+    // The homepage already has the Mesh Links / Mesh Bots buttons in its own text.
+    if (!article.querySelector(".md-button--neon")) items.push(featureButtons(home));
+    items.push(communityButtons(), channelsBanner(home));
 
-    if (title) {
-    var lagoonChat = withEmbed(lagoonChatBanner(home), EMBEDS.lagoonChat);
-    var hub = hubBanner();
-    title.insertAdjacentElement("afterend", hub);
-    hub.insertAdjacentElement("afterend", lagoonChat);
-    lagoonChat.insertAdjacentElement("afterend", bearspaw);
-    } else {
-      article.insertBefore(bearspaw, article.firstChild);
-    }
-    bearspaw.insertAdjacentElement("afterend", banner);
-    banner.insertAdjacentElement("afterend", bar);
-    var carto = withEmbed(cartoBanner(), EMBEDS.carto);
-    bar.insertAdjacentElement("afterend", carto);
-    var corescope = corescopeBanner();
-    carto.insertAdjacentElement("afterend", corescope);
-    var beacon = beaconBanner();
-    corescope.insertAdjacentElement("afterend", beacon);
-    var meshMapper = meshMapperBanner();
-    beacon.insertAdjacentElement("afterend", meshMapper);
-    var yycMeshMap = yycMeshMapBanner();
-    meshMapper.insertAdjacentElement("afterend", yycMeshMap);
-    var potato = potatoMeshBanner(home);
-    yycMeshMap.insertAdjacentElement("afterend", potato);
-    var meshMonitor = meshMonitorBanner();
-    potato.insertAdjacentElement("afterend", meshMonitor);
-    var krabs = withEmbed(krabsBanner(), EMBEDS.krabs);
-    meshMonitor.insertAdjacentElement("afterend", krabs);
-    var joinMeshCore = joinYycMeshCoreBanner(home);
-    krabs.insertAdjacentElement("afterend", joinMeshCore);
-    var joinReticulum = joinYycReticulumBanner(home);
-    joinMeshCore.insertAdjacentElement("afterend", joinReticulum);
-    var calgaryMesh = withEmbed(calgaryMeshBanner(home), EMBEDS.calgaryMesh);
-    joinReticulum.insertAdjacentElement("afterend", calgaryMesh);
-    var canadaMesh = withEmbed(canadaMeshBanner(home), EMBEDS.canadaMesh);
-    calgaryMesh.insertAdjacentElement("afterend", canadaMesh);
-    var usaMesh = withEmbed(usaMeshBanner(home), EMBEDS.usaMesh);
-    canadaMesh.insertAdjacentElement("afterend", usaMesh);
-    var canadaverseMqtt = canadaverseMqttBanner(home);
-    usaMesh.insertAdjacentElement("afterend", canadaverseMqtt);
+    var block = document.createElement("div");
+    block.className = "page-banners";
+    items.forEach(function (el) { block.appendChild(el); });
 
-    var feature = article.querySelector(".md-button--neon");
-    if (feature) {
-      feature = feature.closest("p") || feature;
-    } else {
-      feature = featureButtons(home);
-      canadaverseMqtt.insertAdjacentElement("afterend", feature);
-    }
-
-    var community = communityButtons();
-    feature.insertAdjacentElement("afterend", community);
-    community.insertAdjacentElement("afterend", channelsBanner(home));
+    // Put the block after the page text, but before the "last updated" / feedback
+    // footer Material adds at the end of the article, if any.
+    var footer = article.querySelector(":scope > aside.md-source-file, :scope > form.md-feedback");
+    if (footer) article.insertBefore(block, footer);
+    else article.appendChild(block);
   }
 
   if (typeof document$ !== "undefined") {

@@ -2017,3 +2017,10 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset .embed-panel iframe { height: 520px; }
 }
+
+/* All banners sit in one block at the bottom of every page */
+.md-typeset .page-banners {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}

@@ -3,6 +3,15 @@
 Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
+
+## 2026-12-23
+
+### Banners moved to the bottom of every page
+- All banners (Mesh Monitoring Hub down to Mesh Channels) now sit in one block at the
+  bottom of every page, below the page text, instead of under the page title. Order
+  is unchanged. The homepage's own Mesh Links / Mesh Bots buttons stay in its text.
+- The block has a thin divider line above it. Stylesheet `v=35`, script `v=31`.
+
 ## 2026-12-06
 
 ### Mesh Channels page
