@@ -6,6 +6,15 @@ Newest changes are listed first.
 
 ## 2026-12-25
 
+### Meshtastic trademark guidelines
+- Footer notice (every page and the embed codes page) now uses Meshtastic's attribution
+  statement word for word, with the non-affiliation line and the ® symbol on the first
+  mention: "Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software
+  components are released under various licenses, see GitHub for details. No warranty is
+  provided - use at your own risk." Replaces the earlier "trademark of the Meshtastic
+  Project" wording. "M Powered" is now spelled "M-Powered".
+- Checked: no meshtastic.org/e/# channel links and no official Meshtastic logo on the site.
+
 ### Meshtastic trademark notice in the footer
 - Added the notice "AlbertaMesh.ca & MeshMonitoring.com is not affiliated with Meshtastic.
   Meshtastic is a registered trademark of the Meshtastic Project. ..." to the footer of
