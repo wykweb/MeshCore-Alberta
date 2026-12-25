@@ -708,6 +708,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#testing-the-route-to-a-repeater" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Testing the route to a repeater
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#reading-a-neighbors-reply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3205,6 +3216,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#testing-the-route-to-a-repeater" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Testing the route to a repeater
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#reading-a-neighbors-reply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3458,9 +3480,33 @@ one reply.</p>
 </tr>
 </tbody>
 </table>
-<p>For <code>find-path</code> and <code>find-best-path</code>, replace <code>a1b2</code> with the first characters of the
-node's public key, which <code>!neighbors</code> shows after its name. Aspen must have heard that
-node's advert, and not every node answers.</p>
+<p>For <code>find-path</code> and <code>find-best-path</code>, replace <code>a1b2</code> with the start of the node's public
+key. See <a href="#testing-the-route-to-a-repeater">Testing the route to a repeater</a>.</p>
+<h3 id="testing-the-route-to-a-repeater">Testing the route to a repeater<a class="headerlink" href="#testing-the-route-to-a-repeater" title="Permanent link">&para;</a></h3>
+<p><code>find-best-path</code> needs to know <strong>which repeater</strong> to test, so add the first few
+characters of its public key. For example, for a repeater whose key starts with <code>d2</code>:</p>
+<div class="highlight"><pre><span></span><code>!@aspen find-best-path d2
+</code></pre></div>
+<p>If you leave them out, Aspen replies <code>prefix: required argument missing</code>.</p>
+<p><strong>To find the characters:</strong></p>
+<ol>
+<li>In the MeshCore app, open the repeater in your contacts.</li>
+<li>Look at its <strong>public key</strong>, a long string of numbers and the letters <code>a</code> to <code>f</code>.
+   <code>!neighbors</code> also shows the start of it, after the node's name.</li>
+<li>Use the first 4 characters, such as <code>a1b2</code>. Two can be enough, but if several nodes
+   match, Aspen asks for more.</li>
+</ol>
+<p><strong>Good to know:</strong></p>
+<ul>
+<li><strong>Aspen must already know the repeater.</strong> It needs to have heard its advert. If it
+  hasn't, send an advert from the repeater and try again.</li>
+<li><strong>It can take up to 5 minutes.</strong> Aspen tries up to 3 routes, twice each, then reports
+  which one worked best.</li>
+<li><strong>A private repeater may not answer.</strong> Aspen logs in as a guest, so the test may fail
+  if the repeater has a guest password.</li>
+<li><strong><code>!find-path</code> is quicker.</strong> <code>!find-path a1b2</code> looks for just one route and doesn't
+  need Aspen's name.</li>
+</ul>
 <h3 id="reading-a-neighbors-reply">Reading a <code>!neighbors</code> reply<a class="headerlink" href="#reading-a-neighbors-reply" title="Permanent link">&para;</a></h3>
 <p><code>!neighbors</code> lists nodes whose adverts Aspen has heard, newest first, one per reply.
 They can be far away, not only next to Aspen. For example:</p>
@@ -3635,6 +3681,7 @@ Call the bot by name with <code>!@aspen</code>:</p>
 </tr>
 </tbody>
 </table>
+<p><code>!@aspen board</code> on its own is incomplete, so always add <code>put</code>, <code>get</code>, <code>list</code> or <code>delete</code>.</p>
 <p>Each board holds up to 8 notices.</p>
 <div class="admonition note">
 <p class="admonition-title">The board is public</p>
@@ -3666,6 +3713,8 @@ off or out of range. Everyone is welcome: the public password is <strong><code>h
 <li><strong>The spelling is wrong.</strong> For example, use <code>!neighbors</code>, not <code>!neighbours</code>.</li>
 </ul>
 </li>
+<li>If the reply says <strong>required argument missing</strong>, the command needs something after it.
+  Send <code>!help</code> and the command's name, for example <code>!help find-best-path</code>.</li>
 <li>Check your radio against the <a href="../configuration/">Calgary settings</a>.</li>
 <li>For direct messages, send your advert and try again.</li>
 <li>Send <code>!ping</code> on <code>#test</code>. If other bots answer but Aspen does not, you may be out of its
