@@ -3416,7 +3416,7 @@ send it a direct message.</p>
 </tr>
 <tr>
 <td><code>!help</code></td>
-<td>The list of commands, in one message. Put <code>!</code> before the one you want</td>
+<td>The list of commands, in one message</td>
 </tr>
 <tr>
 <td><code>!help ping</code></td>
@@ -3428,7 +3428,7 @@ send it a direct message.</p>
 </tr>
 <tr>
 <td><code>!status</code></td>
-<td>The bot's status</td>
+<td>Whether it is working normally</td>
 </tr>
 <tr>
 <td><code>!uptime</code></td>
@@ -3479,7 +3479,7 @@ send it a direct message.</p>
 </tr>
 <tr>
 <td><code>!air</code></td>
-<td>Aspen's own airtime and send queue</td>
+<td>Whether Aspen's radio is busy, and how many messages it has sent</td>
 </tr>
 </tbody>
 </table>
@@ -3513,7 +3513,7 @@ characters of its public key. For example, for a repeater whose key starts with 
 <h3 id="reading-a-neighbors-reply">Reading a <code>!neighbors</code> reply<a class="headerlink" href="#reading-a-neighbors-reply" title="Permanent link">&para;</a></h3>
 <p><code>!neighbors</code> lists nodes whose adverts Aspen has heard, newest first, one per reply.
 They can be far away, not only next to Aspen. For example:</p>
-<div class="highlight"><pre><span></span><code>[q:0f] Seen 1/8 Haysboro f55e4b9b; age 60s; heard 2 hops; route unknown; RSSI -73 dBm; SNR 2 dB; !neighbors 2
+<div class="highlight"><pre><span></span><code>[q:0f] 1 of 8: Haysboro (key f55e4b9b), heard 1 minute ago, through 2 repeaters. Next: !neighbors 2
 </code></pre></div>
 <table>
 <thead>
@@ -3528,37 +3528,27 @@ They can be far away, not only next to Aspen. For example:</p>
 <td>A tag Aspen adds to channel replies; ignore it</td>
 </tr>
 <tr>
-<td><code>Seen 1/8</code></td>
+<td><code>1 of 8</code></td>
 <td>Number 1 of 8 in the list</td>
 </tr>
 <tr>
-<td><code>Haysboro f55e4b9b</code></td>
+<td><code>Haysboro (key f55e4b9b)</code></td>
 <td>The node's name and the start of its public key</td>
 </tr>
 <tr>
-<td><code>age 60s</code></td>
-<td>Aspen heard its advert 60 seconds ago</td>
+<td><code>heard 1 minute ago</code></td>
+<td>When Aspen last heard its advert</td>
 </tr>
 <tr>
-<td><code>heard 2 hops</code></td>
-<td>The advert came through 2 repeaters</td>
+<td><code>through 2 repeaters</code></td>
+<td>How the advert reached Aspen; <code>direct</code> means no repeaters</td>
 </tr>
 <tr>
-<td><code>route unknown</code></td>
-<td>Aspen has no saved route back to that node</td>
-</tr>
-<tr>
-<td><code>RSSI -73 dBm; SNR 2 dB</code></td>
-<td>Signal strength and quality as Aspen received it</td>
-</tr>
-<tr>
-<td><code>!neighbors 2</code></td>
+<td><code>Next: !neighbors 2</code></td>
 <td>Send this to see the next one</td>
 </tr>
 </tbody>
 </table>
-<p>When the advert came through repeaters, the signal is from the <strong>last repeater</strong>, not
-from the node itself.</p>
 <p>To see the whole list, ask by direct message so you don't fill the channel.</p>
 <h3 id="tools-and-fun">Tools and fun<a class="headerlink" href="#tools-and-fun" title="Permanent link">&para;</a></h3>
 <table>
@@ -3571,7 +3561,7 @@ from the node itself.</p>
 <tbody>
 <tr>
 <td><code>!calc (2+3)*4</code></td>
-<td>A calculator: <code>= 20</code></td>
+<td>A calculator: <code>(2+3)*4 = 20</code></td>
 </tr>
 <tr>
 <td><code>!convert 10 km mi</code></td>
