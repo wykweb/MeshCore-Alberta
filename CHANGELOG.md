@@ -18,7 +18,9 @@ Newest changes are listed first.
 - Added **Testing the route to a repeater**: how to find the public key characters, what
   to expect, and what "required argument missing" means.
 - Aspen Bot now has a short name, `!@a` (`!@aspen` still works). Updated the examples on
-  both bot pages and explained how to reach only Aspen Bot on a channel.
+  both bot pages. Other bots may still answer on a channel, so for Aspen Bot alone the
+  pages suggest a direct message.
+- `!help` on Aspen Bot now sends the whole command list in one message.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.
 - New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and

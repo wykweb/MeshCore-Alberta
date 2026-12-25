@@ -21,14 +21,15 @@ Your radio needs the [Calgary settings](configuration.md) to reach any of them.
 - **On channels:** it listens on `#bot` and `#test`, and replies on the same channel.
 - **By direct message:** it replies only to you. Notes and reminders work only this way.
 - **Not on Public:** it does not answer there.
-- **To reach only Aspen Bot** on a channel, add its short name: `!@a ping`. The longer
+- **To call Aspen Bot by name** on a channel, add its short name: `!@a ping`. The longer
   `!@aspen ping` does the same. Keep the `!` at the front, because `@a ping` without it
   gets no answer.
 - **Two commands** on channels always need the name: the [notice board](#notice-board)
   and `find-best-path`. By direct message, you never need it.
 
 Other bots on `#bot` and `#test` may answer the same command, so you can get more than
-one reply. Use `!@a` when you want only Aspen Bot.
+one reply, sometimes even when you call Aspen Bot by name. To hear from Aspen Bot alone,
+send it a direct message.
 
 ### Send it a direct message
 
@@ -46,7 +47,7 @@ These work on `#bot`, on `#test` and by direct message.
 | Command | What you get |
 |---|---|
 | `!ping` | `Pong` |
-| `!help` | The list of commands |
+| `!help` | The list of commands, in one message. Put `!` before the one you want |
 | `!help ping` | How to use one command |
 | `!about` | A short introduction |
 | `!status` | The bot's status |
