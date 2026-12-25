@@ -23,6 +23,7 @@ Newest changes are listed first.
 - `!help` on Aspen Bot now sends the whole command list in one message.
 - Aspen Bot's answers are now in plain language. Updated the `!neighbors` example and the
   command descriptions to match.
+- Added **Reading an `!mt` reply**: what `direct` and codes like `6d` mean.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.
 - New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and

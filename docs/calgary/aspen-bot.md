@@ -100,6 +100,19 @@ If you leave them out, Aspen replies `prefix: required argument missing`.
 - **`!find-path` is quicker.** `!find-path a1b2` looks for just one route and doesn't
   need Aspen's name.
 
+### Reading an `!mt` reply
+
+`!mt 5` listens for 5 seconds and lists every way your message reached Aspen. For
+example:
+
+```text
+[q:0f] Your message reached me 8 ways: direct | 6d | 29 | b3 | be | 53 | 1c | 33
+```
+
+- **`direct`** means Aspen heard your radio itself, with no repeater.
+- **`6d`** means it came through one repeater, whose public key starts with `6d`.
+- **`6d,29`** would mean it came through two repeaters, one after the other.
+
 ### Reading a `!neighbors` reply
 
 `!neighbors` lists nodes whose adverts Aspen has heard, newest first, one per reply.
