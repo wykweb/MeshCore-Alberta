@@ -14,6 +14,9 @@ Newest changes are listed first.
   provided - use at your own risk." Replaces the earlier "trademark of the Meshtastic
   Project" wording. "M Powered" is now spelled "M-Powered".
 - Checked: no meshtastic.org/e/# channel links and no official Meshtastic logo on the site.
+- The Join Mesh Canadaverse MQTT banner now uses `docs/assets/canadaverse-mqtt.webp`, a crop
+  of the original artwork without the "MESHTASTIC CANADAVERSE" wording. The old
+  `canadaverse-meshtastic.webp` is no longer used. Script `v=33`.
 
 ### Meshtastic trademark notice in the footer
 - Added the notice "AlbertaMesh.ca & MeshMonitoring.com is not affiliated with Meshtastic.
