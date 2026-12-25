@@ -8,6 +8,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   favicon: assets/MeshCore-Canada-Favicon.png       # optional
   logo: assets/MeshCore-Canada-Favicon.png             # optional
   palette:
@@ -20,6 +21,7 @@ theme:
 
 extra_css:
   - stylesheets/extra.css?v=35
+  - stylesheets/meshtail-banner.css?v=1
   - assets/regions/regions.css
 
 extra_javascript:

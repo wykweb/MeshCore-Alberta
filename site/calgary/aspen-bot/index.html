@@ -4004,8 +4004,8 @@ on its own.</p>
 <p>Ask for the list:</p>
 <div class="highlight"><pre><span></span><code>!@aspen board list
 </code></pre></div>
-<p>Aspen answers with the <strong>names</strong> only, not the messages:</p>
-<div class="highlight"><pre><span></span><code>Board (1): [christmas]
+<p>Aspen answers with the <strong>names</strong> in brackets, and how to read one:</p>
+<div class="highlight"><pre><span></span><code>Board (1): [christmas]. To read one: !@a board get christmas
 </code></pre></div>
 </li>
 <li>
@@ -4019,7 +4019,7 @@ on its own.</p>
 </ol>
 <p><strong>If there is more than one,</strong> read them one at a time. There is no command to read them all
 together. For example, if the list says:</p>
-<div class="highlight"><pre><span></span><code>Board (3): [christmas] [meetup] [net]
+<div class="highlight"><pre><span></span><code>Board (3): [christmas] [meetup] [net]. To read one: !@a board get christmas
 </code></pre></div>
 <p>send one command for each name, and wait for the answer before sending the next:</p>
 <table>
@@ -4048,7 +4048,8 @@ together. For example, if the list says:</p>
 <p><strong>By direct message: your private notes</strong></p>
 <p>It works the same way, without the bot's name:</p>
 <ol>
-<li>Send <code>!notes</code>. Aspen answers with the names, such as <code>Notes (2): [antenna] [net]</code>.</li>
+<li>Send <code>!notes</code>. Aspen answers with the names, such as
+   <code>Notes (2): [antenna] [net]. To read one: !recall antenna</code>.</li>
 <li>Send <code>!recall antenna</code> to read the first, then <code>!recall net</code> to read the second.</li>
 </ol>
 <h3 id="which-one-should-i-use">Which one should I use?<a class="headerlink" href="#which-one-should-i-use" title="Permanent link">&para;</a></h3>
@@ -4158,7 +4159,8 @@ message.</p>
 steps, and they are the same on all eight channels.</p>
 <p><strong>1. See what is posted.</strong> For example, on <code>#yyc</code>:</p>
 <p><code>!@a board list</code></p>
-<p>Aspen answers with the names, such as <code>Board (2): [christmas] [net]</code>.</p>
+<p>Aspen answers with the names, such as
+<code>Board (2): [christmas] [net]. To read one: !@a board get christmas</code>.</p>
 <p><strong>2. Read one.</strong> Use a name from the list, without the brackets:</p>
 <p><code>!@a board get christmas</code></p>
 <p>Aspen answers <code>Merry Christmas YYC Meshcore!</code></p>
@@ -4184,7 +4186,7 @@ steps, and they are the same on all eight channels.</p>
 </tr>
 </tbody>
 </table>
-<p><code>christmas</code>, <code>net</code> and <code>meetup</code> are only examples. If Aspen answers <code>No board entries</code>,
+<p><code>christmas</code>, <code>net</code> and <code>meetup</code> are only examples. If Aspen answers <code>No board entries yet</code>,
 nothing is posted on that channel yet. You cannot read the <code>#yyc</code> board from <code>#bot</code>.</p>
 </div>
 <h3 id="board-commands">Board commands<a class="headerlink" href="#board-commands" title="Permanent link">&para;</a></h3>
@@ -4219,7 +4221,7 @@ nothing is posted on that channel yet. You cannot read the <code>#yyc</code> boa
 <ol>
 <li>
 <p><strong>See what is there.</strong> Send <code>!@a board list</code>. If the board is empty, Aspen answers:</p>
-<div class="highlight"><pre><span></span><code>No board entries
+<div class="highlight"><pre><span></span><code>No board entries yet. To post one: !@a board put NAME TEXT
 </code></pre></div>
 </li>
 <li>
@@ -4231,7 +4233,7 @@ nothing is posted on that channel yet. You cannot read the <code>#yyc</code> boa
 </li>
 <li>
 <p><strong>Check the list.</strong> Send <code>!@a board list</code> again:</p>
-<div class="highlight"><pre><span></span><code>Board (1): [net]
+<div class="highlight"><pre><span></span><code>Board (1): [net]. To read one: !@a board get net
 </code></pre></div>
 <p>The number is how many notices there are, and the names are in brackets.</p>
 </li>

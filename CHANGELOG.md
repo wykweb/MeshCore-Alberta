@@ -6,6 +6,11 @@ Newest changes are listed first.
 
 ## 2026-12-25
 
+### Meshtail banner on every page
+- Added a banner for the [Meshtail](https://meshtail.app/) MeshCore app at the very top of
+  every page, with its logo and App Store and Google Play links. Markup: `overrides/main.html`.
+  Styles: `docs/stylesheets/meshtail-banner.css`. Logo: `docs/assets/meshtail-logo.webp`.
+
 ### Aspen Bot on six more channels
 - Aspen Bot joined `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and `#emergency`. It
   answers there only by name (`!@a`). Updated both bot pages and the notice board guide.
