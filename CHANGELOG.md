@@ -12,6 +12,8 @@ Newest changes are listed first.
 - Notice board guide: added an example of posting the same notice on every channel, and a
   note that `!@a` and `!@aspen` both work.
 - Notice board guide: added a note on reading a board on any channel, with examples.
+- Added **Private notes or notice board?**: a side-by-side comparison, whether they show up by
+  themselves, who sees what, and which one to use.
 - Added a note near the top of the Aspen page listing every channel with Aspen Bot and a
   notice board.
 

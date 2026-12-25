@@ -3829,6 +3829,41 @@ people can read it hours or days later.</p>
 <code>#chat</code> <code>#weather</code> <code>#news</code> <code>#emergency</code>. It does not work on other channels or by direct
 message.</p>
 <p><strong>Each channel has its own board</strong>, so a notice posted on <code>#yyc</code> does not show on <code>#bot</code>.</p>
+<div class="admonition note">
+<p class="admonition-title">How to read a board on any of these channels</p>
+<p>Open the channel whose board you want, and send your message <strong>there</strong>. It takes two
+steps, and they are the same on all eight channels.</p>
+<p><strong>1. See what is posted.</strong> For example, on <code>#yyc</code>:</p>
+<p><code>!@a board list</code></p>
+<p>Aspen answers with the names, such as <code>Board (2): [christmas] [net]</code>.</p>
+<p><strong>2. Read one.</strong> Use a name from the list, without the brackets:</p>
+<p><code>!@a board get christmas</code></p>
+<p>Aspen answers <code>Merry Christmas YYC Meshcore!</code></p>
+<table>
+<thead>
+<tr>
+<th>To read the board on</th>
+<th>Send this on that channel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#yyc</code></td>
+<td><code>!@a board list</code>, then <code>!@a board get christmas</code></td>
+</tr>
+<tr>
+<td><code>#calgary</code></td>
+<td><code>!@a board list</code>, then <code>!@a board get net</code></td>
+</tr>
+<tr>
+<td><code>#news</code></td>
+<td><code>!@a board list</code>, then <code>!@a board get meetup</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>christmas</code>, <code>net</code> and <code>meetup</code> are only examples. If Aspen answers <code>No board entries</code>,
+nothing is posted on that channel yet. You cannot read the <code>#yyc</code> board from <code>#bot</code>.</p>
+</div>
 <h3 id="board-commands">Board commands<a class="headerlink" href="#board-commands" title="Permanent link">&para;</a></h3>
 <p>Start every board command with <code>!@a board</code>, or <code>!@aspen board</code> if you prefer:</p>
 <table>

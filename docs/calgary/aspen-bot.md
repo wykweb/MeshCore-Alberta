@@ -184,6 +184,48 @@ To let the bot decide for you, separate 2 to 8 choices with `|`:
 - **Speed:** `m/s` `km/h` `mph` `kn` `ft/s`
 - **Time:** `ms` `s` `min` `h` `d` `wk`
 
+## Private notes or notice board?
+
+Aspen Bot can save two kinds of messages. They look alike but work differently:
+
+| | Private notes | Notice board |
+|---|---|---|
+| **What it is for** | Your own reminders to yourself | Messages for everyone on a channel |
+| **Where it works** | Direct message to Aspen Bot only | [Eight channels](#how-aspen-bot-answers), not direct message |
+| **Who can read it** | Only you, by asking the bot | Anyone on that channel |
+| **Save** | `!remember net Tuesday 8pm` | `!@a board put net Tuesday 8pm` |
+| **Read** | `!recall net` | `!@a board get net` |
+| **List** | `!notes` | `!@a board list` |
+| **Delete** | `!forget net` | `!@a board delete net` |
+
+### Do they show up by themselves?
+
+**No.** Someone has to send a command to read a note or a notice. Aspen Bot never posts them
+on its own.
+
+On a channel, everyone can still see the messages as they are sent:
+
+- **When you post a notice,** everyone on the channel sees your command, including the text,
+  and Aspen's `Saved board entry` reply.
+- **When someone reads a notice,** Aspen answers on the channel, so everyone sees the answer,
+  not only the person who asked.
+
+The board is most useful for people who come along later and missed the first message.
+
+### Which one should I use?
+
+| You want to | Use |
+|---|---|
+| Remember something yourself, such as a repeater setting | A [private note](#private-notes) |
+| Tell a channel about a net or a meetup | The [notice board](#notice-board) |
+| Reach everyone on a channel right now | A normal message on the channel |
+| Be told something at a certain time | A [reminder](#reminders): the only one Aspen sends by itself, and only to you |
+
+!!! warning "Don't send private notes on a channel"
+
+    If you send `!remember` on a channel, Aspen does not save it, and everyone there sees what
+    you typed. Open **Aspen Bot** in your contacts first, and send it there.
+
 ## Private notes
 
 By **direct message only**. Each person has their own notes, and they are still there
