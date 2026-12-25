@@ -787,6 +787,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Notice board">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#board-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-it-post-a-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: post a notice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#board-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board limits
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3306,6 +3345,45 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Notice board">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#board-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board commands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#try-it-post-a-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Try it: post a notice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#board-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board limits
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -3691,8 +3769,13 @@ Notes are stored on the node, so do not save passwords or channel keys.</p>
 you. If it has not heard from you for a while, the reminder may not arrive.</p>
 </div>
 <h2 id="notice-board">Notice board<a class="headerlink" href="#notice-board" title="Permanent link">&para;</a></h2>
-<p><code>#bot</code> and <code>#test</code> each have a small notice board that anyone on the channel can use.
-Call the bot by name with <code>!@a</code>:</p>
+<p>The notice board is a place to leave short messages for everyone on a channel, such as net
+times, meetups or a repeater that is down. A notice stays until someone removes it, so
+people can read it hours or days later.</p>
+<p><code>#bot</code> and <code>#test</code> each have their own board. It works only on those channels, not by direct
+message.</p>
+<h3 id="board-commands">Board commands<a class="headerlink" href="#board-commands" title="Permanent link">&para;</a></h3>
+<p>Start every board command with <code>!@a board</code>, or <code>!@aspen board</code> if you prefer:</p>
 <table>
 <thead>
 <tr>
@@ -3702,29 +3785,69 @@ Call the bot by name with <code>!@a</code>:</p>
 </thead>
 <tbody>
 <tr>
-<td><code>!@a board put net Tuesday 8pm</code></td>
-<td>Posts a notice called <code>net</code></td>
-</tr>
-<tr>
-<td><code>!@a board get net</code></td>
-<td>Reads it</td>
-</tr>
-<tr>
 <td><code>!@a board list</code></td>
-<td>Lists the notices</td>
+<td>Shows the names of all notices</td>
 </tr>
 <tr>
-<td><code>!@a board delete net</code></td>
-<td>Removes it</td>
+<td><code>!@a board get NAME</code></td>
+<td>Reads one notice</td>
+</tr>
+<tr>
+<td><code>!@a board put NAME TEXT</code></td>
+<td>Posts a notice, or replaces the one with that name</td>
+</tr>
+<tr>
+<td><code>!@a board delete NAME</code></td>
+<td>Removes a notice</td>
 </tr>
 </tbody>
 </table>
-<p><code>!@a board</code> on its own is incomplete, so always add <code>put</code>, <code>get</code>, <code>list</code> or <code>delete</code>.</p>
-<p>Each board holds up to 8 notices.</p>
-<div class="admonition note">
+<h3 id="try-it-post-a-notice">Try it: post a notice<a class="headerlink" href="#try-it-post-a-notice" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><strong>See what is there.</strong> Send <code>!@a board list</code>. If the board is empty, Aspen answers:</p>
+<div class="highlight"><pre><span></span><code>No board entries
+</code></pre></div>
+</li>
+<li>
+<p><strong>Post a notice.</strong> The first word after <code>put</code> is its name. Everything after that is the
+   message:</p>
+<div class="highlight"><pre><span></span><code>!@a board put net Tuesday 8pm on #yyc
+</code></pre></div>
+<p>Aspen answers <code>Saved board entry net</code>.</p>
+</li>
+<li>
+<p><strong>Check the list.</strong> Send <code>!@a board list</code> again:</p>
+<div class="highlight"><pre><span></span><code>Board (1): [net]
+</code></pre></div>
+<p>The number is how many notices there are, and the names are in brackets.</p>
+</li>
+<li>
+<p><strong>Read it.</strong> Send <code>!@a board get net</code>, without the brackets:</p>
+<div class="highlight"><pre><span></span><code>Tuesday 8pm on #yyc
+</code></pre></div>
+</li>
+<li>
+<p><strong>Remove it when it is over.</strong> Send <code>!@a board delete net</code>. Aspen answers
+   <code>Deleted board entry net</code>.</p>
+</li>
+</ol>
+<p>To <strong>change</strong> a notice, post it again with the same name. The new text replaces the old.</p>
+<h3 id="board-limits">Board limits<a class="headerlink" href="#board-limits" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Each board holds up to <strong>8 notices</strong>. When it is full, Aspen answers
+  <code>KV capacity exhausted</code>. Delete an old notice, then try again.</li>
+<li>A name is <strong>one word</strong>, up to 26 characters. Use <code>field-day</code>, not <code>field day</code>.</li>
+<li>A message can be up to 120 characters.</li>
+<li>If you see <code>No board entry</code>, check the name with <code>!@a board list</code>.</li>
+<li>If you see <code>required argument missing</code>, a word is missing. <code>!@a board</code> on its own is not
+  enough, so add <code>list</code>, <code>get</code>, <code>put</code> or <code>delete</code>.</li>
+</ul>
+<div class="admonition warning">
 <p class="admonition-title">The board is public</p>
-<p>Anyone on the channel can read, change or delete any notice, so don't post
-anything private.</p>
+<p>Anyone on the channel can read, replace or delete any notice, and the board does not
+show who posted it. Don't post anything private, and add your call sign or name if
+people need to know who it is from.</p>
 </div>
 <h2 id="aspen-room">Aspen Room<a class="headerlink" href="#aspen-room" title="Permanent link">&para;</a></h2>
 <p>A room keeps its messages, so you can catch up on what you missed while your radio was
