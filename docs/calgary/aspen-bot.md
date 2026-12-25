@@ -61,6 +61,31 @@ These work on `#bot`, on `#test` and by direct message.
 | `!find-path a1b2` | Looks for a route to a node, using the first characters of its public key |
 | `!air` | Aspen's own airtime and send queue |
 
+### Reading a `!neighbors` reply
+
+`!neighbors` lists nodes whose adverts Aspen has heard, newest first, one per reply.
+They can be far away, not only next to Aspen. For example:
+
+```text
+[q:0f] Seen 1/8 Haysboro f55e4b9b; age 60s; heard 2 hops; route unknown; RSSI -73 dBm; SNR 2 dB; !neighbors 2
+```
+
+| Part | Meaning |
+|---|---|
+| `[q:0f]` | A tag Aspen adds to channel replies; ignore it |
+| `Seen 1/8` | Number 1 of 8 in the list |
+| `Haysboro f55e4b9b` | The node's name and the start of its public key |
+| `age 60s` | Aspen heard its advert 60 seconds ago |
+| `heard 2 hops` | The advert came through 2 repeaters |
+| `route unknown` | Aspen has no saved route back to that node |
+| `RSSI -73 dBm; SNR 2 dB` | Signal strength and quality as Aspen received it |
+| `!neighbors 2` | Send this to see the next one |
+
+When the advert came through repeaters, the signal is from the **last repeater**, not
+from the node itself.
+
+To see the whole list, ask by direct message so you don't fill the channel.
+
 ### Tools and fun
 
 | Command | What you get |
