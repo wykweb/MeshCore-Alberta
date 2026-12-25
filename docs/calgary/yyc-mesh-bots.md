@@ -90,6 +90,7 @@ example `@BearClaw how busy is the mesh today?`
 | **MeshcoreAlberta.ca** | Calgary NW | Active on some channels only | `#bot`, `#test`, `#testing` and more |
 | **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
+| 🍃 **[Aspen Bot](aspen-bot.md)** | Calgary | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test` |
 
 ## MeshCore Bot Commands
 
@@ -127,8 +128,24 @@ Both bots respond to the same commands.
 Both also give forecasts: `snow` for the snow forecast, `wind` for the wind
 forecast and `rain` for the rain forecast.
 
+### Aspen Bot
+
+Every command starts with `!`:
+
+`!ping` `!help` `!about` `!status` `!uptime` `!version` `!test` `!signal` `!path`
+`!mt` `!neighbors` `!find-path` `!air` `!calc` `!convert` `!roll` `!choose`
+
+By direct message, it also keeps private notes (`!remember` `!recall` `!notes`
+`!forget`) and sends reminders (`!remind` `!reminders` `!cancel`).
+
+`#bot` and `#test` each have a shared notice board. Call the bot by name to use it, for
+example `!@aspen board list`.
+
+See **[Aspen Bot & Room](aspen-bot.md)** for every command with examples, and how to join
+Aspen Room.
+
 ### Tips
 
 - `test` and `ping` trigger every bot that hears the command, so they are a quick
-  way to check which bots are in range.
+  way to check which bots are in range. Aspen Bot needs `!test` or `!ping`.
 - `path` shows the route your message took through the MeshCore repeaters.

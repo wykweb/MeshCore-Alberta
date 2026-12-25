@@ -20,6 +20,8 @@ This repository holds the source of the albertamesh.ca website.
 - **[YYC Mesh Bots](https://albertamesh.ca/calgary/yyc-mesh-bots/)**: the
   Meshtastic and MeshCore bots serving the Calgary mesh, the channels they run
   on, and the commands they respond to, including the AI bots.
+- **[Aspen Bot & Room](https://albertamesh.ca/calgary/aspen-bot/)**: every Aspen Bot
+  command with examples, plus notes, reminders, the notice board and Aspen Room.
 - **Regional networks**: overview and configuration pages for
   [Calgary](https://albertamesh.ca/calgary/), [Airdrie](https://albertamesh.ca/airdrie/),
   [Edmonton](https://albertamesh.ca/edmonton/), [Red Deer](https://albertamesh.ca/red-deer/)

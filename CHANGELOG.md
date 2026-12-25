@@ -4,6 +4,18 @@ Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
 
+## 2026-12-24
+
+### New page: Aspen Bot & Room
+- Created `docs/calgary/aspen-bot.md` and added it to the menu under **Calgary** (after
+  YYC Mesh Bots): what Aspen is, how Aspen Bot answers, every command with examples,
+  private notes, reminders, the `#bot` / `#test` notice board, how to join Aspen Room,
+  and what to check when there is no reply.
+- YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
+  section, and a tip that it needs `!test` or `!ping`.
+- New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and
+  https://live.meshcore.ca/
+
 ## 2026-12-23
 
 ### Banners moved to the bottom of every page

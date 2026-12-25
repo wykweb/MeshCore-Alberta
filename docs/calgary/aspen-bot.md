@@ -1,0 +1,162 @@
+# Aspen Bot & Room
+
+**Aspen** is a Calgary MeshCore node that does several jobs on one small radio
+(a XIAO ESP32-S3 with a Wio SX1262). It runs
+[MeshCore Aspen](https://ve6slp.ca/projects/meshcore/){ target="_blank" rel="noopener" },
+firmware by VE6SLP.
+
+| Name on the mesh | What it is | What you do with it |
+|---|---|---|
+| 🍃 **Aspen Bot** | Command bot | Send it commands that start with `!` |
+| 💬 **Aspen Room** | Room server | Log in to read and post messages that stay available |
+| 📡 **Aspen Repeater** | Repeater | Nothing: it passes mesh traffic along |
+| 👂 **Aspen Observer** | Observer | Nothing: it reports what it hears to the [meshcore.ca live map](https://live.meshcore.ca/){ target="_blank" rel="noopener" } |
+
+Your radio needs the [Calgary settings](configuration.md) to reach any of them.
+
+## How Aspen Bot answers
+
+- **Every command starts with `!`**, for example `!ping`. Without the `!`, Aspen Bot
+  stays quiet.
+- **On channels:** it listens on `#bot` and `#test`, and replies on the same channel.
+- **By direct message:** it replies only to you. Notes and reminders work only this way.
+- **Not on Public:** it does not answer there.
+- **One command** on channels also needs its name: the [notice board](#notice-board).
+
+Other bots on `#bot` and `#test` may answer the same command, so you can get more than
+one reply.
+
+### Send it a direct message
+
+1. Wait for **Aspen Bot** to appear in your MeshCore contacts. It shows up after your
+   radio hears its advert.
+2. Send your own advert, so the bot knows how to reply to you.
+3. Open **Aspen Bot** and send `!ping`. It answers `Pong`.
+
+## Commands
+
+These work on `#bot`, on `#test` and by direct message.
+
+### Check the bot
+
+| Command | What you get |
+|---|---|
+| `!ping` | `Pong` |
+| `!help` | The list of commands |
+| `!help ping` | How to use one command |
+| `!about` | A short introduction |
+| `!status` | The bot's status |
+| `!uptime` | How long it has been running |
+| `!version` | Its firmware version |
+
+### Check your signal and route
+
+| Command | What you get |
+|---|---|
+| `!test` | How your message arrived, its route and its signal |
+| `!signal` | How well Aspen heard you |
+| `!path` | The repeaters your message went through |
+| `!mt 5` | Listens for 5 seconds and lists each different route your message took (1 to 30 seconds) |
+| `!neighbors` | Nodes Aspen has heard |
+| `!find-path a1b2` | Looks for a route to a node, using the first characters of its public key |
+| `!air` | Aspen's own airtime and send queue |
+
+### Tools and fun
+
+| Command | What you get |
+|---|---|
+| `!calc (2+3)*4` | A calculator: `= 20` |
+| `!convert 10 km mi` | Unit conversion |
+| `!roll 2d6` | Dice; `!roll` alone rolls one six-sided die |
+
+To let the bot decide for you, separate 2 to 8 choices with `|`:
+
+```text
+!choose pizza|sushi|tacos
+```
+
+`!convert` knows these units. Capitals matter:
+
+- **Temperature:** `C` `F` `K`
+- **Distance:** `mm` `cm` `m` `km` `in` `ft` `yd` `mi` `nmi`
+- **Weight:** `mg` `g` `kg` `oz` `lb`
+- **Speed:** `m/s` `km/h` `mph` `kn` `ft/s`
+- **Time:** `ms` `s` `min` `h` `d` `wk`
+
+## Private notes
+
+By **direct message only**. Each person has their own notes, and they are still there
+after the bot restarts.
+
+| Command | What it does |
+|---|---|
+| `!remember net Tuesday 8pm` | Saves a note called `net` |
+| `!recall net` | Reads it back |
+| `!notes` | Lists your notes |
+| `!forget net` | Deletes it |
+
+The first word is the note's name, and the rest is the note, up to 120 characters.
+Notes are stored on the node, so do not save passwords or channel keys.
+
+## Reminders
+
+By **direct message only**.
+
+| Command | What it does |
+|---|---|
+| `!remind 10m check antenna` | Reminds you in 10 minutes. Use `s`, `m` or `h`, up to 24 hours |
+| `!reminders` | Lists your reminders and their ID numbers |
+| `!cancel ID` | Cancels the one with that ID |
+
+You can have 2 reminders waiting at a time.
+
+!!! warning "Don't rely on reminders for anything important"
+
+    Aspen Bot sends each reminder only once, and only if it knows a recent route to
+    you. If it has not heard from you for a while, the reminder may not arrive.
+
+## Notice board
+
+`#bot` and `#test` each have a small notice board that anyone on the channel can use.
+Call the bot by name with `!@aspen`:
+
+| Command | What it does |
+|---|---|
+| `!@aspen board put net Tuesday 8pm` | Posts a notice called `net` |
+| `!@aspen board get net` | Reads it |
+| `!@aspen board list` | Lists the notices |
+| `!@aspen board delete net` | Removes it |
+
+Each board holds up to 8 notices.
+
+!!! note "The board is public"
+
+    Anyone on the channel can read, change or delete any notice, so don't post
+    anything private.
+
+## Aspen Room
+
+A room keeps its messages, so you can catch up on what you missed while your radio was
+off or out of range.
+
+1. Wait for **Aspen Room** to appear in your MeshCore contacts, after your radio hears
+   its advert.
+2. Open it and choose to log in.
+3. Enter the guest password. If you don't have one, try leaving it blank.
+4. Once you are in, read the recent messages and post your own.
+
+Aspen Room is for messages between people. Send commands to **Aspen Bot** instead.
+
+## Weather and more
+
+Aspen Bot does not do weather, sports or jokes. The other
+[YYC Mesh Bots](yyc-mesh-bots.md#meshcore-bot-commands) do: for example, send
+`wx Calgary`, without the `!`, on `#bot`.
+
+## If you get no reply
+
+- Check that the command starts with `!`.
+- Check your radio against the [Calgary settings](configuration.md).
+- For direct messages, send your advert and try again.
+- Send `!ping` on `#test`. If other bots answer but Aspen does not, you may be out of its
+  range.
