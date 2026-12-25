@@ -10,6 +10,8 @@ Newest changes are listed first.
 - Added a banner for the [Meshtail](https://meshtail.app/) MeshCore app at the very top of
   every page, with its logo and App Store and Google Play links. Markup: `overrides/main.html`.
   Styles: `docs/stylesheets/meshtail-banner.css`. Logo: `docs/assets/meshtail-logo.webp`.
+- The region boundary editor and the banner embed codes page have their own copy of the banner,
+  because the theme does not build them. Change all three places together.
 
 ### Aspen Bot on six more channels
 - Aspen Bot joined `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and `#emergency`. It
