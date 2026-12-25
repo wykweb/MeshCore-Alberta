@@ -13,6 +13,8 @@ Newest changes are listed first.
   (public password `hello`),
   and what to check when something doesn't work, including the "target required" reply.
 - Added **Reading a `!neighbors` reply**: a real example with each part explained.
+- Added `find-best-path`, which needs `!@aspen` on channels, and corrected the "target
+  required" help to cover both causes.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.
 - New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and

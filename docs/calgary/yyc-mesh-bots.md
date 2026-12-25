@@ -139,7 +139,7 @@ By direct message, it also keeps private notes (`!remember` `!recall` `!notes`
 `!forget`) and sends reminders (`!remind` `!reminders` `!cancel`).
 
 `#bot` and `#test` each have a shared notice board. Call the bot by name to use it, for
-example `!@aspen board list`.
+example `!@aspen board list`. `find-best-path` needs the name on channels too.
 
 See **[Aspen Bot & Room](aspen-bot.md)** for every command with examples, and how to join
 **Aspen Room** (public password `hello`).
