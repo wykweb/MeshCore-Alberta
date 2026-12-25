@@ -21,12 +21,14 @@ Your radio needs the [Calgary settings](configuration.md) to reach any of them.
 - **On channels:** it listens on `#bot` and `#test`, and replies on the same channel.
 - **By direct message:** it replies only to you. Notes and reminders work only this way.
 - **Not on Public:** it does not answer there.
-- **Two commands** on channels also need its name, `!@aspen`: the
-  [notice board](#notice-board) and `find-best-path`. By direct message, you never need
-  the name.
+- **To reach only Aspen Bot** on a channel, add its short name: `!@a ping`. The longer
+  `!@aspen ping` does the same. Keep the `!` at the front, because `@a ping` without it
+  gets no answer.
+- **Two commands** on channels always need the name: the [notice board](#notice-board)
+  and `find-best-path`. By direct message, you never need it.
 
 Other bots on `#bot` and `#test` may answer the same command, so you can get more than
-one reply.
+one reply. Use `!@a` when you want only Aspen Bot.
 
 ### Send it a direct message
 
@@ -61,7 +63,7 @@ These work on `#bot`, on `#test` and by direct message.
 | `!mt 5` | Listens for 5 seconds and lists each different route your message took (1 to 30 seconds) |
 | `!neighbors` | Nodes Aspen has heard (American spelling, no "u") |
 | `!find-path a1b2` | Looks for a route to a node, using the first characters of its public key |
-| `!@aspen find-best-path a1b2` | Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send `!find-best-path a1b2` |
+| `!@a find-best-path a1b2` | Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send `!find-best-path a1b2` |
 | `!air` | Aspen's own airtime and send queue |
 
 For `find-path` and `find-best-path`, replace `a1b2` with the start of the node's public
@@ -73,7 +75,7 @@ key. See [Testing the route to a repeater](#testing-the-route-to-a-repeater).
 characters of its public key. For example, for a repeater whose key starts with `d2`:
 
 ```text
-!@aspen find-best-path d2
+!@a find-best-path d2
 ```
 
 If you leave them out, Aspen replies `prefix: required argument missing`.
@@ -179,16 +181,16 @@ You can have 2 reminders waiting at a time.
 ## Notice board
 
 `#bot` and `#test` each have a small notice board that anyone on the channel can use.
-Call the bot by name with `!@aspen`:
+Call the bot by name with `!@a`:
 
 | Command | What it does |
 |---|---|
-| `!@aspen board put net Tuesday 8pm` | Posts a notice called `net` |
-| `!@aspen board get net` | Reads it |
-| `!@aspen board list` | Lists the notices |
-| `!@aspen board delete net` | Removes it |
+| `!@a board put net Tuesday 8pm` | Posts a notice called `net` |
+| `!@a board get net` | Reads it |
+| `!@a board list` | Lists the notices |
+| `!@a board delete net` | Removes it |
 
-`!@aspen board` on its own is incomplete, so always add `put`, `get`, `list` or `delete`.
+`!@a board` on its own is incomplete, so always add `put`, `get`, `list` or `delete`.
 
 Each board holds up to 8 notices.
 
@@ -220,7 +222,7 @@ Aspen Bot does not do weather, sports or jokes. The other
 
 - Check that the command starts with `!`.
 - If the reply says **target required**, it is one of two things:
-    - **The command needs the bot's name on a channel.** Use `!@aspen` for the
+    - **The command needs the bot's name on a channel.** Use `!@a` for the
       [notice board](#notice-board) and `find-best-path`, or send the command by direct
       message.
     - **The spelling is wrong.** For example, use `!neighbors`, not `!neighbours`.
