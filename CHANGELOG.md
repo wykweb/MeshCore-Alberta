@@ -9,6 +9,7 @@ Newest changes are listed first.
 ### Aspen Bot on six more channels
 - Aspen Bot joined `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and `#emergency`. It
   answers there only by name (`!@a`). Updated both bot pages and the notice board guide.
+- Notice board guide: added an example of posting the same notice on every channel.
 
 ## 2026-12-24
 

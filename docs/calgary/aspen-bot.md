@@ -265,6 +265,32 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 
 To **change** a notice, post it again with the same name. The new text replaces the old.
 
+### Example: the same notice on every channel
+
+There is no single command that posts to all the boards. To put up a Christmas greeting
+everywhere, send this command **once on each channel**:
+
+```text
+!@a board put christmas Merry Christmas YYC Meshcore!
+```
+
+Send it on `#bot`, `#test`, `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and
+`#emergency`. Skip any channel where it does not belong. Wait for
+`Saved board entry christmas` before moving on to the next one.
+
+Anyone on those channels can then read it with:
+
+```text
+!@a board get christmas
+```
+
+After the holidays, send `!@a board delete christmas` on each channel.
+
+!!! tip "A notice waits to be read"
+
+    Aspen Bot does not announce new notices. People see one only when they ask for it. To
+    greet everyone right away, post a normal message on the channel too.
+
 ### Board limits
 
 - Each board holds up to **8 notices**, and Aspen can store 32 saved items in total,
