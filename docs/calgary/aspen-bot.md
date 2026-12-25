@@ -8,7 +8,7 @@ firmware by VE6SLP.
 | Name on the mesh | What it is | What you do with it |
 |---|---|---|
 | 🍃 **Aspen Bot** | Command bot | Send it commands that start with `!` |
-| 💬 **Aspen Room** | Room server | Log in to read and post messages that stay available |
+| 💬 **Aspen Room** | Room server | Log in with the password `hello` to read and post messages |
 | 📡 **Aspen Repeater** | Repeater | Nothing: it passes mesh traffic along |
 | 👂 **Aspen Observer** | Observer | Nothing: it reports what it hears to the [meshcore.ca live map](https://live.meshcore.ca/){ target="_blank" rel="noopener" } |
 
@@ -137,12 +137,12 @@ Each board holds up to 8 notices.
 ## Aspen Room
 
 A room keeps its messages, so you can catch up on what you missed while your radio was
-off or out of range.
+off or out of range. Everyone is welcome: the public password is **`hello`**.
 
 1. Wait for **Aspen Room** to appear in your MeshCore contacts, after your radio hears
    its advert.
 2. Open it and choose to log in.
-3. Enter the guest password. If you don't have one, try leaving it blank.
+3. Enter the password `hello`, all lowercase.
 4. Once you are in, read the recent messages and post your own.
 
 Aspen Room is for messages between people. Send commands to **Aspen Bot** instead.

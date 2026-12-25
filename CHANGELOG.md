@@ -9,7 +9,8 @@ Newest changes are listed first.
 ### New page: Aspen Bot & Room
 - Created `docs/calgary/aspen-bot.md` and added it to the menu under **Calgary** (after
   YYC Mesh Bots): what Aspen is, how Aspen Bot answers, every command with examples,
-  private notes, reminders, the `#bot` / `#test` notice board, how to join Aspen Room,
+  private notes, reminders, the `#bot` / `#test` notice board, how to join Aspen Room
+  (public password `hello`),
   and what to check when there is no reply.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.

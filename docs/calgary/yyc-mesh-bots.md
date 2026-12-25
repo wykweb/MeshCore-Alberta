@@ -142,7 +142,7 @@ By direct message, it also keeps private notes (`!remember` `!recall` `!notes`
 example `!@aspen board list`.
 
 See **[Aspen Bot & Room](aspen-bot.md)** for every command with examples, and how to join
-Aspen Room.
+**Aspen Room** (public password `hello`).
 
 ### Tips
 
