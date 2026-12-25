@@ -18,13 +18,19 @@ Your radio needs the [Calgary settings](configuration.md) to reach any of them.
 
 - **Every command starts with `!`**, for example `!ping`. Without the `!`, Aspen Bot
   stays quiet.
-- **On channels:** it listens on `#bot` and `#test`, and replies on the same channel.
+- **On channels:** it replies on the same channel you use:
+
+    | Channels | How to call it |
+    |---|---|
+    | `#bot` `#test` | `!ping` or `!@a ping` |
+    | `#yyc` `#calgary` `#chat` `#weather` `#news` `#emergency` | Only by name: `!@a ping` |
+
 - **By direct message:** it replies only to you. Notes and reminders work only this way.
 - **Not on Public:** it does not answer there.
 - **To call Aspen Bot by name** on a channel, add its short name: `!@a ping`. The longer
   `!@aspen ping` does the same. Keep the `!` at the front, because `@a ping` without it
   gets no answer.
-- **Two commands** on channels always need the name: the [notice board](#notice-board)
+- **Two commands** need the name on every channel: the [notice board](#notice-board)
   and `find-best-path`. By direct message, you never need it.
 
 Other bots on `#bot` and `#test` may answer the same command, so you can get more than
@@ -40,7 +46,8 @@ direct message.
 
 ## Commands
 
-These work on `#bot`, on `#test` and by direct message.
+These work on `#bot`, on `#test` and by direct message. On the
+[other channels](#how-aspen-bot-answers), start with `!@a`, for example `!@a ping`.
 
 !!! tip "Want only Aspen Bot to answer?"
 
@@ -205,9 +212,11 @@ The notice board is a place to leave short messages for everyone on a channel, s
 times, meetups or a repeater that is down. A notice stays until someone removes it, so
 people can read it hours or days later.
 
-**It works only on `#bot` and `#test`**, the channels Aspen Bot listens to. It does not work
-on other channels or by direct message. Each of the two has its own board, so a notice posted
-on `#bot` does not show on `#test`.
+**It works on the eight channels Aspen Bot has joined:** `#bot` `#test` `#yyc` `#calgary`
+`#chat` `#weather` `#news` `#emergency`. It does not work on other channels or by direct
+message.
+
+**Each channel has its own board**, so a notice posted on `#yyc` does not show on `#bot`.
 
 ### Board commands
 
@@ -258,7 +267,8 @@ To **change** a notice, post it again with the same name. The new text replaces 
 
 ### Board limits
 
-- Each board holds up to **8 notices**. When it is full, Aspen answers
+- Each board holds up to **8 notices**, and Aspen can store 32 saved items in total,
+  including everyone's private notes. When it is full, Aspen answers
   `KV capacity exhausted`. Delete an old notice, then try again.
 - A name is **one word**, up to 26 characters. Use `field-day`, not `field day`.
 - A message can be up to 120 characters.
@@ -294,6 +304,7 @@ Aspen Bot does not do weather, sports or jokes. The other
 ## If something doesn't work
 
 - Check that the command starts with `!`.
+- On channels other than `#bot` and `#test`, use its name: `!@a ping`, not `!ping`.
 - If the reply says **target required**, it is one of two things:
     - **The command needs the bot's name on a channel.** Use `!@a` for the
       [notice board](#notice-board) and `find-best-path`, or send the command by direct

@@ -4,6 +4,12 @@ Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
 
+## 2026-12-25
+
+### Aspen Bot on six more channels
+- Aspen Bot joined `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and `#emergency`. It
+  answers there only by name (`!@a`). Updated both bot pages and the notice board guide.
+
 ## 2026-12-24
 
 ### Aspen Bot: full notice board guide

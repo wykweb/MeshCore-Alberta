@@ -90,7 +90,7 @@ example `@BearClaw how busy is the mesh today?`
 | **MeshcoreAlberta.ca** | Calgary NW | Active on some channels only | `#bot`, `#test`, `#testing` and more |
 | **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
-| 🍃 **[Aspen Bot](aspen-bot.md)** | Calgary | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test` |
+| 🍃 **[Aspen Bot](aspen-bot.md)** | Calgary | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
 
 ## MeshCore Bot Commands
 
@@ -138,7 +138,7 @@ Every command starts with `!`:
 By direct message, it also keeps private notes (`!remember` `!recall` `!notes`
 `!forget`) and sends reminders (`!remind` `!reminders` `!cancel`).
 
-`#bot` and `#test` each have a shared [notice board](aspen-bot.md#notice-board). Call the bot by name to use it, for
+Each channel Aspen Bot has joined has a shared [notice board](aspen-bot.md#notice-board). Call the bot by name to use it, for
 example `!@a board list`. `find-best-path` needs the name on channels too. To
 avoid setting off other bots, use the name with any command, for example `!@a ping`.
 
