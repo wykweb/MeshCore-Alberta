@@ -3361,7 +3361,9 @@ firmware by VE6SLP.</p>
 <li><strong>On channels:</strong> it listens on <code>#bot</code> and <code>#test</code>, and replies on the same channel.</li>
 <li><strong>By direct message:</strong> it replies only to you. Notes and reminders work only this way.</li>
 <li><strong>Not on Public:</strong> it does not answer there.</li>
-<li><strong>One command</strong> on channels also needs its name: the <a href="#notice-board">notice board</a>.</li>
+<li><strong>Two commands</strong> on channels also need its name, <code>!@aspen</code>: the
+  <a href="#notice-board">notice board</a> and <code>find-best-path</code>. By direct message, you never need
+  the name.</li>
 </ul>
 <p>Other bots on <code>#bot</code> and <code>#test</code> may answer the same command, so you can get more than
 one reply.</p>
@@ -3447,11 +3449,18 @@ one reply.</p>
 <td>Looks for a route to a node, using the first characters of its public key</td>
 </tr>
 <tr>
+<td><code>!@aspen find-best-path a1b2</code></td>
+<td>Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send <code>!find-best-path a1b2</code></td>
+</tr>
+<tr>
 <td><code>!air</code></td>
 <td>Aspen's own airtime and send queue</td>
 </tr>
 </tbody>
 </table>
+<p>For <code>find-path</code> and <code>find-best-path</code>, replace <code>a1b2</code> with the first characters of the
+node's public key, which <code>!neighbors</code> shows after its name. Aspen must have heard that
+node's advert, and not every node answers.</p>
 <h3 id="reading-a-neighbors-reply">Reading a <code>!neighbors</code> reply<a class="headerlink" href="#reading-a-neighbors-reply" title="Permanent link">&para;</a></h3>
 <p><code>!neighbors</code> lists nodes whose adverts Aspen has heard, newest first, one per reply.
 They can be far away, not only next to Aspen. For example:</p>
@@ -3650,9 +3659,13 @@ off or out of range. Everyone is welcome: the public password is <strong><code>h
 <h2 id="if-something-doesnt-work">If something doesn't work<a class="headerlink" href="#if-something-doesnt-work" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Check that the command starts with <code>!</code>.</li>
-<li>If the reply says <strong>target required</strong>, check the spelling: Aspen Bot does not know that
-  command. For example, use <code>!neighbors</code>, not <code>!neighbours</code>. The
-  <a href="#notice-board">notice board</a> also gives this reply if you leave out <code>!@aspen</code>.</li>
+<li>If the reply says <strong>target required</strong>, it is one of two things:<ul>
+<li><strong>The command needs the bot's name on a channel.</strong> Use <code>!@aspen</code> for the
+  <a href="#notice-board">notice board</a> and <code>find-best-path</code>, or send the command by direct
+  message.</li>
+<li><strong>The spelling is wrong.</strong> For example, use <code>!neighbors</code>, not <code>!neighbours</code>.</li>
+</ul>
+</li>
 <li>Check your radio against the <a href="../configuration/">Calgary settings</a>.</li>
 <li>For direct messages, send your advert and try again.</li>
 <li>Send <code>!ping</code> on <code>#test</code>. If other bots answer but Aspen does not, you may be out of its
