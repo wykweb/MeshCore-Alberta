@@ -3480,13 +3480,35 @@ firmware by VE6SLP.</p>
 <ul>
 <li><strong>Every command starts with <code>!</code></strong>, for example <code>!ping</code>. Without the <code>!</code>, Aspen Bot
   stays quiet.</li>
-<li><strong>On channels:</strong> it listens on <code>#bot</code> and <code>#test</code>, and replies on the same channel.</li>
-<li><strong>By direct message:</strong> it replies only to you. Notes and reminders work only this way.</li>
+<li>
+<p><strong>On channels:</strong> it replies on the same channel you use:</p>
+<table>
+<thead>
+<tr>
+<th>Channels</th>
+<th>How to call it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>#bot</code> <code>#test</code></td>
+<td><code>!ping</code> or <code>!@a ping</code></td>
+</tr>
+<tr>
+<td><code>#yyc</code> <code>#calgary</code> <code>#chat</code> <code>#weather</code> <code>#news</code> <code>#emergency</code></td>
+<td>Only by name: <code>!@a ping</code></td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p><strong>By direct message:</strong> it replies only to you. Notes and reminders work only this way.</p>
+</li>
 <li><strong>Not on Public:</strong> it does not answer there.</li>
 <li><strong>To call Aspen Bot by name</strong> on a channel, add its short name: <code>!@a ping</code>. The longer
   <code>!@aspen ping</code> does the same. Keep the <code>!</code> at the front, because <code>@a ping</code> without it
   gets no answer.</li>
-<li><strong>Two commands</strong> on channels always need the name: the <a href="#notice-board">notice board</a>
+<li><strong>Two commands</strong> need the name on every channel: the <a href="#notice-board">notice board</a>
   and <code>find-best-path</code>. By direct message, you never need it.</li>
 </ul>
 <p>Other bots on <code>#bot</code> and <code>#test</code> may answer the same command, so you can get more than
@@ -3500,7 +3522,8 @@ direct message.</p>
 <li>Open <strong>Aspen Bot</strong> and send <code>!ping</code>. It answers <code>Pong</code>.</li>
 </ol>
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
-<p>These work on <code>#bot</code>, on <code>#test</code> and by direct message.</p>
+<p>These work on <code>#bot</code>, on <code>#test</code> and by direct message. On the
+<a href="#how-aspen-bot-answers">other channels</a>, start with <code>!@a</code>, for example <code>!@a ping</code>.</p>
 <div class="admonition tip">
 <p class="admonition-title">Want only Aspen Bot to answer?</p>
 <p>A plain command such as <code>!ping</code> can set off other bots on the channel too. Add Aspen's
@@ -3772,9 +3795,10 @@ you. If it has not heard from you for a while, the reminder may not arrive.</p>
 <p>The notice board is a place to leave short messages for everyone on a channel, such as net
 times, meetups or a repeater that is down. A notice stays until someone removes it, so
 people can read it hours or days later.</p>
-<p><strong>It works only on <code>#bot</code> and <code>#test</code></strong>, the channels Aspen Bot listens to. It does not work
-on other channels or by direct message. Each of the two has its own board, so a notice posted
-on <code>#bot</code> does not show on <code>#test</code>.</p>
+<p><strong>It works on the eight channels Aspen Bot has joined:</strong> <code>#bot</code> <code>#test</code> <code>#yyc</code> <code>#calgary</code>
+<code>#chat</code> <code>#weather</code> <code>#news</code> <code>#emergency</code>. It does not work on other channels or by direct
+message.</p>
+<p><strong>Each channel has its own board</strong>, so a notice posted on <code>#yyc</code> does not show on <code>#bot</code>.</p>
 <h3 id="board-commands">Board commands<a class="headerlink" href="#board-commands" title="Permanent link">&para;</a></h3>
 <p>Start every board command with <code>!@a board</code>, or <code>!@aspen board</code> if you prefer:</p>
 <table>
@@ -3836,7 +3860,8 @@ on <code>#bot</code> does not show on <code>#test</code>.</p>
 <p>To <strong>change</strong> a notice, post it again with the same name. The new text replaces the old.</p>
 <h3 id="board-limits">Board limits<a class="headerlink" href="#board-limits" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Each board holds up to <strong>8 notices</strong>. When it is full, Aspen answers
+<li>Each board holds up to <strong>8 notices</strong>, and Aspen can store 32 saved items in total,
+  including everyone's private notes. When it is full, Aspen answers
   <code>KV capacity exhausted</code>. Delete an old notice, then try again.</li>
 <li>A name is <strong>one word</strong>, up to 26 characters. Use <code>field-day</code>, not <code>field day</code>.</li>
 <li>A message can be up to 120 characters.</li>
@@ -3868,6 +3893,7 @@ off or out of range. Everyone is welcome: the public password is <strong><code>h
 <h2 id="if-something-doesnt-work">If something doesn't work<a class="headerlink" href="#if-something-doesnt-work" title="Permanent link">&para;</a></h2>
 <ul>
 <li>Check that the command starts with <code>!</code>.</li>
+<li>On channels other than <code>#bot</code> and <code>#test</code>, use its name: <code>!@a ping</code>, not <code>!ping</code>.</li>
 <li>If the reply says <strong>target required</strong>, it is one of two things:<ul>
 <li><strong>The command needs the bot's name on a channel.</strong> Use <code>!@a</code> for the
   <a href="#notice-board">notice board</a> and <code>find-best-path</code>, or send the command by direct
