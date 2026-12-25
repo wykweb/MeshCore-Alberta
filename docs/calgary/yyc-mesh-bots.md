@@ -1,22 +1,22 @@
 # YYC Mesh Bots
 
-Automated bots serving the Calgary (YYC) MeshCore and Meshtastic mesh networks:
+Automated bots serving the Calgary (YYC) MeshCore and Mesh networks:
 what each bot is and which networks and channels it runs on.
 
-## Meshtastic Bots
+## Mesh Bots
 
 | Bot | Type | Network & channels |
 |---|---|---|
 | 🦊🤖 **F0X0 bot w/BBS**<br>Node `!3839f73d` | Bot with BBS | YYC Custom Mesh: Custom Channel |
-| 🤖 **WYK0 bot w/BBS**<br>DM `cmd`<br>Node `!0f9acbc3` | Bot with BBS | YYC Custom Mesh: Custom Channel<br>Canadaverse: LongFast<br>Main Meshtastic: LongFast |
+| 🤖 **WYK0 bot w/BBS**<br>DM `cmd`<br>Node `!0f9acbc3` | Bot with BBS | YYC Custom Mesh: Custom Channel<br>Canadaverse: LongFast<br>Main Mesh: LongFast |
 | 🦫 **WYK2 bot w/BBS**<br>DM `cmd`<br>Node `!433c8308` | Bot with BBS | Canadaverse: LongFast |
-| 🔮 **WYK8 AI bot**<br>DM `ask:`<br>Node `!433c823c` | AI bot | Canadaverse: LongFast<br>Main Meshtastic: LongFast |
-| 🐻 **BearClaw** | Private AI bot | YYC Meshtastic |
-| 🌲 **ForestClaw** | Private AI bot | Canadaverse Meshtastic |
-| 🪐 **Nibiru** | Private AI bot | Official Meshtastic |
+| 🔮 **WYK8 AI bot**<br>DM `ask:`<br>Node `!433c823c` | AI bot | Canadaverse: LongFast<br>Main Mesh: LongFast |
+| 🐻 **BearClaw** | Private AI bot | YYC Mesh |
+| 🌲 **ForestClaw** | Private AI bot | Canadaverse Mesh |
+| 🪐 **Nibiru** | Private AI bot | Official Mesh |
 | 🦀 **Krabs Node** (short name `Krab`)<br>Node `!9a9f3481` | AI bot | Canadaverse: LongFast and MediumFast |
 
-## Meshtastic Bot Commands
+## Mesh Bot Commands
 
 Send `cmd` to **F0X0**, **WYK0**, **WYK2** or **WYK8** to get the list of
 commands. All four respond to:
@@ -34,7 +34,7 @@ your question, for example:
 
 ### Krabs AI chat
 
-Krabs is the most fun and reliable AI bot on Meshtastic Canadaverse. On the
+Krabs is the most fun and reliable AI bot on Mesh Canadaverse. On the
 LongFast or MediumFast channels, just talk to it by name, for example:
 
 - `Krabs how is the weather today?`
@@ -68,8 +68,8 @@ These AI bots report live mesh statistics. Send `bear help` to BearClaw or
 
 | Bot | Help command | Statistics for |
 |---|---|---|
-| 🐻 **BearClaw** | `bear help` | YYC Meshtastic Custom Mesh |
-| 🌲 **ForestClaw** | `forest help` | Canadaverse Meshtastic |
+| 🐻 **BearClaw** | `bear help` | YYC Mesh Custom Mesh |
+| 🌲 **ForestClaw** | `forest help` | Canadaverse Mesh |
 
 Both bots support:
 

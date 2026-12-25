@@ -1,24 +1,24 @@
 # Mesh Channels
 
-Channels used on the Calgary (YYC) Meshtastic and MeshCore mesh networks.
+Channels used on the Calgary (YYC) Mesh and MeshCore mesh networks.
 
-## Meshtastic Channels
+## Mesh Channels
 
-!!! warning "Flashed Meshtastic and can't talk on the YYC mesh?"
+!!! warning "Flashed Mesh and can't talk on the YYC mesh?"
 
-    The YYC Custom Meshtastic network does **not** use the default Meshtastic
-    radio settings. A radio freshly flashed with Meshtastic firmware uses the
+    The YYC Custom Mesh network does **not** use the default Mesh
+    radio settings. A radio freshly flashed with Mesh firmware uses the
     default **LongFast** preset on a different frequency, so it cannot hear or
     talk to the YYC Custom Mesh until you change the LoRa settings below. The
     main channel on the YYC Custom Mesh is **Custom**.
 
 ### YYC Mesh radio settings
 
-Come test the YYC Mesh radio settings and join a fresh Meshtastic network.
+Come test the YYC Mesh radio settings and join a fresh Mesh network.
 Before joining, please read the community guidelines on
 [YYCmesh.com](https://yycmesh.com/about){ target="_blank" rel="noopener" }.
 
-In the Meshtastic app, go to **Settings → LoRa** and set:
+In the Mesh app, go to **Settings → LoRa** and set:
 
 | Setting | YYC Custom Mesh |
 |---|---|
@@ -30,14 +30,14 @@ In the Meshtastic app, go to **Settings → LoRa** and set:
 
 The public channel uses the default Primary Channel 0 settings (key `AQ==`).
 
-!!! note "Use Android, Meshtastic Web or the Meshtastic CLI"
+!!! note "Use Android, Mesh Web or the Mesh CLI"
 
     iOS currently has a bug when applying custom radio settings. Use one of these
     instead:
 
     - Android
-    - Meshtastic Web
-    - Meshtastic CLI
+    - Mesh Web
+    - Mesh CLI
 
 !!! tip "Tips when saving the settings"
 
@@ -50,17 +50,17 @@ The public channel uses the default Primary Channel 0 settings (key `AQ==`).
 
 !!! info "Coming soon: LongTurbo"
 
-    The YYC Mesh plans to move to the new Meshtastic **LongTurbo** preset (based on
-    the YYC Mesh radio settings) when Meshtastic v2.8.x firmware is released. That
+    The YYC Mesh plans to move to the new Mesh **LongTurbo** preset (based on
+    the YYC Mesh radio settings) when Mesh v2.8.x firmware is released. That
     preset will replace LongFast as the default in North America. Until then, keep
     using the custom settings above.
 
-### YYC Custom Mesh vs. Meshtastic LongFast vs. LongTurbo
+### YYC Custom Mesh vs. Mesh LongFast vs. LongTurbo
 
-There are three Meshtastic setups you may run into around Calgary. In North
+There are three Mesh setups you may run into around Calgary. In North
 America (US region) the defaults are:
 
-| Setting | YYC Custom Mesh | Meshtastic LongFast | Meshtastic LongTurbo |
+| Setting | YYC Custom Mesh | Mesh LongFast | Mesh LongTurbo |
 |---|---|---|---|
 | Preset | Off (custom) | LongFast | LongTurbo |
 | Bandwidth | 500 kHz | 250 kHz | 500 kHz |
@@ -68,7 +68,7 @@ America (US region) the defaults are:
 | Coding Rate | 4/8 | 4/5 | 4/8 |
 | Frequency | 902.6875 MHz | 906.875 MHz (slot 20) | 908.750 MHz (slot 14) |
 | Main channel | Custom | LongFast | LongTurbo |
-| Who uses it | YYC Mesh community | Long-time default; still used when the region is set from an app or CLI | New US default in Meshtastic 2.8 (region set on the device) |
+| Who uses it | YYC Mesh community | Long-time default; still used when the region is set from an app or CLI | New US default in Mesh 2.8 (region set on the device) |
 
 !!! warning "These three networks cannot talk to each other"
 
@@ -76,28 +76,28 @@ America (US region) the defaults are:
     radios on the other two. YYC and Calgary mesh users need to choose which
     network they want to join and set their LoRa settings to match.
 
-Sources: [Meshtastic radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" },
+Sources: [Mesh radio settings](https://meshtastic.org/docs/overview/radio-settings/){ target="_blank" rel="noopener" },
 [Finding your local mesh](https://meshtastic.org/blog/finding-your-local-mesh/){ target="_blank" rel="noopener" }
 and YYCMesh's field report [500 kHz Didn't Break Our Mesh](https://yycmesh.com/blog/500khz-field-report){ target="_blank" rel="noopener" }.
 The frequencies are the US defaults when the primary channel keeps its default
-name. In Meshtastic 2.8, a new node set to the US region on the device screen
+name. In Mesh 2.8, a new node set to the US region on the device screen
 for the first time starts on LongTurbo; setting the region from an app or the
 CLI leaves it on LongFast.
 
-!!! success "YYCMesh in the Meshtastic 2.8 announcement"
+!!! success "YYCMesh in the Mesh 2.8 announcement"
 
-    Meshtastic's own 2.8 release post points to YYCMesh in Calgary as an example
+    Mesh's own 2.8 release post points to YYCMesh in Calgary as an example
     of a large 500 kHz mesh running settings close to LongTurbo, with more than
     300 nodes on its public channel.
     [Read "Let's talk about 2.8" on meshtastic.org](https://meshtastic.org/blog/lets-talk-about-2-8/){ target="_blank" rel="noopener" }
 
 ### Channels
 
-Channels used on the YYC Meshtastic network, with the key (PSK) to enter for each.
+Channels used on the YYC Mesh network, with the key (PSK) to enter for each.
 
 | Channel | Key (PSK) | Notes |
 |---|---|---|
-| **Custom** | `AQ==` | Main channel for YYC Meshtastic |
+| **Custom** | `AQ==` | Main channel for YYC Mesh |
 | **LongFast** | `AQ==` | |
 | **MediumFast** | `AQ==` | |
 | **LongTurbo** | `AQ==` | |

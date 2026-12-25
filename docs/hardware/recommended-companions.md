@@ -1,6 +1,6 @@
 # Companion Nodes
 
-Companion nodes run dedicated companion firmware and operate as user endpoints on the MeshCore/Meshtastic network.  
+Companion nodes run dedicated companion firmware and operate as user endpoints on the MeshCore/Mesh network.  
 Most companion nodes pair with your smartphone over BLE to provide access to the mesh.
 
 There are also standalone companion nodes with built-in screens and input devices. These operate without a smartphone but still function as endpoints.
@@ -11,13 +11,13 @@ There are also standalone companion nodes with built-in screens and input device
 
 ## Bluetooth Low Energy (BLE) Companions
 
-These devices require a smartphone and the MeshCore or Meshtastic app. They connect to your phone over BLE, and you use the app to interact with the mesh. In this setup, the companion acts only as the radio, linking your phone to the mesh network.
+These devices require a smartphone and the MeshCore or Mesh app. They connect to your phone over BLE, and you use the app to interact with the mesh. In this setup, the companion acts only as the radio, linking your phone to the mesh network.
 
 ### Pre-Built
 
-The easiest way to get started is to buy a companion node, flash it with MeshCore/Meshtastic, and join the mesh.
+The easiest way to get started is to buy a companion node, flash it with MeshCore/Mesh, and join the mesh.
 
-The MeshCore/Meshtastic app connects to the node over Bluetooth (BLE) and is used to send and receive messages on the mesh.
+The MeshCore/Mesh app connects to the node over Bluetooth (BLE) and is used to send and receive messages on the mesh.
 
 !!! warning "Important ThinkNode M1 Note"
     Make sure to order an **RP-SMA Antenna** with the device.  
@@ -33,7 +33,7 @@ The following pre-built companion nodes are popular and widely available:
 | Product            | Notes | Link |
 |--------------------|-------|------|
 | **ThinkNode M1** | Compact device powered by the nRF52840 with a 1.54" screen and GPS support. Designed as a ready-to-use companion node for reliable messaging and tracking. **Note:** Has RP-SMA connector - See SMA vs. RP-SMA warning above. | [Elecrow](https://www.elecrow.com/thinknode-m1-meshtastic-lora-signal-transceiver-powered-by-nrf52840-with-154-screen-support-gps.html) |
-| **LilyGO T-Echo** | Compact device with onboard display and GPS. A solid ready-to-use option with minimal setup required. **Note:** Buy the non-flashed version; it’s cheaper and easy to flash MeshCore/Meshtastic using the web flasher. | [LilyGO Store](https://lilygo.cc/products/t-echo-lilygo) |
+| **LilyGO T-Echo** | Compact device with onboard display and GPS. A solid ready-to-use option with minimal setup required. **Note:** Buy the non-flashed version; it’s cheaper and easy to flash MeshCore/Mesh using the web flasher. | [LilyGO Store](https://lilygo.cc/products/t-echo-lilygo) |
 | **SenseCAP T1000-E** | Slim card-style tracker device from SeeedStudio. Portable and IP65-rated. **Note:** Range is more limited due to internal antennas. | [SeeedStudio](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html) |
 | **RAK WisMesh Tag** | Rugged device with GPS, integrated antennas, 1000mAh battery, and IP66 enclosure. Pre-flashed firmware for instant use. **Note:** Range is more limited due to internal antennas. | [AliExpress](https://www.aliexpress.com/item/1005009754254701.html) |
 
@@ -44,7 +44,7 @@ The following pre-built companion nodes are popular and widely available:
 For hobbyists who like to source parts and assemble their own node, here is an Ottawa-friendly example build (antenna not included; see [Recommended Antennas](recommended-antenna.md)).
 
 This is a **companion node** role and requires a smartphone.  
-The MeshCore/Meshtastic app connects to the node over Bluetooth (BLE) and is used to send and receive messages on the mesh.
+The MeshCore/Mesh app connects to the node over Bluetooth (BLE) and is used to send and receive messages on the mesh.
 
 ### Example DIY Build
 
@@ -75,4 +75,4 @@ Standalone units tend to be more expensive, the UI is not as smooth as the mobil
 | Product              | Notes | Link |
 |----------------------|-------|------|
 | **LilyGO T-LORA Pager** | A compact standalone LoRa messaging device styled like a classic pager. Useful for simple off-grid communication without needing a smartphone. | [LilyGO Store](https://lilygo.cc/en-ca/products/t-lora-pager) |
-| **LilyGO T-Deck Plus** | Updated version of the T-Deck with improved specs and refinements. Built with Meshtastic/MeshCore/Meshtastic in mind.<br>**However:** the built-in trackball is a major downside and many users dislike it. | [LilyGO Store](https://lilygo.cc/products/t-deck-plus-meshtastic) |
+| **LilyGO T-Deck Plus** | Updated version of the T-Deck with improved specs and refinements. Built with Mesh/MeshCore/Mesh in mind.<br>**However:** the built-in trackball is a major downside and many users dislike it. | [LilyGO Store](https://lilygo.cc/products/t-deck-plus-meshtastic) |

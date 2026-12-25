@@ -133,9 +133,9 @@ Recommended hardware includes:
 
 ---
 
-## MeshCore vs Meshtastic
+## MeshCore vs Mesh
 
-| MeshCore | Meshtastic |
+| MeshCore | Mesh |
 |----------|------------|
 | Source Routing | Flood Routing |
 | Rooms | Channels |
@@ -143,4 +143,4 @@ Recommended hardware includes:
 | Optimized for Large Networks | Mature Ecosystem |
 | Alberta Primary Network | Compatible but Separate |
 
-MeshCore and Meshtastic operate on the same ISM band but use different protocols. Nodes running one platform cannot communicate directly with nodes running the other.
+MeshCore and Mesh operate on the same ISM band but use different protocols. Nodes running one platform cannot communicate directly with nodes running the other.

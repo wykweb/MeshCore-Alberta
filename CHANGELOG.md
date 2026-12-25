@@ -6,6 +6,16 @@ Newest changes are listed first.
 
 ## 2026-12-25
 
+### "Meshtastic" replaced with "Mesh" in site text
+- Replaced every visible "Meshtastic" with "Mesh" across the site's pages, banners,
+  embed gallery and stylesheet comments (149 replacements in 16 files). Where it
+  would have doubled up ("Meshtastic Mesh Bots", "Meshtastic mesh networks") it now
+  reads "Mesh Bots" / "Mesh networks".
+- Kept unchanged so nothing breaks: web addresses (meshtastic.org pages and store
+  links), the image file `canadaverse-meshtastic.webp`, the real MeshCore channel
+  name `#meshtastic`, and the embed id `yyc-meshtastic-map`.
+- Script `feature-buttons.js?v=32`.
+
 ### Meshtail banner on every page
 - Added a banner for the [Meshtail](https://meshtail.app/) MeshCore app at the very top of
   every page, with its logo and App Store and Google Play links. Markup: `overrides/main.html`.

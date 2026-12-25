@@ -54,7 +54,7 @@ Check the leaderboard list for the Calgary regional network.
 - [Calgary MeshCore WAEV.app](https://waev.app/#/live-map/@51.08251,-114.08311,9.27z)
 - [Calgary MeshCore MeshRank.net Chat](https://www.meshrank.net/messages?channel=chat&region=ca)
 - [MeshMonitoring.com - Monitoring the Canadian & USA Mesh Networks](https://meshmonitoring.com/)
-- [Interlink Radio Canada - Canadian Meshtastic & MeshCore Support Channels](https://interlinkradio.weebly.com/)
+- [Interlink Radio Canada - Canadian Mesh & MeshCore Support Channels](https://interlinkradio.weebly.com/)
 - [Canadaverse MeshCore Launch Directory](https://canadaverse.org/)
 - [MeshCore Canada](https://meshcore.ca/)
 

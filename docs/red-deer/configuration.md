@@ -60,9 +60,9 @@ Avoid assigning a repeater ID that is already in active use within the regional 
 
 ## Community Resource
 
-Connect with local operators and community members through the Meshtastic Red Deer & Area Facebook group.
+Connect with local operators and community members through the Mesh Red Deer & Area Facebook group.
 
-[Visit Meshtastic Red Deer & Area](https://www.facebook.com/groups/2133023680567311/){ .md-button .md-button--primary }
+[Visit Mesh Red Deer & Area](https://www.facebook.com/groups/2133023680567311/){ .md-button .md-button--primary }
 
 ## Node Roles
 

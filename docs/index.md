@@ -1,7 +1,7 @@
-# [Alberta MeshCore](calgary/configuration.md) | [Alberta Meshtastic](calgary/yyc-mesh-links.md) | [MeshMonitoring.com](https://meshmonitoring.com/){ target="_blank" rel="noopener" } { .home-title }
+# [Alberta MeshCore](calgary/configuration.md) | [Alberta Mesh](calgary/yyc-mesh-links.md) | [MeshMonitoring.com](https://meshmonitoring.com/){ target="_blank" rel="noopener" } { .home-title }
 
 [Mesh Links Dashboards and Mesh Monitors](calgary/yyc-mesh-links.md){ .md-button .md-button--neon }
-[🤖 MeshCore & Meshtastic Mesh Bots](calgary/yyc-mesh-bots.md){ .md-button .md-button--orange }
+[🤖 MeshCore & Mesh Bots](calgary/yyc-mesh-bots.md){ .md-button .md-button--orange }
 
 ## Building Alberta’s community-operated off-grid LoRa mesh network
 

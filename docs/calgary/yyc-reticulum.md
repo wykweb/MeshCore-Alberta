@@ -6,7 +6,7 @@ you can visit.
 
 ## What is Reticulum?
 
-Reticulum is a networking stack, not a single radio product. Meshtastic and
+Reticulum is a networking stack, not a single radio product. Mesh and
 MeshCore are complete solutions for communicating over LoRa. Reticulum is a
 network protocol that does not care which hardware carries it: LoRa radios,
 WiFi, Ethernet, the internet, serial links or packet radio can all be mixed in
@@ -19,10 +19,10 @@ one encrypted mesh.
 - **NomadNet**: a Reticulum app for messaging and for hosting and browsing simple
   "websites" (pages) over the mesh, even over very slow radio links.
 
-!!! note "Reticulum, Meshtastic and MeshCore do not talk to each other"
+!!! note "Reticulum, Mesh and MeshCore do not talk to each other"
 
     Reticulum uses the same kind of LoRa radios but a completely different
-    protocol, so an RNode cannot message a Meshtastic or MeshCore radio directly.
+    protocol, so an RNode cannot message a Mesh or MeshCore radio directly.
     The one exception in Calgary is the
     [Reticulum over MeshCore bridge](#reticulum-over-meshcore-yyc-bridge), which
     tunnels Reticulum through a MeshCore channel.

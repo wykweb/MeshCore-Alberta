@@ -38,9 +38,9 @@ Check repeater ID usage for the Red Deer regional network before configuring or 
 
 ## Community Facebook Group
 
-Connect with the local community through the **Meshtastic Red Deer & Area** Facebook group.
+Connect with the local community through the **Mesh Red Deer & Area** Facebook group.
 
-[Visit Meshtastic Red Deer & Area](https://www.facebook.com/groups/2133023680567311/){ .md-button .md-button--primary }
+[Visit Mesh Red Deer & Area](https://www.facebook.com/groups/2133023680567311/){ .md-button .md-button--primary }
 
 ## Getting Connected
 

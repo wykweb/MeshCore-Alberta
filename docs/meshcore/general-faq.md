@@ -42,8 +42,8 @@
 
     Standalone MQTT observer firmware targets WiFi-capable LoRa boards published by the [observer flasher setup guide](../analyzer/builds/mqtt-firmware.md).
 
-??? question "Can I use my Meshtastic device with MeshCore?"
-    Sometimes, but it must be flashed with MeshCore firmware and supported by the MeshCore build you choose. A device running Meshtastic firmware will not join a MeshCore mesh.
+??? question "Can I use my Mesh device with MeshCore?"
+    Sometimes, but it must be flashed with MeshCore firmware and supported by the MeshCore build you choose. A device running Mesh firmware will not join a MeshCore mesh.
 
     Back up any identity or configuration you care about before reflashing. Treat a first MeshCore flash as a new setup.
 

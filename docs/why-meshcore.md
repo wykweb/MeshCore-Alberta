@@ -342,11 +342,11 @@ MeshCore commonly uses licence-exempt spectrum and compliant low-power radio har
 
 Operators remain responsible for using legal equipment and complying with Innovation, Science and Economic Development Canada requirements.
 
-### Is it the same as Meshtastic?
+### Is it the same as Mesh?
 
-No. MeshCore and Meshtastic both use LoRa hardware and can support off-grid messaging, but they use different software, protocols and network designs.
+No. MeshCore and Mesh both use LoRa hardware and can support off-grid messaging, but they use different software, protocols and network designs.
 
-A device flashed with MeshCore firmware does not automatically communicate with a Meshtastic network.
+A device flashed with MeshCore firmware does not automatically communicate with a Mesh network.
 
 ### Are all messages private?
 
