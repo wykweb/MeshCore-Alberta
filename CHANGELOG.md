@@ -21,6 +21,8 @@ Newest changes are listed first.
   both bot pages. Other bots may still answer on a channel, so for Aspen Bot alone the
   pages suggest a direct message.
 - `!help` on Aspen Bot now sends the whole command list in one message.
+- Aspen Bot's answers are now in plain language. Updated the `!neighbors` example and the
+  command descriptions to match.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.
 - New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and
