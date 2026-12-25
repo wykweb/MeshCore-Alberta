@@ -3412,8 +3412,8 @@ firmware by VE6SLP.</p>
   and <code>find-best-path</code>. By direct message, you never need it.</li>
 </ul>
 <p>Other bots on <code>#bot</code> and <code>#test</code> may answer the same command, so you can get more than
-one reply, sometimes even when you call Aspen Bot by name. To hear from Aspen Bot alone,
-send it a direct message.</p>
+one reply. To hear from Aspen Bot, call it by name, for example <code>!@a ping</code>, or send it a
+direct message.</p>
 <h3 id="send-it-a-direct-message">Send it a direct message<a class="headerlink" href="#send-it-a-direct-message" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Wait for <strong>Aspen Bot</strong> to appear in your MeshCore contacts. It shows up after your
@@ -3423,6 +3423,15 @@ send it a direct message.</p>
 </ol>
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
 <p>These work on <code>#bot</code>, on <code>#test</code> and by direct message.</p>
+<div class="admonition tip">
+<p class="admonition-title">Want only Aspen Bot to answer?</p>
+<p>A plain command such as <code>!ping</code> can set off other bots on the channel too. Add Aspen's
+short name after the <code>!</code>, and the Telekom bot stays quiet:</p>
+<p><code>!@a help</code> <code>!@a about</code> <code>!@a air</code> <code>!@a calc</code> <code>!@a choose</code> <code>!@a convert</code> <code>!@a find-path</code>
+<code>!@a mt</code> <code>!@a neighbors</code> <code>!@a path</code> <code>!@a ping</code> <code>!@a roll</code> <code>!@a signal</code> <code>!@a status</code>
+<code>!@a test</code> <code>!@a trace</code> <code>!@a uptime</code> <code>!@a version</code> <code>!@a board list</code></p>
+<p><code>!@aspen</code> works the same way, for example <code>!@aspen ping</code>.</p>
+</div>
 <h3 id="check-the-bot">Check the bot<a class="headerlink" href="#check-the-bot" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
@@ -3486,6 +3495,10 @@ send it a direct message.</p>
 <tr>
 <td><code>!mt 5</code></td>
 <td>Listens for 5 seconds and lists each different route your message took (1 to 30 seconds)</td>
+</tr>
+<tr>
+<td><code>!trace</code></td>
+<td>Tests the route your message took and shows the signal at each step</td>
 </tr>
 <tr>
 <td><code>!neighbors</code></td>
