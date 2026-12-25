@@ -54,6 +54,29 @@ direct message.
 2. Send your own advert, so the bot knows how to reply to you.
 3. Open **Aspen Bot** and send `!ping`. It answers `Pong`.
 
+### Why direct messages are often better
+
+We encourage you to use direct messages for most things:
+
+- **Only Aspen Bot answers.** Other bots don't see your command.
+- **Only you get the answer,** so you can try things without filling a channel.
+- **Shorter to type.** You never need `!@a`.
+- **You get more.** Private notes and reminders work only this way.
+
+| By direct message you can | Example |
+|---|---|
+| See all the commands | `!help` |
+| Check your signal and route | `!test` `!signal` `!path` |
+| See who Aspen has heard, one after another | `!neighbors`, then `!neighbors 2` |
+| Test the route to a repeater | `!find-path a1b2` or `!find-best-path a1b2` |
+| Save a [private note](#private-notes) | `!remember net Tuesday 8pm` |
+| Read it back, or list them all | `!recall net` or `!notes` |
+| Set a [reminder](#reminders) | `!remind 10m check antenna` |
+| Do a sum, convert units, roll dice or let it choose | `!calc 5*12` `!convert 10 km mi` `!roll` <code>!choose tea&#124;coffee</code> |
+
+The one thing that does **not** work by direct message is the
+[notice board](#notice-board), because each board belongs to a channel.
+
 ## Commands
 
 These work on `#bot`, on `#test` and by direct message. On the
@@ -187,6 +210,9 @@ To let the bot decide for you, separate 2 to 8 choices with `|`:
 ## Private notes or notice board?
 
 Aspen Bot can save two kinds of messages. They look alike but work differently:
+
+- **Private notes work only by direct message.**
+- **The notice board works only on channels.**
 
 | | Private notes | Notice board |
 |---|---|---|

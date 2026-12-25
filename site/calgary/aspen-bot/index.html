@@ -757,6 +757,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#private-notes-or-notice-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Private notes or notice board?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Private notes or notice board?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-they-show-up-by-themselves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do they show up by themselves?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-one-should-i-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which one should I use?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#private-notes" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3326,6 +3365,45 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#private-notes-or-notice-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Private notes or notice board?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Private notes or notice board?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#do-they-show-up-by-themselves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Do they show up by themselves?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-one-should-i-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which one should I use?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#private-notes" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3760,6 +3838,97 @@ They can be far away, not only next to Aspen. For example:</p>
 <li><strong>Speed:</strong> <code>m/s</code> <code>km/h</code> <code>mph</code> <code>kn</code> <code>ft/s</code></li>
 <li><strong>Time:</strong> <code>ms</code> <code>s</code> <code>min</code> <code>h</code> <code>d</code> <code>wk</code></li>
 </ul>
+<h2 id="private-notes-or-notice-board">Private notes or notice board?<a class="headerlink" href="#private-notes-or-notice-board" title="Permanent link">&para;</a></h2>
+<p>Aspen Bot can save two kinds of messages. They look alike but work differently:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Private notes</th>
+<th>Notice board</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it is for</strong></td>
+<td>Your own reminders to yourself</td>
+<td>Messages for everyone on a channel</td>
+</tr>
+<tr>
+<td><strong>Where it works</strong></td>
+<td>Direct message to Aspen Bot only</td>
+<td><a href="#how-aspen-bot-answers">Eight channels</a>, not direct message</td>
+</tr>
+<tr>
+<td><strong>Who can read it</strong></td>
+<td>Only you, by asking the bot</td>
+<td>Anyone on that channel</td>
+</tr>
+<tr>
+<td><strong>Save</strong></td>
+<td><code>!remember net Tuesday 8pm</code></td>
+<td><code>!@a board put net Tuesday 8pm</code></td>
+</tr>
+<tr>
+<td><strong>Read</strong></td>
+<td><code>!recall net</code></td>
+<td><code>!@a board get net</code></td>
+</tr>
+<tr>
+<td><strong>List</strong></td>
+<td><code>!notes</code></td>
+<td><code>!@a board list</code></td>
+</tr>
+<tr>
+<td><strong>Delete</strong></td>
+<td><code>!forget net</code></td>
+<td><code>!@a board delete net</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="do-they-show-up-by-themselves">Do they show up by themselves?<a class="headerlink" href="#do-they-show-up-by-themselves" title="Permanent link">&para;</a></h3>
+<p><strong>No.</strong> Someone has to send a command to read a note or a notice. Aspen Bot never posts them
+on its own.</p>
+<p>On a channel, everyone can still see the messages as they are sent:</p>
+<ul>
+<li><strong>When you post a notice,</strong> everyone on the channel sees your command, including the text,
+  and Aspen's <code>Saved board entry</code> reply.</li>
+<li><strong>When someone reads a notice,</strong> Aspen answers on the channel, so everyone sees the answer,
+  not only the person who asked.</li>
+</ul>
+<p>The board is most useful for people who come along later and missed the first message.</p>
+<h3 id="which-one-should-i-use">Which one should I use?<a class="headerlink" href="#which-one-should-i-use" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>You want to</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Remember something yourself, such as a repeater setting</td>
+<td>A <a href="#private-notes">private note</a></td>
+</tr>
+<tr>
+<td>Tell a channel about a net or a meetup</td>
+<td>The <a href="#notice-board">notice board</a></td>
+</tr>
+<tr>
+<td>Reach everyone on a channel right now</td>
+<td>A normal message on the channel</td>
+</tr>
+<tr>
+<td>Be told something at a certain time</td>
+<td>A <a href="#reminders">reminder</a>: the only one Aspen sends by itself, and only to you</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Don't send private notes on a channel</p>
+<p>If you send <code>!remember</code> on a channel, Aspen does not save it, and everyone there sees what
+you typed. Open <strong>Aspen Bot</strong> in your contacts first, and send it there.</p>
+</div>
 <h2 id="private-notes">Private notes<a class="headerlink" href="#private-notes" title="Permanent link">&para;</a></h2>
 <p>By <strong>direct message only</strong>. Each person has their own notes, and they are still there
 after the bot restarts.</p>
