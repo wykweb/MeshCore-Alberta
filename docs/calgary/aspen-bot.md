@@ -248,10 +248,10 @@ The board is most useful for people who come along later and missed the first me
     !@aspen board list
     ```
 
-    Aspen answers with the **names** only, not the messages:
+    Aspen answers with the **names** in brackets, and how to read one:
 
     ```text
-    Board (1): [christmas]
+    Board (1): [christmas]. To read one: !@a board get christmas
     ```
 
 2. To read the message, send `get` and the name, **without the brackets**:
@@ -270,7 +270,7 @@ The board is most useful for people who come along later and missed the first me
 together. For example, if the list says:
 
 ```text
-Board (3): [christmas] [meetup] [net]
+Board (3): [christmas] [meetup] [net]. To read one: !@a board get christmas
 ```
 
 send one command for each name, and wait for the answer before sending the next:
@@ -287,7 +287,8 @@ send one command for each name, and wait for the answer before sending the next:
 
 It works the same way, without the bot's name:
 
-1. Send `!notes`. Aspen answers with the names, such as `Notes (2): [antenna] [net]`.
+1. Send `!notes`. Aspen answers with the names, such as
+   `Notes (2): [antenna] [net]. To read one: !recall antenna`.
 2. Send `!recall antenna` to read the first, then `!recall net` to read the second.
 
 ### Which one should I use?
@@ -357,7 +358,8 @@ message.
 
     `!@a board list`
 
-    Aspen answers with the names, such as `Board (2): [christmas] [net]`.
+    Aspen answers with the names, such as
+    `Board (2): [christmas] [net]. To read one: !@a board get christmas`.
 
     **2. Read one.** Use a name from the list, without the brackets:
 
@@ -371,7 +373,7 @@ message.
     | `#calgary` | `!@a board list`, then `!@a board get net` |
     | `#news` | `!@a board list`, then `!@a board get meetup` |
 
-    `christmas`, `net` and `meetup` are only examples. If Aspen answers `No board entries`,
+    `christmas`, `net` and `meetup` are only examples. If Aspen answers `No board entries yet`,
     nothing is posted on that channel yet. You cannot read the `#yyc` board from `#bot`.
 
 ### Board commands
@@ -390,7 +392,7 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 1. **See what is there.** Send `!@a board list`. If the board is empty, Aspen answers:
 
     ```text
-    No board entries
+    No board entries yet. To post one: !@a board put NAME TEXT
     ```
 
 2. **Post a notice.** The first word after `put` is its name. Everything after that is the
@@ -405,7 +407,7 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 3. **Check the list.** Send `!@a board list` again:
 
     ```text
-    Board (1): [net]
+    Board (1): [net]. To read one: !@a board get net
     ```
 
     The number is how many notices there are, and the names are in brackets.

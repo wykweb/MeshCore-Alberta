@@ -14,6 +14,7 @@ Newest changes are listed first.
 - Notice board guide: added a note on reading a board on any channel, with examples.
 - Added **Private notes or notice board?**: a side-by-side comparison, whether they show up by
   themselves, who sees what, and which one to use.
+- Aspen Bot's `list` and `!notes` answers now say how to read an item. Updated the examples.
 - Added **How to read them, step by step**: how to open a notice or a note after seeing the list,
   and how to read several one by one.
 - Added **Why direct messages are often better**: the benefits, and everything you can do that
