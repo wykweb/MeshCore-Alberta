@@ -367,7 +367,7 @@
   opacity: 0.8;
 }
 
-/* Orange homepage button (MeshCore & Meshtastic Mesh Bots) */
+/* Orange homepage button (MeshCore & Mesh Bots) */
 .md-typeset .md-button--orange {
   background-color: #ff8c00;
   border-color: #ff8c00;
@@ -1492,7 +1492,7 @@
   filter: drop-shadow(0 0 0.5rem rgb(255 92 205 / 70%));
 }
 
-/* YYC Meshtastic LIVE Map banner (YYCmesh.com) with radio-setting chips */
+/* YYC Mesh LIVE Map banner (YYCmesh.com) with radio-setting chips */
 .md-typeset a.carto-banner.map-banner--yycmesh {
   border-color: rgb(20 220 190 / 60%);
   background:
@@ -1555,7 +1555,7 @@
   .md-typeset .meshmap__node { animation: none; }
 }
 
-/* Join Meshtastic Canadaverse banner (MQTT settings) */
+/* Join Mesh Canadaverse banner (MQTT settings) */
 .md-typeset a.cv-banner {
   position: relative;
   display: flex;
