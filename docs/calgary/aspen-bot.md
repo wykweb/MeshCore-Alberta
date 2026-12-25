@@ -201,24 +201,75 @@ You can have 2 reminders waiting at a time.
 
 ## Notice board
 
-`#bot` and `#test` each have a small notice board that anyone on the channel can use.
-Call the bot by name with `!@a`:
+The notice board is a place to leave short messages for everyone on a channel, such as net
+times, meetups or a repeater that is down. A notice stays until someone removes it, so
+people can read it hours or days later.
+
+`#bot` and `#test` each have their own board. It works only on those channels, not by direct
+message.
+
+### Board commands
+
+Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 
 | Command | What it does |
 |---|---|
-| `!@a board put net Tuesday 8pm` | Posts a notice called `net` |
-| `!@a board get net` | Reads it |
-| `!@a board list` | Lists the notices |
-| `!@a board delete net` | Removes it |
+| `!@a board list` | Shows the names of all notices |
+| `!@a board get NAME` | Reads one notice |
+| `!@a board put NAME TEXT` | Posts a notice, or replaces the one with that name |
+| `!@a board delete NAME` | Removes a notice |
 
-`!@a board` on its own is incomplete, so always add `put`, `get`, `list` or `delete`.
+### Try it: post a notice
 
-Each board holds up to 8 notices.
+1. **See what is there.** Send `!@a board list`. If the board is empty, Aspen answers:
 
-!!! note "The board is public"
+    ```text
+    No board entries
+    ```
 
-    Anyone on the channel can read, change or delete any notice, so don't post
-    anything private.
+2. **Post a notice.** The first word after `put` is its name. Everything after that is the
+   message:
+
+    ```text
+    !@a board put net Tuesday 8pm on #yyc
+    ```
+
+    Aspen answers `Saved board entry net`.
+
+3. **Check the list.** Send `!@a board list` again:
+
+    ```text
+    Board (1): [net]
+    ```
+
+    The number is how many notices there are, and the names are in brackets.
+
+4. **Read it.** Send `!@a board get net`, without the brackets:
+
+    ```text
+    Tuesday 8pm on #yyc
+    ```
+
+5. **Remove it when it is over.** Send `!@a board delete net`. Aspen answers
+   `Deleted board entry net`.
+
+To **change** a notice, post it again with the same name. The new text replaces the old.
+
+### Board limits
+
+- Each board holds up to **8 notices**. When it is full, Aspen answers
+  `KV capacity exhausted`. Delete an old notice, then try again.
+- A name is **one word**, up to 26 characters. Use `field-day`, not `field day`.
+- A message can be up to 120 characters.
+- If you see `No board entry`, check the name with `!@a board list`.
+- If you see `required argument missing`, a word is missing. `!@a board` on its own is not
+  enough, so add `list`, `get`, `put` or `delete`.
+
+!!! warning "The board is public"
+
+    Anyone on the channel can read, replace or delete any notice, and the board does not
+    show who posted it. Don't post anything private, and add your call sign or name if
+    people need to know who it is from.
 
 ## Aspen Room
 

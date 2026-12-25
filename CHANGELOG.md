@@ -6,6 +6,11 @@ Newest changes are listed first.
 
 ## 2026-12-24
 
+### Aspen Bot: full notice board guide
+- Expanded **Notice board** on the Aspen page: what it is for, a step-by-step example with
+  Aspen's real answers, how to change a notice, the limits and what the errors mean.
+- YYC Mesh Bots page: links to the new guide.
+
 ### New page: Aspen Bot & Room
 - Created `docs/calgary/aspen-bot.md` and added it to the menu under **Calgary** (after
   YYC Mesh Bots): what Aspen is, how Aspen Bot answers, every command with examples,
