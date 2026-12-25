@@ -205,8 +205,9 @@ The notice board is a place to leave short messages for everyone on a channel, s
 times, meetups or a repeater that is down. A notice stays until someone removes it, so
 people can read it hours or days later.
 
-`#bot` and `#test` each have their own board. It works only on those channels, not by direct
-message.
+**It works only on `#bot` and `#test`**, the channels Aspen Bot listens to. It does not work
+on other channels or by direct message. Each of the two has its own board, so a notice posted
+on `#bot` does not show on `#test`.
 
 ### Board commands
 
@@ -231,7 +232,7 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
    message:
 
     ```text
-    !@a board put net Tuesday 8pm on #yyc
+    !@a board put net Tuesday 8pm, all welcome
     ```
 
     Aspen answers `Saved board entry net`.
@@ -247,7 +248,7 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 4. **Read it.** Send `!@a board get net`, without the brackets:
 
     ```text
-    Tuesday 8pm on #yyc
+    Tuesday 8pm, all welcome
     ```
 
 5. **Remove it when it is over.** Send `!@a board delete net`. Aspen answers
