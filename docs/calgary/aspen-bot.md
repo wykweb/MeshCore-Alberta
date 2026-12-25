@@ -14,6 +14,16 @@ firmware by VE6SLP.
 
 Your radio needs the [Calgary settings](configuration.md) to reach any of them.
 
+!!! note "Where to find Aspen Bot and its notice boards"
+
+    Both are available on these eight channels:
+
+    `#bot` `#test` `#yyc` `#calgary` `#chat` `#weather` `#news` `#emergency`
+
+    On `#bot` and `#test`, plain commands such as `!ping` work. On the others, use the bot's
+    name: `!@a ping` or `!@aspen ping`. Notice boards always need the name. Add the channel
+    to your radio first; see [Mesh Channels](mesh-channels.md).
+
 ## How Aspen Bot answers
 
 - **Every command starts with `!`**, for example `!ping`. Without the `!`, Aspen Bot
@@ -285,6 +295,16 @@ Anyone on those channels can then read it with:
 ```
 
 After the holidays, send `!@a board delete christmas` on each channel.
+
+!!! note "`!@a` or `!@aspen`: both work"
+
+    They are two names for the same bot, so this does exactly the same:
+
+    `!@aspen board put christmas Merry Christmas YYC Meshcore!`
+
+    You can mix them. If you post with `!@aspen`, someone else can read it with
+    `!@a board get christmas`. Capitals in the name don't matter, so `!@Aspen` works too.
+    Keep the `!` at the front, with no space between `!@` and the name.
 
 !!! tip "A notice waits to be read"
 
