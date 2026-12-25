@@ -57,7 +57,7 @@ These work on `#bot`, on `#test` and by direct message.
 | `!signal` | How well Aspen heard you |
 | `!path` | The repeaters your message went through |
 | `!mt 5` | Listens for 5 seconds and lists each different route your message took (1 to 30 seconds) |
-| `!neighbors` | Nodes Aspen has heard |
+| `!neighbors` | Nodes Aspen has heard (American spelling, no "u") |
 | `!find-path a1b2` | Looks for a route to a node, using the first characters of its public key |
 | `!air` | Aspen's own airtime and send queue |
 
@@ -153,9 +153,12 @@ Aspen Bot does not do weather, sports or jokes. The other
 [YYC Mesh Bots](yyc-mesh-bots.md#meshcore-bot-commands) do: for example, send
 `wx Calgary`, without the `!`, on `#bot`.
 
-## If you get no reply
+## If something doesn't work
 
 - Check that the command starts with `!`.
+- If the reply says **target required**, check the spelling: Aspen Bot does not know that
+  command. For example, use `!neighbors`, not `!neighbours`. The
+  [notice board](#notice-board) also gives this reply if you leave out `!@aspen`.
 - Check your radio against the [Calgary settings](configuration.md).
 - For direct messages, send your advert and try again.
 - Send `!ping` on `#test`. If other bots answer but Aspen does not, you may be out of its

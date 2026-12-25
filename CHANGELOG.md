@@ -11,7 +11,7 @@ Newest changes are listed first.
   YYC Mesh Bots): what Aspen is, how Aspen Bot answers, every command with examples,
   private notes, reminders, the `#bot` / `#test` notice board, how to join Aspen Room
   (public password `hello`),
-  and what to check when there is no reply.
+  and what to check when something doesn't work, including the "target required" reply.
 - YYC Mesh Bots page: added **Aspen Bot** to the MeshCore Bots table, its own commands
   section, and a tip that it needs `!test` or `!ping`.
 - New links (open in a new tab): https://ve6slp.ca/projects/meshcore/ and
