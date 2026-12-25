@@ -28,8 +28,8 @@ Your radio needs the [Calgary settings](configuration.md) to reach any of them.
   and `find-best-path`. By direct message, you never need it.
 
 Other bots on `#bot` and `#test` may answer the same command, so you can get more than
-one reply, sometimes even when you call Aspen Bot by name. To hear from Aspen Bot alone,
-send it a direct message.
+one reply. To hear from Aspen Bot, call it by name, for example `!@a ping`, or send it a
+direct message.
 
 ### Send it a direct message
 
@@ -41,6 +41,17 @@ send it a direct message.
 ## Commands
 
 These work on `#bot`, on `#test` and by direct message.
+
+!!! tip "Want only Aspen Bot to answer?"
+
+    A plain command such as `!ping` can set off other bots on the channel too. Add Aspen's
+    short name after the `!`, and the Telekom bot stays quiet:
+
+    `!@a help` `!@a about` `!@a air` `!@a calc` `!@a choose` `!@a convert` `!@a find-path`
+    `!@a mt` `!@a neighbors` `!@a path` `!@a ping` `!@a roll` `!@a signal` `!@a status`
+    `!@a test` `!@a trace` `!@a uptime` `!@a version` `!@a board list`
+
+    `!@aspen` works the same way, for example `!@aspen ping`.
 
 ### Check the bot
 
@@ -62,6 +73,7 @@ These work on `#bot`, on `#test` and by direct message.
 | `!signal` | How well Aspen heard you |
 | `!path` | The repeaters your message went through |
 | `!mt 5` | Listens for 5 seconds and lists each different route your message took (1 to 30 seconds) |
+| `!trace` | Tests the route your message took and shows the signal at each step |
 | `!neighbors` | Nodes Aspen has heard (American spelling, no "u") |
 | `!find-path a1b2` | Looks for a route to a node, using the first characters of its public key |
 | `!@a find-best-path a1b2` | Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send `!find-best-path a1b2` |

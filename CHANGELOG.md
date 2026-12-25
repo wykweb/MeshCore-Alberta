@@ -18,8 +18,8 @@ Newest changes are listed first.
 - Added **Testing the route to a repeater**: how to find the public key characters, what
   to expect, and what "required argument missing" means.
 - Aspen Bot now has a short name, `!@a` (`!@aspen` still works). Updated the examples on
-  both bot pages. Other bots may still answer on a channel, so for Aspen Bot alone the
-  pages suggest a direct message.
+  both bot pages, and added a tip: using the name with any command keeps the Telekom bot
+  quiet.
 - `!help` on Aspen Bot now sends the whole command list in one message.
 - Aspen Bot's answers are now in plain language. Updated the `!neighbors` example and the
   command descriptions to match.

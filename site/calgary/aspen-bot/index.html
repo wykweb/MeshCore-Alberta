@@ -719,6 +719,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#reading-an-mt-reply" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading an !mt reply
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#reading-a-neighbors-reply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3227,6 +3238,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#reading-an-mt-reply" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reading an !mt reply
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#reading-a-neighbors-reply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3509,6 +3531,16 @@ characters of its public key. For example, for a repeater whose key starts with 
   if the repeater has a guest password.</li>
 <li><strong><code>!find-path</code> is quicker.</strong> <code>!find-path a1b2</code> looks for just one route and doesn't
   need Aspen's name.</li>
+</ul>
+<h3 id="reading-an-mt-reply">Reading an <code>!mt</code> reply<a class="headerlink" href="#reading-an-mt-reply" title="Permanent link">&para;</a></h3>
+<p><code>!mt 5</code> listens for 5 seconds and lists every way your message reached Aspen. For
+example:</p>
+<div class="highlight"><pre><span></span><code>[q:0f] Your message reached me 8 ways: direct | 6d | 29 | b3 | be | 53 | 1c | 33
+</code></pre></div>
+<ul>
+<li><strong><code>direct</code></strong> means Aspen heard your radio itself, with no repeater.</li>
+<li><strong><code>6d</code></strong> means it came through one repeater, whose public key starts with <code>6d</code>.</li>
+<li><strong><code>6d,29</code></strong> would mean it came through two repeaters, one after the other.</li>
 </ul>
 <h3 id="reading-a-neighbors-reply">Reading a <code>!neighbors</code> reply<a class="headerlink" href="#reading-a-neighbors-reply" title="Permanent link">&para;</a></h3>
 <p><code>!neighbors</code> lists nodes whose adverts Aspen has heard, newest first, one per reply.

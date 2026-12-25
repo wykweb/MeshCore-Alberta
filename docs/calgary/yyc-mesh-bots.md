@@ -140,7 +140,7 @@ By direct message, it also keeps private notes (`!remember` `!recall` `!notes`
 
 `#bot` and `#test` each have a shared notice board. Call the bot by name to use it, for
 example `!@a board list`. `find-best-path` needs the name on channels too. To
-hear from Aspen Bot alone, send it a direct message.
+avoid setting off other bots, use the name with any command, for example `!@a ping`.
 
 See **[Aspen Bot & Room](aspen-bot.md)** for every command with examples, and how to join
 **Aspen Room** (public password `hello`).
