@@ -64,9 +64,38 @@ These work on `#bot`, on `#test` and by direct message.
 | `!@aspen find-best-path a1b2` | Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send `!find-best-path a1b2` |
 | `!air` | Aspen's own airtime and send queue |
 
-For `find-path` and `find-best-path`, replace `a1b2` with the first characters of the
-node's public key, which `!neighbors` shows after its name. Aspen must have heard that
-node's advert, and not every node answers.
+For `find-path` and `find-best-path`, replace `a1b2` with the start of the node's public
+key. See [Testing the route to a repeater](#testing-the-route-to-a-repeater).
+
+### Testing the route to a repeater
+
+`find-best-path` needs to know **which repeater** to test, so add the first few
+characters of its public key. For example, for a repeater whose key starts with `d2`:
+
+```text
+!@aspen find-best-path d2
+```
+
+If you leave them out, Aspen replies `prefix: required argument missing`.
+
+**To find the characters:**
+
+1. In the MeshCore app, open the repeater in your contacts.
+2. Look at its **public key**, a long string of numbers and the letters `a` to `f`.
+   `!neighbors` also shows the start of it, after the node's name.
+3. Use the first 4 characters, such as `a1b2`. Two can be enough, but if several nodes
+   match, Aspen asks for more.
+
+**Good to know:**
+
+- **Aspen must already know the repeater.** It needs to have heard its advert. If it
+  hasn't, send an advert from the repeater and try again.
+- **It can take up to 5 minutes.** Aspen tries up to 3 routes, twice each, then reports
+  which one worked best.
+- **A private repeater may not answer.** Aspen logs in as a guest, so the test may fail
+  if the repeater has a guest password.
+- **`!find-path` is quicker.** `!find-path a1b2` looks for just one route and doesn't
+  need Aspen's name.
 
 ### Reading a `!neighbors` reply
 
@@ -159,6 +188,8 @@ Call the bot by name with `!@aspen`:
 | `!@aspen board list` | Lists the notices |
 | `!@aspen board delete net` | Removes it |
 
+`!@aspen board` on its own is incomplete, so always add `put`, `get`, `list` or `delete`.
+
 Each board holds up to 8 notices.
 
 !!! note "The board is public"
@@ -193,6 +224,8 @@ Aspen Bot does not do weather, sports or jokes. The other
       [notice board](#notice-board) and `find-best-path`, or send the command by direct
       message.
     - **The spelling is wrong.** For example, use `!neighbors`, not `!neighbours`.
+- If the reply says **required argument missing**, the command needs something after it.
+  Send `!help` and the command's name, for example `!help find-best-path`.
 - Check your radio against the [Calgary settings](configuration.md).
 - For direct messages, send your advert and try again.
 - Send `!ping` on `#test`. If other bots answer but Aspen does not, you may be out of its
