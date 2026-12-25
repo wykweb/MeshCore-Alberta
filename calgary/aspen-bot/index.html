@@ -791,6 +791,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#how-to-read-them-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to read them, step by step
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#which-one-should-i-use" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3410,6 +3421,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#how-to-read-them-step-by-step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How to read them, step by step
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#which-one-should-i-use" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3975,6 +3997,60 @@ on its own.</p>
   not only the person who asked.</li>
 </ul>
 <p>The board is most useful for people who come along later and missed the first message.</p>
+<h3 id="how-to-read-them-step-by-step">How to read them, step by step<a class="headerlink" href="#how-to-read-them-step-by-step" title="Permanent link">&para;</a></h3>
+<p><strong>On a channel: the notice board</strong></p>
+<ol>
+<li>
+<p>Ask for the list:</p>
+<div class="highlight"><pre><span></span><code>!@aspen board list
+</code></pre></div>
+<p>Aspen answers with the <strong>names</strong> only, not the messages:</p>
+<div class="highlight"><pre><span></span><code>Board (1): [christmas]
+</code></pre></div>
+</li>
+<li>
+<p>To read the message, send <code>get</code> and the name, <strong>without the brackets</strong>:</p>
+<div class="highlight"><pre><span></span><code>!@aspen board get christmas
+</code></pre></div>
+<p>Aspen answers with the message:</p>
+<div class="highlight"><pre><span></span><code>Merry Christmas YYC Meshcore!
+</code></pre></div>
+</li>
+</ol>
+<p><strong>If there is more than one,</strong> read them one at a time. There is no command to read them all
+together. For example, if the list says:</p>
+<div class="highlight"><pre><span></span><code>Board (3): [christmas] [meetup] [net]
+</code></pre></div>
+<p>send one command for each name, and wait for the answer before sending the next:</p>
+<table>
+<thead>
+<tr>
+<th>Send</th>
+<th>To read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>!@aspen board get christmas</code></td>
+<td>The first notice</td>
+</tr>
+<tr>
+<td><code>!@aspen board get meetup</code></td>
+<td>The second notice</td>
+</tr>
+<tr>
+<td><code>!@aspen board get net</code></td>
+<td>The third notice</td>
+</tr>
+</tbody>
+</table>
+<p><code>!@a</code> works too, and is shorter: <code>!@a board get christmas</code>.</p>
+<p><strong>By direct message: your private notes</strong></p>
+<p>It works the same way, without the bot's name:</p>
+<ol>
+<li>Send <code>!notes</code>. Aspen answers with the names, such as <code>Notes (2): [antenna] [net]</code>.</li>
+<li>Send <code>!recall antenna</code> to read the first, then <code>!recall net</code> to read the second.</li>
+</ol>
 <h3 id="which-one-should-i-use">Which one should I use?<a class="headerlink" href="#which-one-should-i-use" title="Permanent link">&para;</a></h3>
 <table>
 <thead>
