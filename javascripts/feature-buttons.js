@@ -409,7 +409,7 @@
     a.innerHTML =
       '<span class="cv-banner__aurora" aria-hidden="true"></span>' +
       '<span class="cv-banner__art">' +
-      '<img src="' + home + 'assets/canadaverse-meshtastic.webp" alt="" width="180" height="180">' +
+      '<img src="' + home + 'assets/canadaverse-mqtt.webp" alt="" width="180" height="180">' +
       "</span>" +
       '<span class="cv-banner__text">' +
       '<span class="cv-banner__title">🍁 Join Mesh Canadaverse</span>' +
