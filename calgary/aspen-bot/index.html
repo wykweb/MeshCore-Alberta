@@ -3383,12 +3383,14 @@ firmware by VE6SLP.</p>
 <li><strong>On channels:</strong> it listens on <code>#bot</code> and <code>#test</code>, and replies on the same channel.</li>
 <li><strong>By direct message:</strong> it replies only to you. Notes and reminders work only this way.</li>
 <li><strong>Not on Public:</strong> it does not answer there.</li>
-<li><strong>Two commands</strong> on channels also need its name, <code>!@aspen</code>: the
-  <a href="#notice-board">notice board</a> and <code>find-best-path</code>. By direct message, you never need
-  the name.</li>
+<li><strong>To reach only Aspen Bot</strong> on a channel, add its short name: <code>!@a ping</code>. The longer
+  <code>!@aspen ping</code> does the same. Keep the <code>!</code> at the front, because <code>@a ping</code> without it
+  gets no answer.</li>
+<li><strong>Two commands</strong> on channels always need the name: the <a href="#notice-board">notice board</a>
+  and <code>find-best-path</code>. By direct message, you never need it.</li>
 </ul>
 <p>Other bots on <code>#bot</code> and <code>#test</code> may answer the same command, so you can get more than
-one reply.</p>
+one reply. Use <code>!@a</code> when you want only Aspen Bot.</p>
 <h3 id="send-it-a-direct-message">Send it a direct message<a class="headerlink" href="#send-it-a-direct-message" title="Permanent link">&para;</a></h3>
 <ol>
 <li>Wait for <strong>Aspen Bot</strong> to appear in your MeshCore contacts. It shows up after your
@@ -3471,7 +3473,7 @@ one reply.</p>
 <td>Looks for a route to a node, using the first characters of its public key</td>
 </tr>
 <tr>
-<td><code>!@aspen find-best-path a1b2</code></td>
+<td><code>!@a find-best-path a1b2</code></td>
 <td>Tests up to 3 routes to a node and compares them. It can take up to 5 minutes. By direct message, send <code>!find-best-path a1b2</code></td>
 </tr>
 <tr>
@@ -3485,7 +3487,7 @@ key. See <a href="#testing-the-route-to-a-repeater">Testing the route to a repea
 <h3 id="testing-the-route-to-a-repeater">Testing the route to a repeater<a class="headerlink" href="#testing-the-route-to-a-repeater" title="Permanent link">&para;</a></h3>
 <p><code>find-best-path</code> needs to know <strong>which repeater</strong> to test, so add the first few
 characters of its public key. For example, for a repeater whose key starts with <code>d2</code>:</p>
-<div class="highlight"><pre><span></span><code>!@aspen find-best-path d2
+<div class="highlight"><pre><span></span><code>!@a find-best-path d2
 </code></pre></div>
 <p>If you leave them out, Aspen replies <code>prefix: required argument missing</code>.</p>
 <p><strong>To find the characters:</strong></p>
@@ -3654,7 +3656,7 @@ you. If it has not heard from you for a while, the reminder may not arrive.</p>
 </div>
 <h2 id="notice-board">Notice board<a class="headerlink" href="#notice-board" title="Permanent link">&para;</a></h2>
 <p><code>#bot</code> and <code>#test</code> each have a small notice board that anyone on the channel can use.
-Call the bot by name with <code>!@aspen</code>:</p>
+Call the bot by name with <code>!@a</code>:</p>
 <table>
 <thead>
 <tr>
@@ -3664,24 +3666,24 @@ Call the bot by name with <code>!@aspen</code>:</p>
 </thead>
 <tbody>
 <tr>
-<td><code>!@aspen board put net Tuesday 8pm</code></td>
+<td><code>!@a board put net Tuesday 8pm</code></td>
 <td>Posts a notice called <code>net</code></td>
 </tr>
 <tr>
-<td><code>!@aspen board get net</code></td>
+<td><code>!@a board get net</code></td>
 <td>Reads it</td>
 </tr>
 <tr>
-<td><code>!@aspen board list</code></td>
+<td><code>!@a board list</code></td>
 <td>Lists the notices</td>
 </tr>
 <tr>
-<td><code>!@aspen board delete net</code></td>
+<td><code>!@a board delete net</code></td>
 <td>Removes it</td>
 </tr>
 </tbody>
 </table>
-<p><code>!@aspen board</code> on its own is incomplete, so always add <code>put</code>, <code>get</code>, <code>list</code> or <code>delete</code>.</p>
+<p><code>!@a board</code> on its own is incomplete, so always add <code>put</code>, <code>get</code>, <code>list</code> or <code>delete</code>.</p>
 <p>Each board holds up to 8 notices.</p>
 <div class="admonition note">
 <p class="admonition-title">The board is public</p>
@@ -3707,7 +3709,7 @@ off or out of range. Everyone is welcome: the public password is <strong><code>h
 <ul>
 <li>Check that the command starts with <code>!</code>.</li>
 <li>If the reply says <strong>target required</strong>, it is one of two things:<ul>
-<li><strong>The command needs the bot's name on a channel.</strong> Use <code>!@aspen</code> for the
+<li><strong>The command needs the bot's name on a channel.</strong> Use <code>!@a</code> for the
   <a href="#notice-board">notice board</a> and <code>find-best-path</code>, or send the command by direct
   message.</li>
 <li><strong>The spelling is wrong.</strong> For example, use <code>!neighbors</code>, not <code>!neighbours</code>.</li>
