@@ -3,11 +3,11 @@
 //  00. The YYC MeshCore Bearspaw Den banner (aurora lagoon + bear in the den), first.
 //  0. The MeshMonitoring.com banner with its logo.
 //  1b. The LIVE Carto Map banner (MeshCore YYC), right after the LIVE bar, then the
-//      LIVE Corescope, LIVE BEACON, YYC.MeshMapper.net and YYC Meshtastic LIVE Map banners.
+//      LIVE Corescope, LIVE BEACON, YYC.MeshMapper.net and YYC Mesh LIVE Map banners.
 //  1c. The YYC Krabs Lagoon banner, with a walking red crab, then Join YYC MeshCore.
-//  1d. Calgary Mesh (YYC Meshtastic Lagoon) and Canada Mesh Lagoon artwork banners,
-//      then the Join Meshtastic Canadaverse (MQTT settings) banner.
-//  1. A LIVE bar with the Telegram (Meshtastic) and Discord (MeshCore) links.
+//  1d. Calgary Mesh (YYC Mesh Lagoon) and Canada Mesh Lagoon artwork banners,
+//      then the Join Mesh Canadaverse (MQTT settings) banner.
+//  1. A LIVE bar with the Telegram (Mesh) and Discord (MeshCore) links.
 //  2. The Mesh Links and Mesh Bots buttons (skipped on the homepage, which
 //     already has them in docs/index.md).
 //  3. The Mesh Calgary (Telegram) and YYCMesh buttons, on a row below.
@@ -18,7 +18,7 @@
       cls: "live-button--telegram",
       href: "https://t.me/+2YpADURQ7Pc3MWNh",
       icon: "📡", // satellite antenna
-      text: "Monitor LIVE the YYC Meshtastic Network on Telegram"
+      text: "Monitor LIVE the YYC Mesh Network on Telegram"
     },
     {
       cls: "live-button--discord",
@@ -49,7 +49,7 @@
       '<a class="md-button md-button--neon" href="' + home +
       'calgary/yyc-mesh-links/">Mesh Links Dashboards and Mesh Monitors</a> ' +
       '<a class="md-button md-button--orange" href="' + home +
-      'calgary/yyc-mesh-bots/">🤖 MeshCore &amp; Meshtastic Mesh Bots</a>';
+      'calgary/yyc-mesh-bots/">🤖 MeshCore &amp; Mesh Bots</a>';
     return wrap;
   }
 
@@ -60,9 +60,9 @@
       '<a class="md-button md-button--telegram" href="https://t.me/meshtcalgary" ' +
       'target="_blank" rel="noopener">\u2708\uFE0F Mesh Calgary on Telegram</a> ' +
       '<a class="md-button md-button--yycmesh" href="https://yycmesh.com/about" ' +
-      'target="_blank" rel="noopener">\uD83C\uDF10 YYC Meshtastic Custom Network - YYCMesh</a> ' +
+      'target="_blank" rel="noopener">\uD83C\uDF10 YYC Mesh Custom Network - YYCMesh</a> ' +
       '<a class="md-button md-button--interlink" href="https://interlinkradio.weebly.com/" ' +
-      'target="_blank" rel="noopener">\uD83C\uDF41 Interlink Radio Canada - Canadian Meshtastic &amp; MeshCore Support Channels (Telegram, Discord, Portals &amp; More)</a>';
+      'target="_blank" rel="noopener">\uD83C\uDF41 Interlink Radio Canada - Canadian Mesh &amp; MeshCore Support Channels (Telegram, Discord, Portals &amp; More)</a>';
     return wrap;
   }
 
@@ -114,7 +114,7 @@
       "</span>" +
       '<span class="ch-banner__text">' +
       '<span class="ch-banner__title">Mesh Channels</span>' +
-      '<span class="ch-banner__sub">Meshtastic &amp; MeshCore channels and keys for YYC</span>' +
+      '<span class="ch-banner__sub">Mesh &amp; MeshCore channels and keys for YYC</span>' +
       "</span>" +
       '<span class="ch-banner__cta">View channels \u2192</span>';
     return a;
@@ -243,7 +243,7 @@
       bg: "canadamesh-bg.webp",
       fg: "canadamesh-island.webp",
       title: "🍁 Canada Mesh Lagoon",
-      sub: "Canadaverse Meshtastic: one island per province",
+      sub: "Canadaverse Mesh: one island per province",
       cta: "Explore Canada →"
     });
   }
@@ -266,7 +266,7 @@
       "</span>" +
       '<span class="bearspaw-banner__text">' +
       '<span class="bearspaw-banner__title">🇺🇸 USA Mesh Lagoon</span>' +
-      '<span class="bearspaw-banner__sub">Meshtastic across the USA, lagoon style</span>' +
+      '<span class="bearspaw-banner__sub">Mesh across the USA, lagoon style</span>' +
       "</span>" +
       '<span class="bearspaw-banner__cta">Explore the USA →</span>';
     return a;
@@ -279,7 +279,7 @@
       bg: "calgarymesh-bg.webp",
       fg: "calgarymesh-bear.webp",
       title: "🐻 Calgary Mesh",
-      sub: "The custom YYC Meshtastic Lagoon",
+      sub: "The custom YYC Mesh Lagoon",
       cta: "Explore YYC →"
     });
   }
@@ -372,8 +372,8 @@
       theme: "map-banner--yycmesh",
       href: "https://yycmesh.meshmonitoring.com/map",
       badge: LIVE_BADGE,
-      title: "YYC Meshtastic LIVE Map",
-      sub: "YYCmesh.com: Custom LongModTurbo settings (Meshtastic App → Settings → LoRa)",
+      title: "YYC Mesh LIVE Map",
+      sub: "YYCmesh.com: Custom LongModTurbo settings (Mesh App → Settings → LoRa)",
       extra: '<span class="map-banner__chips">' +
         chips.map(function (c) { return "<span>" + c + "</span>"; }).join("") + "</span>",
       cta: "Open map →",
@@ -390,7 +390,7 @@
     });
   }
 
-  // Joining Meshtastic Canadaverse: artwork + MQTT settings.
+  // Joining Mesh Canadaverse: artwork + MQTT settings.
   function canadaverseMqttBanner(home) {
     var chips = [
       ["Key", "AQ== (default public key)"],
@@ -412,8 +412,8 @@
       '<img src="' + home + 'assets/canadaverse-meshtastic.webp" alt="" width="180" height="180">' +
       "</span>" +
       '<span class="cv-banner__text">' +
-      '<span class="cv-banner__title">🍁 Join Meshtastic Canadaverse</span>' +
-      '<span class="cv-banner__sub">MQTT settings to put your Meshtastic node on the Canadaverse map</span>' +
+      '<span class="cv-banner__title">🍁 Join Mesh Canadaverse</span>' +
+      '<span class="cv-banner__sub">MQTT settings to put your Mesh node on the Canadaverse map</span>' +
       '<span class="cv-banner__chips">' +
       chips.map(function (c) {
         return "<span><b>" + c[0] + ":</b> " + c[1] + "</span>";
@@ -502,9 +502,9 @@
   // MeshMonitoring.com Lagoon Chat Rooms: crab radio operator, rising bubbles.
   function lagoonChatBanner(home) {
     var rooms = [
-      "Meshtastic YYC Channels",
-      "Meshtastic Canadaverse Channels",
-      "Meshtastic USA Channels",
+      "Mesh YYC Channels",
+      "Mesh Canadaverse Channels",
+      "Mesh USA Channels",
       "MeshCore YYC & Canada Channels"
     ];
     var bubbles = "";
@@ -544,7 +544,7 @@
       href: "https://potato.meshradionetworks.com/",
       badge: LIVE_BADGE,
       title: "Potato Mesh YYC",
-      sub: "Live Meshtastic nodes, chat and map for Calgary and Canadaverse",
+      sub: "Live Mesh nodes, chat and map for Calgary and Canadaverse",
       cta: "Open Potato Mesh →",
       icon:
         '<span class="potato-logo">' +
