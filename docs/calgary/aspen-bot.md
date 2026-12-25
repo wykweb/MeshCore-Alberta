@@ -238,6 +238,58 @@ On a channel, everyone can still see the messages as they are sent:
 
 The board is most useful for people who come along later and missed the first message.
 
+### How to read them, step by step
+
+**On a channel: the notice board**
+
+1. Ask for the list:
+
+    ```text
+    !@aspen board list
+    ```
+
+    Aspen answers with the **names** only, not the messages:
+
+    ```text
+    Board (1): [christmas]
+    ```
+
+2. To read the message, send `get` and the name, **without the brackets**:
+
+    ```text
+    !@aspen board get christmas
+    ```
+
+    Aspen answers with the message:
+
+    ```text
+    Merry Christmas YYC Meshcore!
+    ```
+
+**If there is more than one,** read them one at a time. There is no command to read them all
+together. For example, if the list says:
+
+```text
+Board (3): [christmas] [meetup] [net]
+```
+
+send one command for each name, and wait for the answer before sending the next:
+
+| Send | To read |
+|---|---|
+| `!@aspen board get christmas` | The first notice |
+| `!@aspen board get meetup` | The second notice |
+| `!@aspen board get net` | The third notice |
+
+`!@a` works too, and is shorter: `!@a board get christmas`.
+
+**By direct message: your private notes**
+
+It works the same way, without the bot's name:
+
+1. Send `!notes`. Aspen answers with the names, such as `Notes (2): [antenna] [net]`.
+2. Send `!recall antenna` to read the first, then `!recall net` to read the second.
+
 ### Which one should I use?
 
 | You want to | Use |

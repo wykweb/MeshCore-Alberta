@@ -14,6 +14,8 @@ Newest changes are listed first.
 - Notice board guide: added a note on reading a board on any channel, with examples.
 - Added **Private notes or notice board?**: a side-by-side comparison, whether they show up by
   themselves, who sees what, and which one to use.
+- Added **How to read them, step by step**: how to open a notice or a note after seeing the list,
+  and how to read several one by one.
 - Added **Why direct messages are often better**: the benefits, and everything you can do that
   way, with examples. Made it clearer that notes are for direct messages and boards for channels.
 - Added a note near the top of the Aspen page listing every channel with Aspen Bot and a
