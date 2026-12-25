@@ -6,6 +6,11 @@ Newest changes are listed first.
 
 ## 2026-12-25
 
+### Meshtastic trademark notice in the footer
+- Added the notice "AlbertaMesh.ca & MeshMonitoring.com is not affiliated with Meshtastic.
+  Meshtastic is a registered trademark of the Meshtastic Project. ..." to the footer of
+  every page (`copyright:` in `mkdocs.yml`) and to the bottom of the banner embed codes page.
+
 ### "Meshtastic" replaced with "Mesh" in site text
 - Replaced every visible "Meshtastic" with "Mesh" across the site's pages, banners,
   embed gallery and stylesheet comments (149 replacements in 16 files). Where it

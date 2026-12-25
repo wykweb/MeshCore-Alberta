@@ -6,6 +6,9 @@ repo_name: wykweb/MeshCore-Alberta
 repo_url: https://github.com/wykweb/MeshCore-Alberta
 edit_uri: edit/main/docs/
 
+copyright: >-
+  AlbertaMesh.ca &amp; MeshMonitoring.com is not affiliated with Meshtastic. Meshtastic is a registered trademark of the Meshtastic Project. AlbertaMesh.ca &amp; MeshMonitoring.com MIGHT MAKE reference to Meshtastic under the M Powered community fair‑use guidelines.
+
 theme:
   name: material
   custom_dir: overrides
