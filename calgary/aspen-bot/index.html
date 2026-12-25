@@ -3772,8 +3772,9 @@ you. If it has not heard from you for a while, the reminder may not arrive.</p>
 <p>The notice board is a place to leave short messages for everyone on a channel, such as net
 times, meetups or a repeater that is down. A notice stays until someone removes it, so
 people can read it hours or days later.</p>
-<p><code>#bot</code> and <code>#test</code> each have their own board. It works only on those channels, not by direct
-message.</p>
+<p><strong>It works only on <code>#bot</code> and <code>#test</code></strong>, the channels Aspen Bot listens to. It does not work
+on other channels or by direct message. Each of the two has its own board, so a notice posted
+on <code>#bot</code> does not show on <code>#test</code>.</p>
 <h3 id="board-commands">Board commands<a class="headerlink" href="#board-commands" title="Permanent link">&para;</a></h3>
 <p>Start every board command with <code>!@a board</code>, or <code>!@aspen board</code> if you prefer:</p>
 <table>
@@ -3812,7 +3813,7 @@ message.</p>
 <li>
 <p><strong>Post a notice.</strong> The first word after <code>put</code> is its name. Everything after that is the
    message:</p>
-<div class="highlight"><pre><span></span><code>!@a board put net Tuesday 8pm on #yyc
+<div class="highlight"><pre><span></span><code>!@a board put net Tuesday 8pm, all welcome
 </code></pre></div>
 <p>Aspen answers <code>Saved board entry net</code>.</p>
 </li>
@@ -3824,7 +3825,7 @@ message.</p>
 </li>
 <li>
 <p><strong>Read it.</strong> Send <code>!@a board get net</code>, without the brackets:</p>
-<div class="highlight"><pre><span></span><code>Tuesday 8pm on #yyc
+<div class="highlight"><pre><span></span><code>Tuesday 8pm, all welcome
 </code></pre></div>
 </li>
 <li>
