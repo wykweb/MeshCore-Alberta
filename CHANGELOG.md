@@ -11,6 +11,7 @@ Newest changes are listed first.
   answers there only by name (`!@a`). Updated both bot pages and the notice board guide.
 - Notice board guide: added an example of posting the same notice on every channel, and a
   note that `!@a` and `!@aspen` both work.
+- Notice board guide: added a note on reading a board on any channel, with examples.
 - Added a note near the top of the Aspen page listing every channel with Aspen Bot and a
   notice board.
 

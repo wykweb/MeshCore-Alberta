@@ -228,6 +228,32 @@ message.
 
 **Each channel has its own board**, so a notice posted on `#yyc` does not show on `#bot`.
 
+!!! note "How to read a board on any of these channels"
+
+    Open the channel whose board you want, and send your message **there**. It takes two
+    steps, and they are the same on all eight channels.
+
+    **1. See what is posted.** For example, on `#yyc`:
+
+    `!@a board list`
+
+    Aspen answers with the names, such as `Board (2): [christmas] [net]`.
+
+    **2. Read one.** Use a name from the list, without the brackets:
+
+    `!@a board get christmas`
+
+    Aspen answers `Merry Christmas YYC Meshcore!`
+
+    | To read the board on | Send this on that channel |
+    |---|---|
+    | `#yyc` | `!@a board list`, then `!@a board get christmas` |
+    | `#calgary` | `!@a board list`, then `!@a board get net` |
+    | `#news` | `!@a board list`, then `!@a board get meetup` |
+
+    `christmas`, `net` and `meetup` are only examples. If Aspen answers `No board entries`,
+    nothing is posted on that channel yet. You cannot read the `#yyc` board from `#bot`.
+
 ### Board commands
 
 Start every board command with `!@a board`, or `!@aspen board` if you prefer:
