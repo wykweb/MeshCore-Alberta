@@ -134,8 +134,19 @@
   white-space: nowrap;
 }
 
+.md-banner .rec a.rec__neon {
+  border-color: #39ff14;
+  background: rgb(57 255 20 / 10%);
+  box-shadow: 0 0 8px rgb(57 255 20 / 55%);
+  color: #39ff14;
+}
+
 .md-banner .rec a:hover {
   background: rgb(255 209 102 / 16%);
+}
+
+.md-banner .rec a.rec__neon:hover {
+  background: rgb(57 255 20 / 24%);
 }
 
 .rec a:focus-visible {

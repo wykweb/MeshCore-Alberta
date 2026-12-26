@@ -8,9 +8,9 @@ Newest changes are listed first.
 
 ### "Recommended Mesh Protocols & Mesh Firmware" strip on every page
 - Under the Meshtail banner: Blackout Comms (chatters.io), MeshCore (meshcore.io), MeshOS
-  (meshcore.co.uk), WhisperOS, WADAMESH and CAIRN. Same markup in `overrides/main.html`,
+  (meshcore.co.uk), WhisperOS, WADAMESH, CAIRN and Meshtail (neon green). Same markup in `overrides/main.html`,
   `docs/embed/index.html` and `docs/config/editor/index.html`: change all three together.
-  Styles are in `docs/stylesheets/meshtail-banner.css` (`?v=3`).
+  Styles are in `docs/stylesheets/meshtail-banner.css` (`?v=4`).
 
 ### "Not an emergency service" notice
 - Added "Not an emergency service: in an emergency, call 911." to the footer of every page
