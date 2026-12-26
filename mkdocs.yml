@@ -25,7 +25,7 @@ theme:
 
 extra_css:
   - stylesheets/extra.css?v=35
-  - stylesheets/meshtail-banner.css?v=2
+  - stylesheets/meshtail-banner.css?v=3
   - assets/regions/regions.css
 
 extra_javascript:

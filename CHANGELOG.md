@@ -6,6 +6,12 @@ Newest changes are listed first.
 
 ## 2026-12-26
 
+### "Recommended Mesh Protocols & Mesh Firmware" strip on every page
+- Under the Meshtail banner: Blackout Comms (chatters.io), MeshCore (meshcore.io), MeshOS
+  (meshcore.co.uk), WADAMESH and CAIRN. Same markup in `overrides/main.html`,
+  `docs/embed/index.html` and `docs/config/editor/index.html`: change all three together.
+  Styles are in `docs/stylesheets/meshtail-banner.css` (`?v=3`).
+
 ### "Not an emergency service" notice
 - Added "Not an emergency service: in an emergency, call 911." to the footer of every page
   (`copyright:` in `mkdocs.yml`), the banner embed codes page, the Aspen Bot page (channel
