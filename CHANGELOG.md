@@ -7,6 +7,13 @@ Newest changes are listed first.
 
 ## 2026-12-26
 
+### 3-byte path hash standard on every Alberta region
+- Calgary, Airdrie, Red Deer and Lethbridge configuration pages: added **Path Hash Size: 3-byte**
+  to the radio settings table and a "3-Byte Path Hashes (Alberta Standard)" section (repeater
+  firmware 1.14 or newer, app settings by version, CLI `set radio 910.525,62.5,7,5` /
+  `set path.hash.mode 2` / `reboot`).
+- Join YYC MeshCore banner: new "Path Hash: 3-byte" chip. Script `v=34`.
+
 ### Edmonton pages updated from yegmesh.ca
 - **Edmonton Configuration** rewritten for Edmonton (it was a copy of the Calgary page and
   still said "Calgary" in places): radio defaults now include the **3-byte path hash**, a new

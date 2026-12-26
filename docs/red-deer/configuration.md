@@ -24,9 +24,34 @@ Use the established Alberta MeshCore radio parameters:
 | Bandwidth        | **62.5 kHz**    |
 | Spreading Factor | **SF7**         |
 | Coding Rate      | **4/5**         |
+| Path Hash Size   | **3-byte**      |
 | TX Power         | **22 dBm**      |
 
 Nodes must use matching radio parameters to communicate reliably.
+
+
+## 3-Byte Path Hashes (Alberta Standard)
+
+Alberta MeshCore uses **3-byte path hashes**, the same standard Edmonton has adopted. Set this on every companion and repeater.
+
+!!! warning "Repeaters need firmware 1.14 or newer"
+    Multi-byte path hashes only pass through repeaters running MeshCore **firmware 1.14 or newer**. Older repeaters silently drop them, so keep repeaters up to date.
+
+**Companions (MeshCore app):**
+
+- **App 1.49 or newer:** the path hash size is on the main **Settings** screen. Set it to **3-byte**.
+- **App 1.41 to 1.48:** it's under **Settings → Experimental**.
+- Newer presets may set a default hash size, so after picking the **Canada** preset, confirm it reads **3-byte**.
+
+**Repeaters (CLI):** flash Repeater firmware **1.14 or newer**, then run these commands in order:
+
+```
+set radio 910.525,62.5,7,5
+set path.hash.mode 2
+reboot
+```
+
+`set path.hash.mode 2` makes the repeater's own adverts use 3-byte path hashes. Source: [yegmesh.ca – MeshCore Defaults](https://yegmesh.ca/meshcore-defaults/){ target="_blank" rel="noopener" }.
 
 ## Regional Configuration Summary
 

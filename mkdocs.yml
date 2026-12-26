@@ -32,7 +32,7 @@ extra_javascript:
   - assets/regions/regions.js
   - javascripts/submission-form.js
   - javascripts/header-home-link.js?v=2
-  - javascripts/feature-buttons.js?v=33
+  - javascripts/feature-buttons.js?v=34
   - https://t.meshmonitoring.com/mw.js
 
 plugins:
