@@ -4,6 +4,21 @@ Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
 
+
+## 2026-12-26
+
+### Edmonton pages updated from yegmesh.ca
+- **Edmonton Configuration** rewritten for Edmonton (it was a copy of the Calgary page and
+  still said "Calgary" in places): radio defaults now include the **3-byte path hash**, a new
+  "3-Byte Path Hashes (New Edmonton Standard)" section (app settings by version, repeater
+  firmware 1.14 or newer, CLI `set radio 910.525,62.5,7,5` / `set path.hash.mode 2` /
+  `reboot`), Edmonton repeater guidelines (naming, passwords, adverts, placement, uptime) and
+  the Canadian limits (1 W at the radio, 4 W EIRP).
+- **Edmonton overview**: new "Edmonton Community" section with links to the new yegmesh.ca
+  pages, a 3-byte path hash notice, real resources instead of "Coming Soon", and Edmonton's
+  current channel list from yegmesh.ca (Alberta-wide channels kept as a short list).
+- Source: https://yegmesh.ca/ (MeshCore Defaults, Run a repeater, Channel list).
+
 ## 2026-12-26
 
 ### "Recommended Mesh Protocols & Mesh Firmware" strip on every page

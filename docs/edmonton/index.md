@@ -12,11 +12,24 @@ The regional identifier used throughout Alberta MeshCore documentation and monit
 
 ## Edmonton Community
 
-The Edmonton Mesh community maintains its own regional website containing local documentation, maps, events, guides and community resources.
+The Edmonton Mesh community (YEG Mesh) is a free, volunteer-run MeshCore radio network across Edmonton. You pair a small radio with your phone and text others on the mesh, with no cell service, internet or licence needed. The community has a brand-new website with local guides, maps, live channels and events.
 
-👉 **Official Edmonton Mesh Website**
+👉 **Official Edmonton Mesh Website: [yegmesh.ca](https://yegmesh.ca/){ target="_blank" rel="noopener" }**
 
-- [Edmonton Mesh Network Community - yegmesh.ca](https://yegmesh.ca/)
+| Start here | Find out more |
+|---|---|
+| [Getting started](https://yegmesh.ca/getting-started/){ target="_blank" rel="noopener" } | [FAQ](https://yegmesh.ca/faq/){ target="_blank" rel="noopener" } |
+| [MeshCore defaults](https://yegmesh.ca/meshcore-defaults/){ target="_blank" rel="noopener" } | [Hardware](https://yegmesh.ca/hardware/){ target="_blank" rel="noopener" } |
+| [Live channels](https://yegmesh.ca/live/){ target="_blank" rel="noopener" } | [Run a repeater](https://yegmesh.ca/repeaters/){ target="_blank" rel="noopener" } |
+| [Channel list](https://yegmesh.ca/channels/){ target="_blank" rel="noopener" } | [Beacon etiquette](https://yegmesh.ca/beacon-etiquette/){ target="_blank" rel="noopener" } |
+| [Bot commands](https://yegmesh.ca/commands/){ target="_blank" rel="noopener" } | [Regulatory](https://yegmesh.ca/regulatory/){ target="_blank" rel="noopener" } |
+| [Coverage map](https://yegmesh.ca/map/){ target="_blank" rel="noopener" } | [Events](https://yegmesh.ca/events/){ target="_blank" rel="noopener" } and [News](https://yegmesh.ca/news/){ target="_blank" rel="noopener" } |
+| [Resources](https://yegmesh.ca/resources/){ target="_blank" rel="noopener" } | [Code of conduct](https://yegmesh.ca/code-of-conduct/){ target="_blank" rel="noopener" } |
+
+The Edmonton mesh community chats on Discord, and newcomers are welcome. Contact details are on [yegmesh.ca/about](https://yegmesh.ca/about/#contact){ target="_blank" rel="noopener" }.
+
+!!! info "New Edmonton standard: 3-byte path hashes"
+    Edmonton MeshCore now uses **3-byte path hashes**. Set the path hash size to 3-byte in the MeshCore app, and run repeaters on firmware **1.14 or newer** (older repeaters drop these packets). Full steps: [Edmonton Configuration](configuration.md#3-byte-path-hashes-new-edmonton-standard).
 
 The Alberta MeshCore project complements the Edmonton community by providing province-wide documentation, interoperability, monitoring resources, dashboards and regional coordination.
 
@@ -52,55 +65,37 @@ Check the leaderboard list for the Edmonton regional network.
 
 ## Edmonton MeshCore Resources
 
-Coming Soon
-
-- Edmonton CoreScope
-- Edmonton Mesh Monitoring
-- Edmonton Observer Stations
-- Edmonton Coverage Maps
-- Edmonton MQTT Infrastructure
-- Edmonton Dashboards
-- Edmonton Community Projects
+- [Live channels (read-only)](https://yegmesh.ca/live/){ target="_blank" rel="noopener" }: public and hashtag channels as they're heard on the air
+- [Coverage map](https://yegmesh.ca/map/){ target="_blank" rel="noopener" }: measured coverage, every known repeater and nodes on the air
+- [YEG MeshBot commands](https://yegmesh.ca/commands/){ target="_blank" rel="noopener" }: the bot answers `!ping`, `!weather` and `!help` on `#test` or by direct message
+- [Resources](https://yegmesh.ca/resources/){ target="_blank" rel="noopener" }: more tools and links from the Edmonton community
 
 ---
 
-## RX Channels
+## Edmonton MeshCore Channels
 
-The Edmonton community uses many of the same public MeshCore channels used throughout Alberta.
+Channels currently used in Edmonton, from [yegmesh.ca – Channel list](https://yegmesh.ca/channels/){ target="_blank" rel="noopener" }, which also shows how busy each one is.
 
-### Community
+| Channel | Type |
+|---|---|
+| `Public` | Built-in: most Edmonton chat happens here |
+| `#test` | Hashtag: the YEG MeshBot answers commands here |
+| `#yegwx` | Hashtag (weather) |
+| `#yegastro` | Hashtag (astronomy) |
+| `#wardriving` | Hashtag |
+| `#meshcore` | Hashtag |
+| `#Meshtail` | Hashtag |
+| `#tnarc` | Hashtag |
+| `#hohoho` | Hashtag |
+| `#amrron` | Hashtag |
+| `#oilers` | Hashtag |
+| `#BST` | Hashtag |
 
-- `#yeg`
-- `#edmonton`
-- `#albertamesh`
-- `#meshcorealberta`
+**How to join:** Public is built into every MeshCore app. For a hashtag channel, add a channel in the app, choose the hashtag option and type the name exactly (names are case-sensitive), or scan its QR code on the [channel list](https://yegmesh.ca/channels/){ target="_blank" rel="noopener" }. To get a channel's description, send `!channels #name` to the bot.
 
-### Mesh Networks
+### Alberta-wide channels
 
-- `#meshcore`
-- `#meshmonitoring`
-- `#mesh`
-- `#meshtastic`
-- `#corecomms`
-
-### Weather
-
-- `#weather`
-- `#wx`
-
-### Emergency
-
-- `#emergency`
-- `#sos`
-
-### Radio
-
-- `#hamradio`
-
-### Information
-
-- `#news`
-- `#sports`
+The Edmonton community can also use the public channels shared across Alberta, such as `#yeg`, `#edmonton`, `#albertamesh`, `#meshcorealberta`, `#weather`, `#emergency` and `#hamradio`.
 
 ---
 
