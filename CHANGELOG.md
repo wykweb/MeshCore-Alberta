@@ -4,6 +4,14 @@ Changes to the Alberta MeshCore website (https://albertamesh.ca).
 Newest changes are listed first.
 
 
+## 2026-12-26
+
+### Aspen Bot: using it on #emergency
+- New section on `docs/calgary/aspen-bot.md`: asking for help, a status notice, check-ins,
+  which tool to use, and what Aspen cannot do. The reminder warning now says that reminders
+  need internet and recent contact. The Christmas example no longer includes `#emergency`.
+
+
 ## 2026-12-25
 
 ### Meshtastic trademark guidelines

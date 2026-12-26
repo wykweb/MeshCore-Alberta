@@ -147,6 +147,9 @@ on your interests.
 - `#emergency`
 - `#sos`
 
+In danger, call **911** first. See
+[Using Aspen on #emergency](aspen-bot.md#using-aspen-on-emergency).
+
 #### Radio
 
 - `#hamradio`

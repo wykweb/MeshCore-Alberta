@@ -334,8 +334,10 @@ You can have 2 reminders waiting at a time.
 
 !!! warning "Don't rely on reminders for anything important"
 
-    Aspen Bot sends each reminder only once, and only if it knows a recent route to
-    you. If it has not heard from you for a while, the reminder may not arrive.
+    Aspen Bot sends each reminder only once. It arrives only if Aspen has internet, to know
+    the correct time, and has heard from you by direct message in the last 10 minutes or so.
+    For a longer reminder, sending Aspen Bot a `!ping` by direct message a few minutes before
+    it is due improves the chances.
 
 ## Notice board
 
@@ -423,7 +425,7 @@ Start every board command with `!@a board`, or `!@aspen board` if you prefer:
 
 To **change** a notice, post it again with the same name. The new text replaces the old.
 
-### Example: the same notice on every channel
+### Example: the same notice on several channels
 
 There is no single command that posts to all the boards. To put up a Christmas greeting
 everywhere, send this command **once on each channel**:
@@ -432,8 +434,8 @@ everywhere, send this command **once on each channel**:
 !@a board put christmas Merry Christmas YYC Meshcore!
 ```
 
-Send it on `#bot`, `#test`, `#yyc`, `#calgary`, `#chat`, `#weather`, `#news` and
-`#emergency`. Skip any channel where it does not belong. Wait for
+Send it on `#bot`, `#test`, `#yyc`, `#calgary`, `#chat`, `#weather` and `#news`. Leave
+`#emergency` clear for [real situations](#using-aspen-on-emergency). Wait for
 `Saved board entry christmas` before moving on to the next one.
 
 Anyone on those channels can then read it with:
@@ -475,6 +477,101 @@ After the holidays, send `!@a board delete christmas` on each channel.
     Anyone on the channel can read, replace or delete any notice, and the board does not
     show who posted it. Don't post anything private, and add your call sign or name if
     people need to know who it is from.
+
+## Using Aspen on #emergency
+
+!!! danger "In danger? Call 911 first"
+
+    Aspen Bot is a hobby radio tool. Nobody watches `#emergency` around the clock, and Aspen
+    **cannot call 911, sound an alarm or alert anyone**. If you can't get through by phone, ask
+    for help on the channel in plain words. Don't wait for a bot.
+
+Aspen can help neighbours stay organized when phones or internet are down, for example in a
+long power cut. The commands in this section work over the radio, so they don't need internet.
+
+On `#emergency`, always use its name:
+
+| You want to | Send this on `#emergency` |
+|---|---|
+| Check that your radio gets through | `!@a test` |
+| See every route your message took | `!@a mt 5` |
+| See what is posted | `!@a board list` |
+| Read the latest situation | `!@a board get status` |
+| Say you are safe | `!@a board put ok-ann Safe at home, 7pm` |
+| See who is safe | `!@a board list ok` |
+
+These notices are there **only if someone has posted them**.
+
+### Ask for help
+
+Write a normal message, not a command. Say what is wrong, where, how many people, and what you
+need:
+
+```text
+HELP: car in ditch, Hwy 22 north of Cochrane, 2 people, 1 hurt. Need 911 called. Ann
+```
+
+Someone who still has a phone can make the call for you. Wait until a person answers. A reply
+from a bot does **not** mean that help is coming.
+
+### Keep one status notice
+
+People who turn on their radio later have missed the earlier messages. A notice called `status`
+lets them catch up:
+
+```text
+!@a board put status Power out in Beltline since 6pm. Checked 7pm. Next update 8pm. Ann
+```
+
+- Agree on **one person** to update it. Posting it again replaces the old text.
+- Always add the **time and your name**. The board does not show who posted, or when.
+- Post a normal message too, because Aspen does not announce new notices.
+
+### Check in as safe
+
+Start the name with `ok-`, then add your own name:
+
+```text
+!@a board put ok-ann Safe at home, 7pm
+```
+
+Anyone can then list only the check-ins:
+
+```text
+!@a board list ok
+```
+
+Use one check-in for a whole household or group, because the board holds only **8 notices**.
+For more people, use [Aspen Room](#aspen-room).
+
+### Other notices that help
+
+| Notice | Example |
+|---|---|
+| Useful phone numbers | `!@a board put numbers Danger to life: 911. City: 311. Health advice: 811. Community help: 211` |
+| A meeting place | `!@a board put meet Community hall, open until 10pm. Ann, 7pm` |
+
+### Which tool for what?
+
+| Tool | Good for | Not for |
+|---|---|---|
+| Normal message | Asking for help, urgent news | People who tune in later |
+| Notice board | Status, check-ins, meeting place | Alerts: it only answers when asked |
+| [Aspen Room](#aspen-room) (password `hello`) | Longer conversations people can catch up on | Urgent calls for help |
+| [Private notes](#private-notes) | Your own list, such as `!remember kit Radio, power bank, cable` | Sharing with others |
+| [Reminders](#reminders) | Small everyday things | **Safety check-ins.** They need internet and may not arrive |
+
+### Before you rely on it
+
+- **Practise on `#test` first,** with `!@a test` and `!@a board list`. Keep `#emergency` clear
+  for real situations.
+- **Aspen is one small radio.** If it loses power or you are out of its range, it won't answer.
+  Your messages can still reach other people nearby.
+- **Everyone can read it.** Don't post your full address, that your home is empty, or someone's
+  medical details.
+- **Anyone can change or delete a notice.** Check important news with a second source.
+- **Tidy up afterwards.** Delete old notices, for example `!@a board delete status`.
+- **Keep your radio and phone charged,** with a power bank in your emergency kit.
 
 ## Aspen Room
 
