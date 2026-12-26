@@ -6,6 +6,11 @@ Newest changes are listed first.
 
 ## 2026-12-26
 
+### "Not an emergency service" notice
+- Added "Not an emergency service: in an emergency, call 911." to the footer of every page
+  (`copyright:` in `mkdocs.yml`), the banner embed codes page, the Aspen Bot page (channel
+  list and `#emergency` section) and the Emergency channels on the Mesh Channels page.
+
 ### Aspen Bot: using it on #emergency
 - New section on `docs/calgary/aspen-bot.md`: asking for help, a status notice, check-ins,
   which tool to use, and what Aspen cannot do. The reminder warning now says that reminders

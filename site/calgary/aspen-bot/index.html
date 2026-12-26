@@ -898,10 +898,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#example-the-same-notice-on-every-channel" class="md-nav__link">
+  <a href="#example-the-same-notice-on-several-channels" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example: the same notice on every channel
+        Example: the same notice on several channels
       
     </span>
   </a>
@@ -913,6 +913,89 @@
     <span class="md-ellipsis">
       
         Board limits
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-aspen-on-emergency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using Aspen on #emergency
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using Aspen on #emergency">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ask-for-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ask for help
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keep-one-status-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keep one status notice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-in-as-safe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check in as safe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-notices-that-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other notices that help
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-tool-for-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which tool for what?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-rely-on-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you rely on it
       
     </span>
   </a>
@@ -3528,10 +3611,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#example-the-same-notice-on-every-channel" class="md-nav__link">
+  <a href="#example-the-same-notice-on-several-channels" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example: the same notice on every channel
+        Example: the same notice on several channels
       
     </span>
   </a>
@@ -3543,6 +3626,89 @@
     <span class="md-ellipsis">
       
         Board limits
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#using-aspen-on-emergency" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using Aspen on #emergency
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using Aspen on #emergency">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#ask-for-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ask for help
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#keep-one-status-notice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keep one status notice
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-in-as-safe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check in as safe
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#other-notices-that-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other notices that help
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#which-tool-for-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which tool for what?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#before-you-rely-on-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you rely on it
       
     </span>
   </a>
@@ -4166,8 +4332,10 @@ Notes are stored on the node, so do not save passwords or channel keys.</p>
 <p>You can have 2 reminders waiting at a time.</p>
 <div class="admonition warning">
 <p class="admonition-title">Don't rely on reminders for anything important</p>
-<p>Aspen Bot sends each reminder only once, and only if it knows a recent route to
-you. If it has not heard from you for a while, the reminder may not arrive.</p>
+<p>Aspen Bot sends each reminder only once. It arrives only if Aspen has internet, to know
+the correct time, and has heard from you by direct message in the last 10 minutes or so.
+For a longer reminder, sending Aspen Bot a <code>!ping</code> by direct message a few minutes before
+it is due improves the chances.</p>
 </div>
 <h2 id="notice-board">Notice board<a class="headerlink" href="#notice-board" title="Permanent link">&para;</a></h2>
 <p>The notice board is a place to leave short messages for everyone on a channel, such as net
@@ -4272,13 +4440,13 @@ nothing is posted on that channel yet. You cannot read the <code>#yyc</code> boa
 </li>
 </ol>
 <p>To <strong>change</strong> a notice, post it again with the same name. The new text replaces the old.</p>
-<h3 id="example-the-same-notice-on-every-channel">Example: the same notice on every channel<a class="headerlink" href="#example-the-same-notice-on-every-channel" title="Permanent link">&para;</a></h3>
+<h3 id="example-the-same-notice-on-several-channels">Example: the same notice on several channels<a class="headerlink" href="#example-the-same-notice-on-several-channels" title="Permanent link">&para;</a></h3>
 <p>There is no single command that posts to all the boards. To put up a Christmas greeting
 everywhere, send this command <strong>once on each channel</strong>:</p>
 <div class="highlight"><pre><span></span><code>!@a board put christmas Merry Christmas YYC Meshcore!
 </code></pre></div>
-<p>Send it on <code>#bot</code>, <code>#test</code>, <code>#yyc</code>, <code>#calgary</code>, <code>#chat</code>, <code>#weather</code>, <code>#news</code> and
-<code>#emergency</code>. Skip any channel where it does not belong. Wait for
+<p>Send it on <code>#bot</code>, <code>#test</code>, <code>#yyc</code>, <code>#calgary</code>, <code>#chat</code>, <code>#weather</code> and <code>#news</code>. Leave
+<code>#emergency</code> clear for <a href="#using-aspen-on-emergency">real situations</a>. Wait for
 <code>Saved board entry christmas</code> before moving on to the next one.</p>
 <p>Anyone on those channels can then read it with:</p>
 <div class="highlight"><pre><span></span><code>!@a board get christmas
@@ -4314,6 +4482,145 @@ greet everyone right away, post a normal message on the channel too.</p>
 show who posted it. Don't post anything private, and add your call sign or name if
 people need to know who it is from.</p>
 </div>
+<h2 id="using-aspen-on-emergency">Using Aspen on #emergency<a class="headerlink" href="#using-aspen-on-emergency" title="Permanent link">&para;</a></h2>
+<div class="admonition danger">
+<p class="admonition-title">In danger? Call 911 first</p>
+<p>Aspen Bot is a hobby radio tool. Nobody watches <code>#emergency</code> around the clock, and Aspen
+<strong>cannot call 911, sound an alarm or alert anyone</strong>. If you can't get through by phone, ask
+for help on the channel in plain words. Don't wait for a bot.</p>
+</div>
+<p>Aspen can help neighbours stay organized when phones or internet are down, for example in a
+long power cut. The commands in this section work over the radio, so they don't need internet.</p>
+<p>On <code>#emergency</code>, always use its name:</p>
+<table>
+<thead>
+<tr>
+<th>You want to</th>
+<th>Send this on <code>#emergency</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Check that your radio gets through</td>
+<td><code>!@a test</code></td>
+</tr>
+<tr>
+<td>See every route your message took</td>
+<td><code>!@a mt 5</code></td>
+</tr>
+<tr>
+<td>See what is posted</td>
+<td><code>!@a board list</code></td>
+</tr>
+<tr>
+<td>Read the latest situation</td>
+<td><code>!@a board get status</code></td>
+</tr>
+<tr>
+<td>Say you are safe</td>
+<td><code>!@a board put ok-ann Safe at home, 7pm</code></td>
+</tr>
+<tr>
+<td>See who is safe</td>
+<td><code>!@a board list ok</code></td>
+</tr>
+</tbody>
+</table>
+<p>These notices are there <strong>only if someone has posted them</strong>.</p>
+<h3 id="ask-for-help">Ask for help<a class="headerlink" href="#ask-for-help" title="Permanent link">&para;</a></h3>
+<p>Write a normal message, not a command. Say what is wrong, where, how many people, and what you
+need:</p>
+<div class="highlight"><pre><span></span><code>HELP: car in ditch, Hwy 22 north of Cochrane, 2 people, 1 hurt. Need 911 called. Ann
+</code></pre></div>
+<p>Someone who still has a phone can make the call for you. Wait until a person answers. A reply
+from a bot does <strong>not</strong> mean that help is coming.</p>
+<h3 id="keep-one-status-notice">Keep one status notice<a class="headerlink" href="#keep-one-status-notice" title="Permanent link">&para;</a></h3>
+<p>People who turn on their radio later have missed the earlier messages. A notice called <code>status</code>
+lets them catch up:</p>
+<div class="highlight"><pre><span></span><code>!@a board put status Power out in Beltline since 6pm. Checked 7pm. Next update 8pm. Ann
+</code></pre></div>
+<ul>
+<li>Agree on <strong>one person</strong> to update it. Posting it again replaces the old text.</li>
+<li>Always add the <strong>time and your name</strong>. The board does not show who posted, or when.</li>
+<li>Post a normal message too, because Aspen does not announce new notices.</li>
+</ul>
+<h3 id="check-in-as-safe">Check in as safe<a class="headerlink" href="#check-in-as-safe" title="Permanent link">&para;</a></h3>
+<p>Start the name with <code>ok-</code>, then add your own name:</p>
+<div class="highlight"><pre><span></span><code>!@a board put ok-ann Safe at home, 7pm
+</code></pre></div>
+<p>Anyone can then list only the check-ins:</p>
+<div class="highlight"><pre><span></span><code>!@a board list ok
+</code></pre></div>
+<p>Use one check-in for a whole household or group, because the board holds only <strong>8 notices</strong>.
+For more people, use <a href="#aspen-room">Aspen Room</a>.</p>
+<h3 id="other-notices-that-help">Other notices that help<a class="headerlink" href="#other-notices-that-help" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Notice</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Useful phone numbers</td>
+<td><code>!@a board put numbers Danger to life: 911. City: 311. Health advice: 811. Community help: 211</code></td>
+</tr>
+<tr>
+<td>A meeting place</td>
+<td><code>!@a board put meet Community hall, open until 10pm. Ann, 7pm</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="which-tool-for-what">Which tool for what?<a class="headerlink" href="#which-tool-for-what" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Good for</th>
+<th>Not for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal message</td>
+<td>Asking for help, urgent news</td>
+<td>People who tune in later</td>
+</tr>
+<tr>
+<td>Notice board</td>
+<td>Status, check-ins, meeting place</td>
+<td>Alerts: it only answers when asked</td>
+</tr>
+<tr>
+<td><a href="#aspen-room">Aspen Room</a> (password <code>hello</code>)</td>
+<td>Longer conversations people can catch up on</td>
+<td>Urgent calls for help</td>
+</tr>
+<tr>
+<td><a href="#private-notes">Private notes</a></td>
+<td>Your own list, such as <code>!remember kit Radio, power bank, cable</code></td>
+<td>Sharing with others</td>
+</tr>
+<tr>
+<td><a href="#reminders">Reminders</a></td>
+<td>Small everyday things</td>
+<td><strong>Safety check-ins.</strong> They need internet and may not arrive</td>
+</tr>
+</tbody>
+</table>
+<h3 id="before-you-rely-on-it">Before you rely on it<a class="headerlink" href="#before-you-rely-on-it" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Practise on <code>#test</code> first,</strong> with <code>!@a test</code> and <code>!@a board list</code>. Keep <code>#emergency</code> clear
+  for real situations.</li>
+<li><strong>Aspen is one small radio.</strong> If it loses power or you are out of its range, it won't answer.
+  Your messages can still reach other people nearby.</li>
+<li><strong>Everyone can read it.</strong> Don't post your full address, that your home is empty, or someone's
+  medical details.</li>
+<li><strong>Anyone can change or delete a notice.</strong> Check important news with a second source.</li>
+<li><strong>Tidy up afterwards.</strong> Delete old notices, for example <code>!@a board delete status</code>.</li>
+<li><strong>Keep your radio and phone charged,</strong> with a power bank in your emergency kit.</li>
+</ul>
 <h2 id="aspen-room">Aspen Room<a class="headerlink" href="#aspen-room" title="Permanent link">&para;</a></h2>
 <p>A room keeps its messages, so you can catch up on what you missed while your radio was
 off or out of range. Everyone is welcome: the public password is <strong><code>hello</code></strong>.</p>

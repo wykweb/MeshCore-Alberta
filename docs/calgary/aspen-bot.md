@@ -20,6 +20,8 @@ Your radio needs the [Calgary settings](configuration.md) to reach any of them.
 
     `#bot` `#test` `#yyc` `#calgary` `#chat` `#weather` `#news` `#emergency`
 
+    **Not an emergency service: in an emergency, call 911.**
+
     On `#bot` and `#test`, plain commands such as `!ping` work. On the others, use the bot's
     name: `!@a ping` or `!@aspen ping`. Notice boards always need the name. Add the channel
     to your radio first; see [Mesh Channels](mesh-channels.md).
@@ -481,6 +483,8 @@ After the holidays, send `!@a board delete christmas` on each channel.
 ## Using Aspen on #emergency
 
 !!! danger "In danger? Call 911 first"
+
+    **Not an emergency service: in an emergency, call 911.**
 
     Aspen Bot is a hobby radio tool. Nobody watches `#emergency` around the clock, and Aspen
     **cannot call 911, sound an alarm or alert anyone**. If you can't get through by phone, ask
