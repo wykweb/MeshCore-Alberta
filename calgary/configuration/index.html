@@ -677,6 +677,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#3-byte-path-hashes-alberta-standard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3-Byte Path Hashes (Alberta Standard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#region-regulatory" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3246,6 +3257,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#3-byte-path-hashes-alberta-standard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3-Byte Path Hashes (Alberta Standard)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#region-regulatory" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3404,6 +3426,10 @@
 <td><strong>4/5</strong></td>
 </tr>
 <tr>
+<td>Path Hash Size</td>
+<td><strong>3-byte</strong></td>
+</tr>
+<tr>
 <td>TX Power</td>
 <td><strong>22 dBm</strong></td>
 </tr>
@@ -3412,6 +3438,24 @@
 <blockquote>
 <p><strong>Note:</strong> These settings represent the current Calgary recommendations and may change as the Alberta MeshCore network evolves.</p>
 </blockquote>
+<h2 id="3-byte-path-hashes-alberta-standard">3-Byte Path Hashes (Alberta Standard)<a class="headerlink" href="#3-byte-path-hashes-alberta-standard" title="Permanent link">&para;</a></h2>
+<p>Alberta MeshCore uses <strong>3-byte path hashes</strong>, the same standard Edmonton has adopted. Set this on every companion and repeater.</p>
+<div class="admonition warning">
+<p class="admonition-title">Repeaters need firmware 1.14 or newer</p>
+<p>Multi-byte path hashes only pass through repeaters running MeshCore <strong>firmware 1.14 or newer</strong>. Older repeaters silently drop them, so keep repeaters up to date.</p>
+</div>
+<p><strong>Companions (MeshCore app):</strong></p>
+<ul>
+<li><strong>App 1.49 or newer:</strong> the path hash size is on the main <strong>Settings</strong> screen. Set it to <strong>3-byte</strong>.</li>
+<li><strong>App 1.41 to 1.48:</strong> it's under <strong>Settings → Experimental</strong>.</li>
+<li>Newer presets may set a default hash size, so after picking the <strong>Canada</strong> preset, confirm it reads <strong>3-byte</strong>.</li>
+</ul>
+<p><strong>Repeaters (CLI):</strong> flash Repeater firmware <strong>1.14 or newer</strong>, then run these commands in order:</p>
+<div class="highlight"><pre><span></span><code>set radio 910.525,62.5,7,5
+set path.hash.mode 2
+reboot
+</code></pre></div>
+<p><code>set path.hash.mode 2</code> makes the repeater's own adverts use 3-byte path hashes. Source: <a href="https://yegmesh.ca/meshcore-defaults/" rel="noopener" target="_blank">yegmesh.ca – MeshCore Defaults</a>.</p>
 <hr />
 <h2 id="region-regulatory">Region &amp; Regulatory<a class="headerlink" href="#region-regulatory" title="Permanent link">&para;</a></h2>
 <table>
@@ -3605,7 +3649,7 @@
       
         <script src="../../javascripts/header-home-link.js?v=2"></script>
       
-        <script src="../../javascripts/feature-buttons.js?v=33"></script>
+        <script src="../../javascripts/feature-buttons.js?v=34"></script>
       
         <script src="https://t.meshmonitoring.com/mw.js"></script>
       
