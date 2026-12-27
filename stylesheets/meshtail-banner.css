@@ -210,3 +210,55 @@
     display: none;
   }
 }
+
+/* "Fund Mesh up Alberta" card: top of every page's content, above the title.
+   Markup: overrides/main.html (block content), copy in docs/embed/index.html. */
+.fund {
+  display: flex;
+  align-items: center;
+  gap: calc(0.5 * var(--mt-rem, 1rem)) calc(0.9 * var(--mt-rem, 1rem));
+  margin: 0 0 calc(1.2 * var(--mt-rem, 1rem));
+  padding: calc(0.7 * var(--mt-rem, 1rem)) calc(0.9 * var(--mt-rem, 1rem));
+  border: 1px solid rgb(255 209 102 / 55%);
+  border-radius: calc(0.7 * var(--mt-rem, 1rem));
+  background:
+    radial-gradient(ellipse 45% 140% at 90% 50%, rgb(255 196 70 / 35%), transparent 70%),
+    linear-gradient(100deg, #7a1d12 0%, #a63c18 50%, #c2621a 100%);
+  box-shadow: 0 0 calc(0.9 * var(--mt-rem, 1rem)) rgb(214 120 40 / 35%);
+  line-height: 1.35;
+}
+.fund__icon { flex: none; display: grid; place-items: center; width: calc(2.3 * var(--mt-rem, 1rem)); height: calc(2.3 * var(--mt-rem, 1rem)); border-radius: 50%; background: rgb(255 255 255 / 15%); color: #fff3c4; }
+.fund__icon svg { width: 70%; height: 70%; overflow: visible; }
+.fund__wave { fill: none; stroke: #ffd166; stroke-width: 2; stroke-linecap: round; animation: fund-wave 1.8s ease-in-out infinite; }
+.fund__wave--2 { animation-delay: .35s; }
+@keyframes fund-wave { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+.fund a, .md-typeset .fund a { text-decoration: none; }
+.fund__text, .md-typeset .fund .fund__text { display: flex; flex: 1 1 auto; flex-direction: column; min-width: 0; color: #fff; }
+.fund__text strong { font-size: calc(0.95 * var(--mt-rem, 1rem)); color: #fff3c4; }
+.fund__text span { font-size: calc(0.72 * var(--mt-rem, 1rem)); color: #ffe7d1; }
+.fund { flex-wrap: wrap; }
+.md-typeset .fund .fund__text, .fund__text { flex: 1 1 0; }
+.fund__actions { display: flex; flex-wrap: wrap; flex-basis: 100%; align-items: center; gap: calc(0.5 * var(--mt-rem, 1rem)) calc(0.6 * var(--mt-rem, 1rem)); padding-left: calc(3.2 * var(--mt-rem, 1rem)); }
+.fund__icon { align-self: flex-start; }
+@media screen and (max-width: 47.9375em) { .fund__actions { padding-left: 0; } }
+.fund .fund__button, .md-typeset .fund .fund__button {
+  display: flex; align-items: center; min-height: calc(1.9 * var(--mt-rem, 1rem));
+  padding: 0 calc(1.1 * var(--mt-rem, 1rem)); border-radius: calc(2 * var(--mt-rem, 1rem));
+  background: #ffd166; color: #3a1405; font-size: calc(0.78 * var(--mt-rem, 1rem)); font-weight: 800;
+  white-space: nowrap; animation: fund-pulse 2.4s ease-in-out infinite;
+}
+.fund .fund__button:hover, .md-typeset .fund .fund__button:hover { background: #fff3c4; color: #3a1405; }
+@keyframes fund-pulse { 0%, 100% { box-shadow: 0 0 calc(0.3 * var(--mt-rem, 1rem)) rgb(255 209 102 / 50%); } 50% { box-shadow: 0 0 calc(0.9 * var(--mt-rem, 1rem)) rgb(255 209 102 / 90%); } }
+.fund .fund__chat, .md-typeset .fund .fund__chat {
+  display: flex; align-items: center; min-height: calc(1.9 * var(--mt-rem, 1rem));
+  padding: 0 calc(0.9 * var(--mt-rem, 1rem)); border: 1px solid #ffd166; border-radius: calc(2 * var(--mt-rem, 1rem));
+  color: #fff3c4; font-size: calc(0.74 * var(--mt-rem, 1rem)); font-weight: 700; white-space: nowrap;
+}
+.fund .fund__chat:hover, .md-typeset .fund .fund__chat:hover { background: rgb(255 209 102 / 20%); color: #fff3c4; }
+.fund .fund__link, .md-typeset .fund .fund__link { color: #fff3c4; font-size: calc(0.7 * var(--mt-rem, 1rem)); font-weight: 700; white-space: nowrap; }
+.fund .fund__link:hover { text-decoration: underline; }
+.fund a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .fund__wave, .fund .fund__button { animation: none; }
+}
+@media print { .fund { display: none; } }
