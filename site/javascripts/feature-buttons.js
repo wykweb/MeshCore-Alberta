@@ -433,7 +433,8 @@
       ["Bandwidth", "62.5 kHz"],
       ["Spreading Factor", "SF7"],
       ["Coding Rate", "4/5"],
-      ["TX Power", "22 dBm"]
+      ["TX Power", "22 dBm"],
+      ["Path Hash", "3-byte"]
     ];
     var a = document.createElement("a");
     a.className = "cv-banner cv-banner--meshcore";

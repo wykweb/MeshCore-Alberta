@@ -5,6 +5,19 @@ Newest changes are listed first.
 
 
 
+
+## 2026-12-27
+
+### "Fund Mesh up Alberta!" banner
+- New card at the top of every page's content, above the page title (not part of the header):
+  "Fund Mesh up Alberta! Help Mesh up Alberta put up repeaters so Albertans can message each
+  other with no carrier and no account. Pick an amount and see what it buys." **Donate** opens
+  https://opencollective.com/tuttle-supply and "See what it buys" opens
+  https://tuttlesupply.ca/mesh-alberta (both new tab). A **Join the chat** button opens
+  https://chat.tuttlesupply.ca/ (new tab).
+- Markup in `overrides/main.html` (`block content`) plus a copy at the top of
+  `docs/embed/index.html`; styles in `meshtail-banner.css` (`v=8`).
+
 ## 2026-12-26
 
 ### 3-byte path hash standard on every Alberta region
