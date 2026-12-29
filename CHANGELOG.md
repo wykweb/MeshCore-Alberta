@@ -19,6 +19,16 @@ Newest changes are listed first.
 - YYC Mesh Bots: new uBBS row in the MeshCore bots table and a short command section.
 - Explains that many users can use the uBBS at once: rooms for group messages, mail for
   private messages between users.
+- From the official guide (https://supplydrop.meshamerica.com/USER_GUIDE.html): credited
+  Supply Drop BBS by Mesh America with links, username rules, a warning that a one-message
+  register/login sends the password over the air (send the username alone to be prompted),
+  three-wrong-passwords and `cancel`, a note that new accounts may need approval, clearer
+  command details, `WHOAMI`/`CANCEL`, how posting and mail work (`E` text, then `.` to post or
+  `C` to discard), the 10-second duplicate rule and password recovery through the Sysop.
+- Page keeps the simple quick start (Getting started, Commands, Tips) at the top, followed by a
+  **Full guide** section that follows the official guide's table of contents (What is it,
+  Connecting, Creating an account, … Quick reference), each part linking to the matching part
+  of the official guide.
 
 ## 2026-12-28
 
