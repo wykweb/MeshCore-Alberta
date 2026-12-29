@@ -626,7 +626,7 @@ didn't make it.
 - **Direct messages, room messages, logins and telemetry** to or from Aspen's and RMC's own nodes.
   You can message RMC Bot or log in to RMC Room from the Aspen Woods side, and the other way round.
 
-**What it doesn't carry:** other people's direct messages, logins and adverts. Private traffic
+**What it doesn't carry:** other people's direct messages and logins. Private traffic
 between two other users never crosses the bridge.
 
 **Built to be a good neighbour:**
