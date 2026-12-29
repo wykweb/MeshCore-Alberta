@@ -600,6 +600,11 @@ private `TUSW` and `INFO` channels and by direct message. See
 about 15 km apart. They hear each other over the air when the radio path allows, and they're
 also linked by a private, encrypted internet connection that acts as a backup path.
 
+!!! info "A custom add-on, still experimental"
+    The bridge is not part of MeshCore or the Aspen firmware. It's a separate add-on we wrote
+    ourselves after the nodes were set up, and it's still an experiment: expect changes, and
+    the odd hiccup.
+
 **Radio first, internet only for what's missed.** When one node hears a channel message, the
 bridge waits a few seconds. If the other node has already heard that message over the air,
 nothing more happens. Only a message the other side missed is passed over the internet and
