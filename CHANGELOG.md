@@ -9,6 +9,14 @@ Newest changes are listed first.
 
 ## 2026-12-28
 
+### Aspen ↔ RMC Bridge (experimental)
+- New section on **YYC Mesh Bots** (after RMC Bot) and on **Aspen Bot & Room** explaining the
+  bridge between Aspen (Aspen Woods) and RMC (Bearspaw): radio first, the internet link only
+  passes channel messages the other side missed, so nothing is sent twice; direct messages,
+  room messages, logins and telemetry cross only for Aspen's and RMC's own nodes; capped,
+  encrypted, best-effort, not for emergencies. No technical details (network, addresses) published.
+- Aspen Bot's location in the bots table is now "Aspen Woods, Calgary SW".
+
 ### YYC Mesh Bots: RMC Bot
 - Added **RMC Bot** (Bearspaw) to the MeshCore bots list: a private bot on the private `TUSW`
   and `INFO` channels, and on demand by direct message. Same commands as Aspen Bot (starting

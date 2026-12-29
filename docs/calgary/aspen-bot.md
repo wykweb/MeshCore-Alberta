@@ -590,6 +590,53 @@ off or out of range. Everyone is welcome: the public password is **`hello`**.
 
 Aspen Room is for messages between people. Send commands to **Aspen Bot** instead.
 
+## Aspen ↔ RMC Bridge (experimental)
+
+Aspen has a sister node, **RMC Bot** in Bearspaw: a private bot with the same commands, on the
+private `TUSW` and `INFO` channels and by direct message. See
+[YYC Mesh Bots](yyc-mesh-bots.md#rmc-bot).
+
+**Aspen** (Aspen Woods, SW Calgary) and **RMC** (Bearspaw, NW Calgary) are two MeshCore nodes
+about 15 km apart. They hear each other over the air when the radio path allows, and they're
+also linked by a private, encrypted internet connection that acts as a backup path.
+
+**Radio first, internet only for what's missed.** When one node hears a channel message, the
+bridge waits a few seconds. If the other node has already heard that message over the air,
+nothing more happens. Only a message the other side missed is passed over the internet and
+sent out there. Messages aren't doubled, and the bridge only adds airtime where the radio path
+didn't make it.
+
+**What it carries:**
+
+- **Channel messages**, but only the ones the other side missed over the air.
+- **Adverts** from Aspen's and RMC's own nodes (bot, room, repeater and companion), on the same rule.
+- **Direct messages, room messages, logins and telemetry** to or from Aspen's and RMC's own nodes.
+  You can message RMC Bot or log in to RMC Room from the Aspen Woods side, and the other way round.
+
+**What it doesn't carry:** other people's direct messages, logins and adverts. Private traffic
+between two other users never crosses the bridge.
+
+**Built to be a good neighbour:**
+
+- Messages stay encrypted end to end; the bridge never holds anyone's private keys.
+- Traffic over it is capped each way, so it can't flood the mesh.
+- To the mesh, the bridge works like one more hop, so replies find their way back.
+
+**What you might notice:**
+
+- A message from the other area may show a longer path, or arrive a few seconds later than usual.
+- When you send a direct message to a bot through the bridge, your app may show "not delivered"
+  even though the bot answers.
+
+!!! warning "Best-effort only"
+    The bridge depends on internet at both sites and can go down at any time. Never count on it
+    for an emergency. In an emergency, call 911.
+
+**It's an experiment.** We want it to help the mesh, not crowd it. If you notice duplicates,
+extra traffic or anything odd, tell us in the
+[Mesh Calgary Telegram](https://t.me/meshtcalgary){ target="_blank" rel="noopener" } or the
+[Calgary MeshCore Discord](https://discord.com/invite/CznDhsRWnJ){ target="_blank" rel="noopener" }.
+
 ## Weather and more
 
 Aspen Bot does not do weather, sports or jokes. The other

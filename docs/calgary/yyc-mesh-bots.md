@@ -90,7 +90,7 @@ example `@BearClaw how busy is the mesh today?`
 | **MeshcoreAlberta.ca** | Calgary NW | Active on some channels only | `#bot`, `#test`, `#testing` and more |
 | **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
-| 🍃 **[Aspen Bot](aspen-bot.md)** | Calgary | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
+| 🍃 **[Aspen Bot](aspen-bot.md)** | Aspen Woods, Calgary SW | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
 | 🔒 **RMC Bot** | Bearspaw | Private bot: on the private `TUSW` and `INFO` channels, and on demand by direct message; commands start with `!` | `TUSW`, `INFO` (private). Anyone else: direct message only |
 
 ## MeshCore Bot Commands
@@ -157,9 +157,53 @@ It has the same commands as [Aspen Bot](aspen-bot.md#commands), and every comman
 for example `!ping`, `!help`, `!test`, `!signal` or `!path`.
 
 To call RMC Bot by name on its channels, use its short name `!@r` (or `!@rmc`), for example
-`!@r ping` or `!@r board list`. That way only RMC Bot answers.
+`!@r ping` or `!@r board list`. That way only RMC Bot answers. RMC Bot and Aspen Bot are linked by the [Aspen ↔ RMC Bridge](#aspen-rmc-bridge-experimental).
+
 ### Tips
 
 - `test` and `ping` trigger every bot that hears the command, so they are a quick
   way to check which bots are in range. Aspen Bot needs `!test` or `!ping`.
 - `path` shows the route your message took through the MeshCore repeaters.
+
+## Aspen ↔ RMC Bridge (experimental)
+
+**Aspen** (Aspen Woods, SW Calgary) and **RMC** (Bearspaw, NW Calgary) are two MeshCore nodes
+about 15 km apart. They hear each other over the air when the radio path allows, and they're
+also linked by a private, encrypted internet connection that acts as a backup path.
+
+**Radio first, internet only for what's missed.** When one node hears a channel message, the
+bridge waits a few seconds. If the other node has already heard that message over the air,
+nothing more happens. Only a message the other side missed is passed over the internet and
+sent out there. Messages aren't doubled, and the bridge only adds airtime where the radio path
+didn't make it.
+
+**What it carries:**
+
+- **Channel messages**, but only the ones the other side missed over the air.
+- **Adverts** from Aspen's and RMC's own nodes (bot, room, repeater and companion), on the same rule.
+- **Direct messages, room messages, logins and telemetry** to or from Aspen's and RMC's own nodes.
+  You can message RMC Bot or log in to RMC Room from the Aspen Woods side, and the other way round.
+
+**What it doesn't carry:** other people's direct messages, logins and adverts. Private traffic
+between two other users never crosses the bridge.
+
+**Built to be a good neighbour:**
+
+- Messages stay encrypted end to end; the bridge never holds anyone's private keys.
+- Traffic over it is capped each way, so it can't flood the mesh.
+- To the mesh, the bridge works like one more hop, so replies find their way back.
+
+**What you might notice:**
+
+- A message from the other area may show a longer path, or arrive a few seconds later than usual.
+- When you send a direct message to a bot through the bridge, your app may show "not delivered"
+  even though the bot answers.
+
+!!! warning "Best-effort only"
+    The bridge depends on internet at both sites and can go down at any time. Never count on it
+    for an emergency. In an emergency, call 911.
+
+**It's an experiment.** We want it to help the mesh, not crowd it. If you notice duplicates,
+extra traffic or anything odd, tell us in the
+[Mesh Calgary Telegram](https://t.me/meshtcalgary){ target="_blank" rel="noopener" } or the
+[Calgary MeshCore Discord](https://discord.com/invite/CznDhsRWnJ){ target="_blank" rel="noopener" }.
