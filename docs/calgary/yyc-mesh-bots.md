@@ -91,6 +91,7 @@ example `@BearClaw how busy is the mesh today?`
 | **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
 | 🍃 **[Aspen Bot](aspen-bot.md)** | Calgary | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
+| 🔒 **RMC Bot** | Bearspaw | Private bot: on the private `TUSW` and `INFO` channels, and on demand by direct message; commands start with `!` | `TUSW`, `INFO` (private). Anyone else: direct message only |
 
 ## MeshCore Bot Commands
 
@@ -145,6 +146,18 @@ avoid setting off other bots, use the name with any command, for example `!@a pi
 See **[Aspen Bot & Room](aspen-bot.md)** for every command with examples, and how to join
 **Aspen Room** (public password `hello`).
 
+
+### RMC Bot
+
+RMC Bot is a **private bot**. It answers only on the private `TUSW` and `INFO` channels, and on
+demand by **direct message** (DM). If you're not on those channels, open RMC Bot in your contacts
+and send it a direct message.
+
+It has the same commands as [Aspen Bot](aspen-bot.md#commands), and every command starts with `!`,
+for example `!ping`, `!help`, `!test`, `!signal` or `!path`.
+
+To call RMC Bot by name on its channels, use its short name `!@r` (or `!@rmc`), for example
+`!@r ping` or `!@r board list`. That way only RMC Bot answers.
 ### Tips
 
 - `test` and `ping` trigger every bot that hears the command, so they are a quick

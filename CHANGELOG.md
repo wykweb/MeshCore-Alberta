@@ -6,6 +6,14 @@ Newest changes are listed first.
 
 
 
+
+## 2026-12-28
+
+### YYC Mesh Bots: RMC Bot
+- Added **RMC Bot** (Bearspaw) to the MeshCore bots list: a private bot on the private `TUSW`
+  and `INFO` channels, and on demand by direct message. Same commands as Aspen Bot (starting
+  with `!`); short names `!@r` and `!@rmc`.
+
 ## 2026-12-27
 
 ### "Fund Mesh up Alberta!" banner
