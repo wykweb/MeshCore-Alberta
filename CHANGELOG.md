@@ -7,6 +7,17 @@ Newest changes are listed first.
 
 
 
+
+## 2026-12-29
+
+### New page: YYC Mesh uBBS
+- New page `docs/calgary/yyc-mesh-ubbs.md` (menu: Calgary → YYC Mesh uBBS): what the BBS is,
+  `help`, registering (password at least 8 characters, the two error messages), logging in
+  (password can be left out to be prompted), the welcome message, the command list (H, K, C, N,
+  E, G, M, W, Q) and tips. Notes that the same account works on the sister board
+  YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh.
+- YYC Mesh Bots: new uBBS row in the MeshCore bots table and a short command section.
+
 ## 2026-12-28
 
 ### Aspen ↔ RMC Bridge (experimental)

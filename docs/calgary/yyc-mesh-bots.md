@@ -92,6 +92,7 @@ example `@BearClaw how busy is the mesh today?`
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
 | 🍃 **[Aspen Bot](aspen-bot.md)** | Aspen Woods, Calgary SW | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
 | 🔒 **RMC Bot** | Bearspaw | Private bot: on the private `TUSW` and `INFO` channels, and on demand by direct message; commands start with `!` | `TUSW`, `INFO` (private). Anyone else: direct message only |
+| 📟 **[YYC Mesh uBBS](yyc-mesh-ubbs.md)** | Calgary | Bulletin board system: rooms, mail and who's online. Send `help` by direct message, then register or log in | Direct message only. Same account works on YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh |
 
 ## MeshCore Bot Commands
 
@@ -158,6 +159,19 @@ for example `!ping`, `!help`, `!test`, `!signal` or `!path`.
 
 To call RMC Bot by name on its channels, use its short name `!@r` (or `!@rmc`), for example
 `!@r ping` or `!@r board list`. That way only RMC Bot answers. RMC Bot and Aspen Bot are linked by the [Aspen ↔ RMC Bridge](#aspen-rmc-bridge-experimental).
+
+
+### YYC Mesh uBBS
+
+A bulletin board system you use by **direct message**. Send `help`, then
+`register yourusername yourpassword` (password at least 8 characters) the first time, or
+`login yourusername yourpassword` after that. Once you're in, send `h` for the commands:
+
+`K` list rooms · `C` change room · `N` new messages · `E` enter message · `G` next unread ·
+`M` mail · `W` who's online · `Q` log out
+
+The same account works on its sister board, YYC Mesh Universal BBS (uBBS), on the YYC Custom
+Mesh. Full guide: **[YYC Mesh uBBS](yyc-mesh-ubbs.md)**.
 
 ### Tips
 
