@@ -1,8 +1,12 @@
 # YYC Mesh uBBS
 
 **YYC Mesh uBBS** is a bulletin board system (BBS) on the Calgary MeshCore network. Like an
-old-school dial-up BBS, it has message rooms, private mail and a list of who's online, all
-reached by sending short text commands from your MeshCore app.
+old-school dial-up BBS, many users can use it at the same time, all by sending short text
+commands from your MeshCore app:
+
+- **Rooms** are for group messages: everyone in a room can read and post.
+- **Mail** is for private messages from one user to another.
+- **Who's online** shows who else is logged in right now.
 
 It has a sister board on the YYC Custom Mesh network called **YYC Mesh Universal BBS (uBBS)**.
 **The same username and password work on both.**
@@ -69,12 +73,12 @@ Once you're logged in, send `h` (or `H`) at any time to see the list of commands
 | Command | What it does |
 |---|---|
 | `H` | Show the list of commands |
-| `K` | List the rooms |
-| `C` | Change room |
-| `N` | Show new messages |
-| `E` | Enter (write) a message |
+| `K` | List the rooms (group conversations) |
+| `C` | Change to another room |
+| `N` | Show new messages in the room |
+| `E` | Enter (write) a message to the room, for everyone in it |
 | `G` | Go to the next unread message |
-| `M` | Go to your mail |
+| `M` | Go to your mail: private messages between you and another user |
 | `W` | Who's online |
 | `Q` | Log out |
 

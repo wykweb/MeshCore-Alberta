@@ -92,7 +92,7 @@ example `@BearClaw how busy is the mesh today?`
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
 | 🍃 **[Aspen Bot](aspen-bot.md)** | Aspen Woods, Calgary SW | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
 | 🔒 **RMC Bot** | Bearspaw | Private bot: on the private `TUSW` and `INFO` channels, and on demand by direct message; commands start with `!` | `TUSW`, `INFO` (private). Anyone else: direct message only |
-| 📟 **[YYC Mesh uBBS](yyc-mesh-ubbs.md)** | Calgary | Bulletin board system: rooms, mail and who's online. Send `help` by direct message, then register or log in | Direct message only. Same account works on YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh |
+| 📟 **[YYC Mesh uBBS](yyc-mesh-ubbs.md)** | Calgary | Bulletin board system for many users: rooms for group messages, mail for private messages, and who's online. Send `help` by direct message, then register or log in | Direct message only. Same account works on YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh |
 
 ## MeshCore Bot Commands
 
@@ -163,7 +163,7 @@ To call RMC Bot by name on its channels, use its short name `!@r` (or `!@rmc`), 
 
 ### YYC Mesh uBBS
 
-A bulletin board system you use by **direct message**. Send `help`, then
+A bulletin board system many people can use at once, by **direct message**: **rooms** for group messages and **mail** for private messages between users. Send `help`, then
 `register yourusername yourpassword` (password at least 8 characters) the first time, or
 `login yourusername yourpassword` after that. Once you're in, send `h` for the commands:
 

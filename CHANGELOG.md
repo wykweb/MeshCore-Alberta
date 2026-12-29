@@ -17,6 +17,8 @@ Newest changes are listed first.
   E, G, M, W, Q) and tips. Notes that the same account works on the sister board
   YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh.
 - YYC Mesh Bots: new uBBS row in the MeshCore bots table and a short command section.
+- Explains that many users can use the uBBS at once: rooms for group messages, mail for
+  private messages between users.
 
 ## 2026-12-28
 
