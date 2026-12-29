@@ -176,6 +176,14 @@ also linked by a private, encrypted internet connection that acts as a backup pa
     ourselves after the nodes were set up, and it's still an experiment: expect changes, and
     the odd hiccup.
 
+**Why try this?** Alberta is big, and many places are too far from Calgary for any chain of
+repeaters to reach yet: remote areas like Waterton Lakes National Park, mountain and foothills
+towns, ranches and rural communities. If a bridge like this works well, one node with an internet
+connection (even satellite internet) could join a remote local mesh to the Calgary mesh. People
+there could reach Calgary, and Calgary could reach them, while their local chat still travels by
+radio. It could also link mesh "islands" until enough repeaters are built to join them over the
+air. Aspen ↔ RMC is the first small test of that idea.
+
 **Radio first, internet only for what's missed.** When one node hears a channel message, the
 bridge waits a few seconds. If the other node has already heard that message over the air,
 nothing more happens. Only a message the other side missed is passed over the internet and
