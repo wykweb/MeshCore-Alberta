@@ -197,8 +197,9 @@ didn't make it.
 - **Direct messages, room messages, logins and telemetry** to or from Aspen's and RMC's own nodes.
   You can message RMC Bot or log in to RMC Room from the Aspen Woods side, and the other way round.
 
-**What it doesn't carry:** other people's direct messages and logins. Private traffic
-between two other users never crosses the bridge.
+**What it isn't for:** direct messages and logins between other people. Those travel the usual
+way, over the air from repeater to repeater, and arrive if there are enough repeaters in
+between. Sending them over the internet isn't the bridge's job.
 
 **Built to be a good neighbour:**
 
