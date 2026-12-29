@@ -1033,6 +1033,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#aspen-rmc-bridge-experimental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aspen ↔ RMC Bridge (experimental)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#weather-and-more" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3746,6 +3757,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#aspen-rmc-bridge-experimental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aspen ↔ RMC Bridge (experimental)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#weather-and-more" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4663,6 +4685,48 @@ off or out of range. Everyone is welcome: the public password is <strong><code>h
 <li>Once you are in, read the recent messages and post your own.</li>
 </ol>
 <p>Aspen Room is for messages between people. Send commands to <strong>Aspen Bot</strong> instead.</p>
+<h2 id="aspen-rmc-bridge-experimental">Aspen ↔ RMC Bridge (experimental)<a class="headerlink" href="#aspen-rmc-bridge-experimental" title="Permanent link">&para;</a></h2>
+<p>Aspen has a sister node, <strong>RMC Bot</strong> in Bearspaw: a private bot with the same commands, on the
+private <code>TUSW</code> and <code>INFO</code> channels and by direct message. See
+<a href="../yyc-mesh-bots/#rmc-bot">YYC Mesh Bots</a>.</p>
+<p><strong>Aspen</strong> (Aspen Woods, SW Calgary) and <strong>RMC</strong> (Bearspaw, NW Calgary) are two MeshCore nodes
+about 15 km apart. They hear each other over the air when the radio path allows, and they're
+also linked by a private, encrypted internet connection that acts as a backup path.</p>
+<p><strong>Radio first, internet only for what's missed.</strong> When one node hears a channel message, the
+bridge waits a few seconds. If the other node has already heard that message over the air,
+nothing more happens. Only a message the other side missed is passed over the internet and
+sent out there. Messages aren't doubled, and the bridge only adds airtime where the radio path
+didn't make it.</p>
+<p><strong>What it carries:</strong></p>
+<ul>
+<li><strong>Channel messages</strong>, but only the ones the other side missed over the air.</li>
+<li><strong>Adverts</strong> from Aspen's and RMC's own nodes (bot, room, repeater and companion), on the same rule.</li>
+<li><strong>Direct messages, room messages, logins and telemetry</strong> to or from Aspen's and RMC's own nodes.
+  You can message RMC Bot or log in to RMC Room from the Aspen Woods side, and the other way round.</li>
+</ul>
+<p><strong>What it doesn't carry:</strong> other people's direct messages, logins and adverts. Private traffic
+between two other users never crosses the bridge.</p>
+<p><strong>Built to be a good neighbour:</strong></p>
+<ul>
+<li>Messages stay encrypted end to end; the bridge never holds anyone's private keys.</li>
+<li>Traffic over it is capped each way, so it can't flood the mesh.</li>
+<li>To the mesh, the bridge works like one more hop, so replies find their way back.</li>
+</ul>
+<p><strong>What you might notice:</strong></p>
+<ul>
+<li>A message from the other area may show a longer path, or arrive a few seconds later than usual.</li>
+<li>When you send a direct message to a bot through the bridge, your app may show "not delivered"
+  even though the bot answers.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Best-effort only</p>
+<p>The bridge depends on internet at both sites and can go down at any time. Never count on it
+for an emergency. In an emergency, call 911.</p>
+</div>
+<p><strong>It's an experiment.</strong> We want it to help the mesh, not crowd it. If you notice duplicates,
+extra traffic or anything odd, tell us in the
+<a href="https://t.me/meshtcalgary" rel="noopener" target="_blank">Mesh Calgary Telegram</a> or the
+<a href="https://discord.com/invite/CznDhsRWnJ" rel="noopener" target="_blank">Calgary MeshCore Discord</a>.</p>
 <h2 id="weather-and-more">Weather and more<a class="headerlink" href="#weather-and-more" title="Permanent link">&para;</a></h2>
 <p>Aspen Bot does not do weather, sports or jokes. The other
 <a href="../yyc-mesh-bots/#meshcore-bot-commands">YYC Mesh Bots</a> do: for example, send
