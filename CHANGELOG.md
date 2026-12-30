@@ -11,6 +11,10 @@ Newest changes are listed first.
 
 ## 2026-12-30
 
+### Calgary MeshCore channels
+- New "Calgary Quadrants & Neighbourhoods" group in the Calgary MeshCore channel lists (Mesh
+  Channels page and Calgary overview): `#nw`, `#ne`, `#sw`, `#se`, `#downtown`, `#tuscany`.
+
 ### YYC Mesh uBBS: corrections from the board's operator
 - It's one board reachable from MeshCore and the YYC Custom Mesh (same accounts, same content),
   not a separate sister board. Its MeshCore contact name is **YYC Mesh Universal BBS**.

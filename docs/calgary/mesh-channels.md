@@ -127,6 +127,15 @@ on your interests.
 - `#albertamesh`
 - `#meshcorealberta`
 
+#### Calgary Quadrants & Neighbourhoods
+
+- `#nw`
+- `#ne`
+- `#sw`
+- `#se`
+- `#downtown`
+- `#tuscany`
+
 #### Mesh Networks
 
 - `#meshcore`

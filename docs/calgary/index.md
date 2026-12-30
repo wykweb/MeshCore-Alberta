@@ -74,6 +74,15 @@ These are the recommended public receive (RX) channels commonly used throughout 
 - `#albertamesh`
 - `#meshcorealberta`
 
+### Calgary Quadrants & Neighbourhoods
+
+- `#nw`
+- `#ne`
+- `#sw`
+- `#se`
+- `#downtown`
+- `#tuscany`
+
 ### Mesh Networks
 
 - `#meshcore`
