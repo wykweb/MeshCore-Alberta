@@ -3605,8 +3605,11 @@ commands from your MeshCore app:</p>
 <li><strong>Mail</strong> is for private messages from one user to another.</li>
 <li><strong>Who's online</strong> shows who else is logged in right now.</li>
 </ul>
-<p>It has a sister board on the YYC Custom Mesh network called <strong>YYC Mesh Universal BBS (uBBS)</strong>.
-<strong>The same username and password work on both.</strong></p>
+<p>The board is also reachable from the YYC Custom Mesh network, where its name is
+<strong>YYC Mesh Universal BBS (uBBS)</strong>. <strong>The same username and password work on both networks, and
+the same content is visible from both.</strong></p>
+<p>In MeshCore, the board's contact name is <strong>YYC Mesh Universal BBS</strong> (the same as its long name on
+the YYC Custom Mesh).</p>
 <div class="admonition note">
 <p class="admonition-title">Commands are not case-sensitive</p>
 <p><code>H</code> and <code>h</code> do the same thing, and so do <code>REGISTER</code> and <code>register</code>.</p>
@@ -3615,7 +3618,8 @@ commands from your MeshCore app:</p>
 <hr />
 <h2 id="getting-started">Getting started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h2>
 <h3 id="1-say-hello">1. Say hello<a class="headerlink" href="#1-say-hello" title="Permanent link">&para;</a></h3>
-<p>Find <strong>YYC Mesh uBBS</strong> in your MeshCore contacts and send it a direct message:</p>
+<p>Find <strong>YYC Mesh Universal BBS</strong> in your MeshCore contacts, send a <strong>flood advert</strong> (only needed
+once, before your first successful connection) and send it a direct message:</p>
 <div class="highlight"><pre><span></span><code>help
 </code></pre></div>
 <p>It replies with how to get in:</p>
@@ -3656,6 +3660,11 @@ commands from your MeshCore app:</p>
 <p>When it works, you'll see:</p>
 <div class="highlight"><pre><span></span><code>Welcome, yourusername. Type &#39;H&#39; for commands.
 </code></pre></div>
+<div class="admonition tip">
+<p class="admonition-title">If it stops answering</p>
+<p>If your session goes unresponsive, send <code>cancel</code>, wait a few moments and try again.
+If the trouble continues, send <code>Q</code> to log out, wait a few moments and log back in.</p>
+</div>
 <hr />
 <h2 id="commands">Commands<a class="headerlink" href="#commands" title="Permanent link">&para;</a></h2>
 <p>Once you're logged in, send <code>h</code> (or <code>H</code>) at any time to see the list of commands.</p>
@@ -3714,9 +3723,11 @@ commands from your MeshCore app:</p>
   stays between you and the board.</li>
 <li><strong>Choose a password you don't use anywhere else.</strong> Mesh messages travel through other
   people's repeaters, so treat the BBS password as low-security.</li>
-<li><strong>Same account on both networks.</strong> Your YYC Mesh uBBS username and password also work on
-  YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh. See <a href="../mesh-channels/">Mesh Channels</a>
-  for that network's settings.</li>
+<li><strong>Same account on both networks.</strong> Your username and password work on MeshCore and on the
+  YYC Custom Mesh, and you see the same rooms and mail from both. See
+  <a href="../mesh-channels/">Mesh Channels</a> for the YYC Custom Mesh settings.</li>
+<li><strong>If it stops answering,</strong> send <code>cancel</code>, wait a few moments and try again. If that doesn't
+  help, send <code>Q</code> to log out, wait, and log back in.</li>
 <li><strong>Log out with <code>Q</code></strong> when you're done.</li>
 </ul>
 <p>See the other <a href="../yyc-mesh-bots/">YYC Mesh Bots</a> for weather, signal tests and more.</p>
@@ -3731,14 +3742,16 @@ an open-source text BBS from Mesh America built for LoRa mesh radio. See the top
 what it does: rooms for group messages, mail for private messages, and who's online.</p>
 <p><em>More in the official guide: <a href="https://supplydrop.meshamerica.com/USER_GUIDE.html#1-what-is-supply-drop-bbs" rel="noopener" target="_blank">1. What is Supply Drop BBS?</a></em></p>
 <h3 id="2-connecting">2. Connecting<a class="headerlink" href="#2-connecting" title="Permanent link">&para;</a></h3>
-<p>Find <strong>YYC Mesh uBBS</strong> in your MeshCore contacts and send it a <strong>direct message</strong> (not a channel
-message):</p>
+<p>Find <strong>YYC Mesh Universal BBS</strong> in your MeshCore contacts. Before your first successful
+connection, send a <strong>flood advert</strong> once so the board can find its way back to you. Then send it a
+<strong>direct message</strong> (not a channel message):</p>
 <div class="highlight"><pre><span></span><code>help
 </code></pre></div>
 <p>It replies with how to get in:</p>
 <div class="highlight"><pre><span></span><code>REGISTER user password or LOGIN user password (omit password to be prompted)
 </code></pre></div>
-<p>On the YYC Custom Mesh, send the same direct message to <strong>YYC Mesh Universal BBS (uBBS)</strong>.</p>
+<p>On the YYC Custom Mesh, send the same direct message to <strong>YYC Mesh Universal BBS (uBBS)</strong>. It's
+the same board, with the same accounts and content.</p>
 <p><em>More in the official guide: <a href="https://supplydrop.meshamerica.com/USER_GUIDE.html#2-connecting" rel="noopener" target="_blank">2. Connecting</a></em></p>
 <h3 id="3-creating-an-account">3. Creating an account<a class="headerlink" href="#3-creating-an-account" title="Permanent link">&para;</a></h3>
 <p>Choose a username (3 to 32 letters, numbers, <code>-</code> or <code>_</code>) and a password of <strong>at least
@@ -3786,6 +3799,8 @@ then asks for your password and asks you to confirm it.</p>
 <li>Three wrong passwords cancel the login. Send <code>login</code> again to retry.</li>
 <li><code>cancel</code> stops a register or login part-way.</li>
 <li>Send <code>Q</code> to <strong>log out</strong> when you're done.</li>
+<li>If your session goes unresponsive, send <code>cancel</code>, wait a few moments and try again. If the
+  trouble continues, send <code>Q</code> to log out, wait a few moments and log back in.</li>
 </ul>
 <p><em>More in the official guide: <a href="https://supplydrop.meshamerica.com/USER_GUIDE.html#4-logging-in-and-out" rel="noopener" target="_blank">4. Logging in and out</a></em></p>
 <h3 id="5-your-account-status">5. Your account status<a class="headerlink" href="#5-your-account-status" title="Permanent link">&para;</a></h3>
