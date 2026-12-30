@@ -129,8 +129,8 @@ on your interests.
 - [`#yyc`](https://discord.com/channels/1489486614882418809/1489487119620771890){ target="_blank" rel="noopener" } 💬
 - [`#calgary`](https://discord.com/channels/1489486614882418809/1489487217129820221){ target="_blank" rel="noopener" } 💬
 - [`#airdrie`](https://discord.com/channels/1489486614882418809/1489487267230777394){ target="_blank" rel="noopener" } 💬
-- `#albertamesh`
-- `#meshcorealberta`
+- [`#albertamesh`](https://discord.com/channels/1489486614882418809/1559347246741590066){ target="_blank" rel="noopener" } 💬
+- [`#meshcorealberta`](https://discord.com/channels/1489486614882418809/1559347358159081502){ target="_blank" rel="noopener" } 💬
 
 #### Calgary Quadrants & Neighbourhoods
 
@@ -139,7 +139,7 @@ on your interests.
 - `#sw`
 - `#se`
 - `#downtown`
-- `#tuscany`
+- [`#tuscany`](https://discord.com/channels/1489486614882418809/1587682892732039410){ target="_blank" rel="noopener" } 💬
 
 #### Surrounding Communities
 
@@ -191,51 +191,51 @@ Diamond Valley in 2023; all three channel names are listed.)
 
 #### Mesh Networks
 
-- `#meshcore`
-- `#meshmonitoring`
-- `#monitoring`
-- `#mesh`
-- `#meshtastic`
-- `#corecomms`
+- [`#meshcore`](https://discord.com/channels/1489486614882418809/1559347458960658473){ target="_blank" rel="noopener" } 💬
+- [`#meshmonitoring`](https://discord.com/channels/1489486614882418809/1559347525117542410){ target="_blank" rel="noopener" } 💬
+- [`#monitoring`](https://discord.com/channels/1489486614882418809/1559347597200723988){ target="_blank" rel="noopener" } 💬
+- [`#mesh`](https://discord.com/channels/1489486614882418809/1559347664573829230){ target="_blank" rel="noopener" } 💬
+- [`#meshtastic`](https://discord.com/channels/1489486614882418809/1559347732584603658){ target="_blank" rel="noopener" } 💬
+- [`#corecomms`](https://discord.com/channels/1489486614882418809/1559347805267435592){ target="_blank" rel="noopener" } 💬
 
 #### Weather
 
-- `#weather`
-- `#yyc-weather`
-- `#wx`
+- [`#weather`](https://discord.com/channels/1489486614882418809/1489804143240413234){ target="_blank" rel="noopener" } 💬
+- [`#yyc-weather`](https://discord.com/channels/1489486614882418809/1559347972297457735){ target="_blank" rel="noopener" } 💬
+- [`#wx`](https://discord.com/channels/1489486614882418809/1559348001699270657){ target="_blank" rel="noopener" } 💬
 
 #### Emergency
 
-- `#emergency`
-- `#sos`
+- [`#emergency`](https://discord.com/channels/1489486614882418809/1489488195971453039){ target="_blank" rel="noopener" } 💬
+- [`#sos`](https://discord.com/channels/1489486614882418809/1559348207987728415){ target="_blank" rel="noopener" } 💬
 
 **Not an emergency service: in an emergency, call 911.** See
 [Using Aspen on #emergency](aspen-bot.md#using-aspen-on-emergency).
 
 #### Radio
 
-- `#hamradio`
+- [`#hamradio`](https://discord.com/channels/1489486614882418809/1489488234303062066){ target="_blank" rel="noopener" } 💬
 
 #### Information
 
-- `#news`
+- [`#news`](https://discord.com/channels/1489486614882418809/1489488666161053696){ target="_blank" rel="noopener" } 💬
 - `#sport`
-- `#sports`
-- `#joke`
-- `#jokes`
-- `#flames`
+- [`#sports`](https://discord.com/channels/1489486614882418809/1489488646657540116){ target="_blank" rel="noopener" } 💬
+- [`#joke`](https://discord.com/channels/1489486614882418809/1559348364552839178){ target="_blank" rel="noopener" } 💬
+- [`#jokes`](https://discord.com/channels/1489486614882418809/1489488622523646002){ target="_blank" rel="noopener" } 💬
+- [`#flames`](https://discord.com/channels/1489486614882418809/1583004339071352914){ target="_blank" rel="noopener" } 💬
 
 #### Development & Testing
 
 - [`#chat`](https://discord.com/channels/1489486614882418809/1489487460147925083){ target="_blank" rel="noopener" } 💬
 - [`#bot`](https://discord.com/channels/1489486614882418809/1489487311967223808){ target="_blank" rel="noopener" } 💬
-- `#wardriving`
-- `#test`
-- `#testing`
+- [`#wardriving`](https://discord.com/channels/1489486614882418809/1489819074828701746){ target="_blank" rel="noopener" } 💬
+- [`#test`](https://discord.com/channels/1489486614882418809/1489488122856341504){ target="_blank" rel="noopener" } 💬
+- [`#testing`](https://discord.com/channels/1489486614882418809/1489488150391820408){ target="_blank" rel="noopener" } 💬
 
 #### Private Encrypted
 
 These channels are private and encrypted. Their keys are not shared publicly.
 
-- `TUSW` (Private Encrypted)
-- `INFO` (Private Encrypted)
+- [`TUSW`](https://discord.com/channels/1489486614882418809/1559349153845346414){ target="_blank" rel="noopener" } 💬 (Private Encrypted)
+- [`INFO`](https://discord.com/channels/1489486614882418809/1583003095229792266){ target="_blank" rel="noopener" } 💬 (Private Encrypted)
