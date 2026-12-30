@@ -136,6 +136,15 @@ on your interests.
 - `#downtown`
 - `#tuscany`
 
+#### Surrounding Communities
+
+- `#cochrane`
+- `#okotoks`
+- `#strathmore`
+- `#chestermere`
+- `#canmore`
+- `#banff`
+
 #### Mesh Networks
 
 - `#meshcore`

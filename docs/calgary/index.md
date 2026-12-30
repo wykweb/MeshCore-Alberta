@@ -83,6 +83,15 @@ These are the recommended public receive (RX) channels commonly used throughout 
 - `#downtown`
 - `#tuscany`
 
+### Surrounding Communities
+
+- `#cochrane`
+- `#okotoks`
+- `#strathmore`
+- `#chestermere`
+- `#canmore`
+- `#banff`
+
 ### Mesh Networks
 
 - `#meshcore`
