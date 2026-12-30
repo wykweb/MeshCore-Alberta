@@ -27,7 +27,7 @@ Below is the quick start. For every command in detail, see the [full guide](#ful
 ### 1. Say hello
 
 Find **YYC Mesh Universal BBS** in your MeshCore contacts, send a **flood advert** (only needed
-once, before your first successful connection) and send it a direct message:
+until making your first successful connection) and send it a direct message:
 
 ```
 help
@@ -130,8 +130,9 @@ what it does: rooms for group messages, mail for private messages, and who's onl
 
 ### 2. Connecting
 
-Find **YYC Mesh Universal BBS** in your MeshCore contacts. Before your first successful
-connection, send a **flood advert** once so the board can find its way back to you. Then send it a
+Find **YYC Mesh Universal BBS** in your MeshCore contacts. Send a **flood advert** so the board can
+find its way back to you; it may take more than one try, and it's only needed until you make your
+first successful connection. Then send it a
 **direct message** (not a channel message):
 
 ```

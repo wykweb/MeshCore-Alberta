@@ -170,8 +170,8 @@ A bulletin board system many people can use at once, by **direct message**: **ro
 `K` list rooms · `C` change room · `N` new messages · `E` enter message · `G` next unread ·
 `M` mail · `W` who's online · `Q` log out
 
-In MeshCore its contact name is **YYC Mesh Universal BBS**; send a flood advert once before your
-first connection. The board is also reachable from the YYC Custom Mesh as YYC Mesh Universal BBS
+In MeshCore its contact name is **YYC Mesh Universal BBS**; send a flood advert (it may take more
+than one try) until you make your first successful connection. The board is also reachable from the YYC Custom Mesh as YYC Mesh Universal BBS
 (uBBS), with the same accounts and the same content. Full guide: **[YYC Mesh uBBS](yyc-mesh-ubbs.md)**.
 
 ### Tips

@@ -25,7 +25,8 @@ Newest changes are listed first.
 ### YYC Mesh uBBS: corrections from the board's operator
 - It's one board reachable from MeshCore and the YYC Custom Mesh (same accounts, same content),
   not a separate sister board. Its MeshCore contact name is **YYC Mesh Universal BBS**.
-- "Say hello" / "Connecting" now say to send a flood advert once before the first connection.
+- "Say hello" / "Connecting" now say to send a flood advert until the first successful connection
+  (it may take more than one try).
 - New tip: if the session stops answering, send `cancel`, wait and retry; if it continues, send
   `Q`, wait and log back in. YYC Mesh Bots entry updated to match.
 
