@@ -15,7 +15,7 @@ Newest changes are listed first.
 - New "Calgary Quadrants & Neighbourhoods" group in the Calgary MeshCore channel lists (Mesh
   Channels page and Calgary overview): `#nw`, `#ne`, `#sw`, `#se`, `#downtown`, `#tuscany`.
 - New "Surrounding Communities" group: `#cochrane`, `#okotoks`, `#strathmore`, `#chestermere`,
-  `#canmore`, `#banff`.
+  `#canmore`, `#banff`, `#braggcreek`.
 - Added `#sport` to the Information group, below `#news`.
 
 ### YYC Mesh uBBS: corrections from the board's operator

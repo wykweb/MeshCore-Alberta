@@ -91,6 +91,7 @@ These are the recommended public receive (RX) channels commonly used throughout 
 - `#chestermere`
 - `#canmore`
 - `#banff`
+- `#braggcreek`
 
 ### Mesh Networks
 

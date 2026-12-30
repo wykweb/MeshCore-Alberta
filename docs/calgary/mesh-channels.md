@@ -144,6 +144,7 @@ on your interests.
 - `#chestermere`
 - `#canmore`
 - `#banff`
+- `#braggcreek`
 
 #### Mesh Networks
 
