@@ -175,6 +175,7 @@ on your interests.
 #### Information
 
 - `#news`
+- `#sport`
 - `#sports`
 - `#joke`
 - `#jokes`

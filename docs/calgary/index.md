@@ -119,6 +119,7 @@ These are the recommended public receive (RX) channels commonly used throughout 
 ### Information
 
 - `#news`
+- `#sport`
 - `#sports`
 - `#joke`
 - `#jokes`
