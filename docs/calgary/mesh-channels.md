@@ -138,13 +138,51 @@ on your interests.
 
 #### Surrounding Communities
 
+Grouped by direction from Calgary. (Black Diamond and Turner Valley joined as the town of
+Diamond Valley in 2023; all three channel names are listed.)
+
+**North**
+
+- `#crossfield`
+- `#carstairs`
+- `#didsbury`
+- `#olds`
+
+**West**
+
 - `#cochrane`
+- `#bearspaw`
+- `#springbank`
+- `#braggcreek`
+- `#exshaw`
+- `#morleyville`
+
+**South**
+
 - `#okotoks`
-- `#strathmore`
+- `#highriver`
+- `#diamondvalley`
+- `#blackdiamond`
+- `#turnervalley`
+- `#priddis`
+- `#dewinton`
+- `#nanton`
+
+**East**
+
 - `#chestermere`
+- `#strathmore`
+- `#langdon`
+- `#irricana`
+- `#beiseker`
+- `#drumheller`
+
+**Mountains**
+
 - `#canmore`
 - `#banff`
-- `#braggcreek`
+- `#kananaskis`
+- `#lakelouise`
 
 #### Mesh Networks
 
