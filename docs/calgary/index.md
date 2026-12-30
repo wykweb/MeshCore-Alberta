@@ -62,15 +62,20 @@ Check the leaderboard list for the Calgary regional network.
 
 These are the recommended public receive (RX) channels commonly used throughout the Calgary MeshCore community. You can subscribe to any or all of them depending on your interests.
 
+!!! tip "Live channel feeds on Discord"
+    Channels marked 💬 have a live feed on Discord: tap the name to see what's being said on that
+    channel right now. Discord channel links only open for members, so join the Discord server
+    first.
+
 ### Primary Public Channel
 
-- `Public`
+- [`Public`](https://discord.com/channels/1489486614882418809/1489489814305640548){ target="_blank" rel="noopener" } 💬
 
 ### Community
 
-- `#yyc`
-- `#calgary`
-- `#airdrie`
+- [`#yyc`](https://discord.com/channels/1489486614882418809/1489487119620771890){ target="_blank" rel="noopener" } 💬
+- [`#calgary`](https://discord.com/channels/1489486614882418809/1489487217129820221){ target="_blank" rel="noopener" } 💬
+- [`#airdrie`](https://discord.com/channels/1489486614882418809/1489487267230777394){ target="_blank" rel="noopener" } 💬
 - `#albertamesh`
 - `#meshcorealberta`
 
@@ -166,8 +171,8 @@ Diamond Valley in 2023; all three channel names are listed.)
 
 ### Development & Testing
 
-- `#chat`
-- `#bot`
+- [`#chat`](https://discord.com/channels/1489486614882418809/1489487460147925083){ target="_blank" rel="noopener" } 💬
+- [`#bot`](https://discord.com/channels/1489486614882418809/1489487311967223808){ target="_blank" rel="noopener" } 💬
 - `#wardriving`
 - `#test`
 - `#testing`

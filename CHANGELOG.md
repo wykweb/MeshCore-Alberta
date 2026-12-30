@@ -11,6 +11,11 @@ Newest changes are listed first.
 
 ## 2026-12-30
 
+### Calgary MeshCore channels: live Discord feeds (test)
+- `Public`, `#chat`, `#yyc`, `#calgary`, `#airdrie` and `#bot` now link to their live channel feed
+  on Discord (new tab, marked 💬), on the Mesh Channels page and the Calgary overview, with a tip
+  that Discord links only open for members of the server.
+
 ### Calgary MeshCore channels
 - New "Calgary Quadrants & Neighbourhoods" group in the Calgary MeshCore channel lists (Mesh
   Channels page and Calgary overview): `#nw`, `#ne`, `#sw`, `#se`, `#downtown`, `#tuscany`.
