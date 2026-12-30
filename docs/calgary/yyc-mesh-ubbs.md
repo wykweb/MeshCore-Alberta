@@ -8,8 +8,12 @@ commands from your MeshCore app:
 - **Mail** is for private messages from one user to another.
 - **Who's online** shows who else is logged in right now.
 
-It has a sister board on the YYC Custom Mesh network called **YYC Mesh Universal BBS (uBBS)**.
-**The same username and password work on both.**
+The board is also reachable from the YYC Custom Mesh network, where its name is
+**YYC Mesh Universal BBS (uBBS)**. **The same username and password work on both networks, and
+the same content is visible from both.**
+
+In MeshCore, the board's contact name is **YYC Mesh Universal BBS** (the same as its long name on
+the YYC Custom Mesh).
 
 !!! note "Commands are not case-sensitive"
     `H` and `h` do the same thing, and so do `REGISTER` and `register`.
@@ -22,7 +26,8 @@ Below is the quick start. For every command in detail, see the [full guide](#ful
 
 ### 1. Say hello
 
-Find **YYC Mesh uBBS** in your MeshCore contacts and send it a direct message:
+Find **YYC Mesh Universal BBS** in your MeshCore contacts, send a **flood advert** (only needed
+once, before your first successful connection) and send it a direct message:
 
 ```
 help
@@ -66,6 +71,10 @@ When it works, you'll see:
 Welcome, yourusername. Type 'H' for commands.
 ```
 
+!!! tip "If it stops answering"
+    If your session goes unresponsive, send `cancel`, wait a few moments and try again.
+    If the trouble continues, send `Q` to log out, wait a few moments and log back in.
+
 ---
 
 ## Commands
@@ -94,9 +103,11 @@ Once you're logged in, send `h` (or `H`) at any time to see the list of commands
   stays between you and the board.
 - **Choose a password you don't use anywhere else.** Mesh messages travel through other
   people's repeaters, so treat the BBS password as low-security.
-- **Same account on both networks.** Your YYC Mesh uBBS username and password also work on
-  YYC Mesh Universal BBS (uBBS) on the YYC Custom Mesh. See [Mesh Channels](mesh-channels.md)
-  for that network's settings.
+- **Same account on both networks.** Your username and password work on MeshCore and on the
+  YYC Custom Mesh, and you see the same rooms and mail from both. See
+  [Mesh Channels](mesh-channels.md) for the YYC Custom Mesh settings.
+- **If it stops answering,** send `cancel`, wait a few moments and try again. If that doesn't
+  help, send `Q` to log out, wait, and log back in.
 - **Log out with `Q`** when you're done.
 
 See the other [YYC Mesh Bots](yyc-mesh-bots.md) for weather, signal tests and more.
@@ -119,8 +130,9 @@ what it does: rooms for group messages, mail for private messages, and who's onl
 
 ### 2. Connecting
 
-Find **YYC Mesh uBBS** in your MeshCore contacts and send it a **direct message** (not a channel
-message):
+Find **YYC Mesh Universal BBS** in your MeshCore contacts. Before your first successful
+connection, send a **flood advert** once so the board can find its way back to you. Then send it a
+**direct message** (not a channel message):
 
 ```
 help
@@ -132,7 +144,8 @@ It replies with how to get in:
 REGISTER user password or LOGIN user password (omit password to be prompted)
 ```
 
-On the YYC Custom Mesh, send the same direct message to **YYC Mesh Universal BBS (uBBS)**.
+On the YYC Custom Mesh, send the same direct message to **YYC Mesh Universal BBS (uBBS)**. It's
+the same board, with the same accounts and content.
 
 *More in the official guide: [2. Connecting](https://supplydrop.meshamerica.com/USER_GUIDE.html#2-connecting){ target="_blank" rel="noopener" }*
 
@@ -177,6 +190,8 @@ Welcome, yourusername. Type 'H' for commands.
 - Three wrong passwords cancel the login. Send `login` again to retry.
 - `cancel` stops a register or login part-way.
 - Send `Q` to **log out** when you're done.
+- If your session goes unresponsive, send `cancel`, wait a few moments and try again. If the
+  trouble continues, send `Q` to log out, wait a few moments and log back in.
 
 *More in the official guide: [4. Logging in and out](https://supplydrop.meshamerica.com/USER_GUIDE.html#4-logging-in-and-out){ target="_blank" rel="noopener" }*
 
