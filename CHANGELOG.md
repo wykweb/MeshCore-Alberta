@@ -9,6 +9,13 @@ Newest changes are listed first.
 
 
 
+
+## 2026-12-31
+
+### YYC Mesh Bots: Tuttle-WIObot
+- Added **Tuttle-WIObot** (Varsity, Calgary NW) to the MeshCore bots table. Activity, channels
+  and commands to be added.
+
 ## 2026-12-30
 
 ### Calgary MeshCore channels: live Discord feeds

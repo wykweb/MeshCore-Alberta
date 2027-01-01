@@ -90,6 +90,7 @@ example `@BearClaw how busy is the mesh today?`
 | **MeshcoreAlberta.ca** | Calgary NW | Active on some channels only | `#bot`, `#test`, `#testing` and more |
 | **Cyb3r80t** | Auburn Bay, Calgary SE | Active on select channels | `#bot`, `#test` |
 | **Sw@mpBRute** | Airdrie | Active on several channels | `#airdrie`, `#bot`, `#test`, `#flames` and other channels |
+| **Tuttle-WIObot** | Varsity, Calgary NW | Details coming soon | Details coming soon |
 | 🍃 **[Aspen Bot](aspen-bot.md)** | Aspen Woods, Calgary SW | Active on select channels and by direct message; commands start with `!` | `#bot`, `#test`. By name only (`!@a`): `#yyc`, `#calgary`, `#chat`, `#weather`, `#news`, `#emergency` |
 | 🔒 **RMC Bot** | Bearspaw | Private bot: on the private `TUSW` and `INFO` channels, and on demand by direct message; commands start with `!` | `TUSW`, `INFO` (private). Anyone else: direct message only |
 | 📟 **[YYC Mesh uBBS](yyc-mesh-ubbs.md)** (contact: YYC Mesh Universal BBS) | Calgary | Bulletin board system for many users: rooms for group messages, mail for private messages, and who's online. Send `help` by direct message, then register or log in | Direct message only. Also reachable from the YYC Custom Mesh, with the same accounts and content |
